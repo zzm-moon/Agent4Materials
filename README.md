@@ -57,3 +57,7 @@ src/agent4materials/      任务读取、占位计算和复盘
 ```
 
 更具体的边界写在 [docs/scope.md](docs/scope.md)，分阶段的理由写在 [docs/approach.md](docs/approach.md)。
+
+## 当前副线
+
+[cu-mlip/](cu-mlip/README.md) 是第一条具体副线：用 fcc Cu 的现成机器学习势核对来源、环境和最小测试，再考虑 Agent 是否能安排补算。公开记录里没有集群账号、家目录、安装绝对路径、网页快照或模型权重。
