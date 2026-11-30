@@ -1,0 +1,7 @@
+name = "simple-binary"
+system = "二元晶体；组元和晶体结构待定"
+stage = 0
+temperature_k = 300
+max_cpu_hours = 1
+question = "在 1 个 CPU 小时内，能否为这个简单体系留下一条可复查的模拟记录？"
+notes = "第一轮不增加组元，也不升到高温。高熵和高温放到后续任务卡。"

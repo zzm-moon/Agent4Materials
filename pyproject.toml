@@ -1,0 +1,19 @@
+[project]
+name = "agent4materials"
+version = "0.1.0"
+description = "Agent workflow for scaling materials simulation from simple systems to high-entropy and high-temperature systems."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "zzm-moon" }]
+dependencies = []
+
+[project.scripts]
+agent4materials = "agent4materials.workflow:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
