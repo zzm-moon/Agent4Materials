@@ -1,0 +1,4 @@
+src/agent4materials/cu_contract.py -text
+cu-mlip/tools/cu_worker.py -text
+cu-mlip/tools/run_worker.slurm text eol=lf
+cu-mlip/tools/verify_tool_contract.py text eol=lf

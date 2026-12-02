@@ -1,0 +1,13 @@
+{
+  "name": "cu-static-elastic-v1",
+  "system": "Cu",
+  "stage": 0,
+  "temperature_k": 0,
+  "max_cpu_hours": 0.34,
+  "operation": "cu_static_elastic_v1",
+  "cpus": 2,
+  "walltime_seconds": 600,
+  "max_retries": 0,
+  "question": "Do bounded fixed-cell relaxations and strain-converged elastic constants pass numerical checks?",
+  "notes": "Compare published DFT; no new DFT, no training-disjoint claim, no automatic stage escalation."
+}
