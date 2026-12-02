@@ -1,0 +1,469 @@
+{
+  "status": "ZERO_PRESSURE_PASS",
+  "cases": [
+    {
+      "label": "zero_pressure_primitive_n27",
+      "perfect_atoms": 27,
+      "defective_atoms": 26,
+      "formation_energy_ev": 0.9897415666631701,
+      "initial_formation_energy_ev": 1.030166018669675,
+      "energy_ev": -95.91585275429632,
+      "reference_ev_per_atom": -3.727138243113827,
+      "scale": 0.995514862932533,
+      "initial_volume_a3": 324.11475037485354,
+      "final_volume_a3": 319.77318400742485,
+      "relaxation_volume_a3": -4.3415663674286975,
+      "fmax_ev_per_angstrom": 4.798877915714154e-08,
+      "pressure_gpa": -3.133026073586509e-07,
+      "max_absolute_stress_gpa": 3.133026079780061e-07,
+      "stress_tensor_gpa": [
+        [
+          3.133026068292154e-07,
+          4.490108365673559e-15,
+          -2.093859870909566e-15
+        ],
+        [
+          4.543455150807309e-15,
+          3.133026079780061e-07,
+          -1.8968832154637185e-15
+        ],
+        [
+          -1.974619864719445e-15,
+          -1.7439454024739563e-15,
+          3.1330260726873133e-07
+        ]
+      ],
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "iterations": 7,
+      "evaluations": 15,
+      "cell_gradient_fd_error": 5.8649394230059215e-09,
+      "history": [
+        {
+          "energy_ev": -95.87542830228982,
+          "fmax": 0.1322629708253467,
+          "pressure_gpa": -1.640635096519271,
+          "scale": 1.0
+        },
+        {
+          "energy_ev": -95.87537554950819,
+          "fmax": 0.1322387676674619,
+          "pressure_gpa": -1.642654105153114,
+          "scale": 1.0000052948572982
+        },
+        {
+          "energy_ev": -95.87548098935247,
+          "fmax": 0.13228717519870703,
+          "pressure_gpa": -1.6386159302922334,
+          "scale": 0.9999947051707372
+        },
+        {
+          "energy_ev": -95.87542830228982,
+          "fmax": 0.1322629708253467,
+          "pressure_gpa": -1.6406350965192718,
+          "scale": 1.0
+        },
+        {
+          "energy_ev": -94.14147918815792,
+          "fmax": 1.198448419182404,
+          "pressure_gpa": 12.7762646443565,
+          "scale": 0.9724716332022413
+        },
+        {
+          "energy_ev": -95.91449737244994,
+          "fmax": 0.04127213826761577,
+          "pressure_gpa": -0.30902439360274,
+          "scale": 0.9963126969731253
+        },
+        {
+          "energy_ev": -95.91576049264154,
+          "fmax": 0.014079656115921456,
+          "pressure_gpa": 0.03760459168666339,
+          "scale": 0.9954118697579784
+        },
+        {
+          "energy_ev": -95.91585251908037,
+          "fmax": 0.0007409149668572917,
+          "pressure_gpa": 0.0010545594530550133,
+          "scale": 0.9955123293604766
+        },
+        {
+          "energy_ev": -95.9158527537371,
+          "fmax": 2.9969330264730386e-05,
+          "pressure_gpa": -0.00016297383420582203,
+          "scale": 0.9955152673464684
+        },
+        {
+          "energy_ev": -95.91585275429489,
+          "fmax": 1.1351128096019572e-06,
+          "pressure_gpa": -8.215178337392922e-06,
+          "scale": 0.9955148806712064
+        },
+        {
+          "energy_ev": -95.9158527542962,
+          "fmax": 9.828294397413995e-08,
+          "pressure_gpa": -6.546701576518211e-07,
+          "scale": 0.9955148636889155
+        },
+        {
+          "energy_ev": -95.91585275429608,
+          "fmax": 3.1976928328324537e-09,
+          "pressure_gpa": 9.385214540493896e-09,
+          "scale": 0.9955148622175398
+        },
+        {
+          "energy_ev": -95.91585275429628,
+          "fmax": 9.553392748240681e-08,
+          "pressure_gpa": -6.360114027499642e-07,
+          "scale": 0.9955148636475726
+        },
+        {
+          "energy_ev": -95.91585275429635,
+          "fmax": 9.553083444334243e-08,
+          "pressure_gpa": -6.359904547896344e-07,
+          "scale": 0.9955148636475262
+        },
+        {
+          "energy_ev": -95.91585275429632,
+          "fmax": 4.798877915714154e-08,
+          "pressure_gpa": -3.133026073036043e-07,
+          "scale": 0.995514862932533
+        }
+      ]
+    },
+    {
+      "label": "zero_pressure_conventional_n108",
+      "perfect_atoms": 108,
+      "defective_atoms": 107,
+      "formation_energy_ev": 0.9959461192976278,
+      "initial_formation_energy_ev": 1.030606309776715,
+      "energy_ev": -397.8078458938819,
+      "reference_ev_per_atom": -3.7271382431138274,
+      "scale": 0.9989027283415344,
+      "initial_volume_a3": 1296.4590014994144,
+      "final_volume_a3": 1292.1959794602312,
+      "relaxation_volume_a3": -4.26302203918317,
+      "fmax_ev_per_angstrom": 2.862922023100418e-08,
+      "pressure_gpa": -9.144254941189157e-08,
+      "max_absolute_stress_gpa": 9.144255120522205e-08,
+      "stress_tensor_gpa": [
+        [
+          9.14425499738101e-08,
+          -2.7611307593080663e-15,
+          -1.8554911556255696e-16
+        ],
+        [
+          -2.7648650058151178e-15,
+          9.144254705664255e-08,
+          4.930097986511291e-16
+        ],
+        [
+          -1.3532330604665465e-16,
+          4.503067731736193e-16,
+          9.144255120522205e-08
+        ]
+      ],
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "iterations": 11,
+      "evaluations": 16,
+      "cell_gradient_fd_error": 1.747599676082956e-08,
+      "history": [
+        {
+          "energy_ev": -397.7731857034028,
+          "fmax": 0.1247207862407577,
+          "pressure_gpa": -0.40103589213856716,
+          "scale": 1.0
+        },
+        {
+          "energy_ev": -397.77315989513403,
+          "fmax": 0.12470810392626121,
+          "pressure_gpa": -0.40210987857564223,
+          "scale": 1.0000026474251447
+        },
+        {
+          "energy_ev": -397.77321144243996,
+          "fmax": 0.12473346887034094,
+          "pressure_gpa": -0.3999618661608156,
+          "scale": 0.9999973525818642
+        },
+        {
+          "energy_ev": -397.7731857034028,
+          "fmax": 0.1247207862407577,
+          "pressure_gpa": -0.40103589213856694,
+          "scale": 1.0
+        },
+        {
+          "energy_ev": -397.0052180482745,
+          "fmax": 0.7550471589759497,
+          "pressure_gpa": 2.639201338201753,
+          "scale": 0.9931998532296274
+        },
+        {
+          "energy_ev": -397.80336757803605,
+          "fmax": 0.03149848867521871,
+          "pressure_gpa": 0.021770573303149614,
+          "scale": 0.9988737485253055
+        },
+        {
+          "energy_ev": -397.80715550793354,
+          "fmax": 0.013835142786237037,
+          "pressure_gpa": 0.04930055324326511,
+          "scale": 0.9987870461863751
+        },
+        {
+          "energy_ev": -397.8078274685748,
+          "fmax": 0.0060725197104824335,
+          "pressure_gpa": 0.0048117109470415574,
+          "scale": 0.9988911961097379
+        },
+        {
+          "energy_ev": -397.80784024284054,
+          "fmax": 0.0036943387604124094,
+          "pressure_gpa": -0.002012729756429023,
+          "scale": 0.9989076297559425
+        },
+        {
+          "energy_ev": -397.80784582731224,
+          "fmax": 0.00017510038526155137,
+          "pressure_gpa": -0.00042968728122616507,
+          "scale": 0.9989038660931249
+        },
+        {
+          "energy_ev": -397.80784587346835,
+          "fmax": 0.00010695633296102809,
+          "pressure_gpa": -0.00015243649369391194,
+          "scale": 0.998903147921273
+        },
+        {
+          "energy_ev": -397.80784589378845,
+          "fmax": 6.283725946060306e-06,
+          "pressure_gpa": -1.3326909557514424e-05,
+          "scale": 0.9989027611991861
+        },
+        {
+          "energy_ev": -397.80784589382404,
+          "fmax": 6.597234777969555e-06,
+          "pressure_gpa": 2.3492006685774264e-06,
+          "scale": 0.9989027207401008
+        },
+        {
+          "energy_ev": -397.80784589388117,
+          "fmax": 4.374783304396381e-07,
+          "pressure_gpa": -6.506009225121202e-08,
+          "scale": 0.9989027280949737
+        },
+        {
+          "energy_ev": -397.80784589388185,
+          "fmax": 2.3719467652341616e-07,
+          "pressure_gpa": 1.8313313733139465e-07,
+          "scale": 0.9989027276160978
+        },
+        {
+          "energy_ev": -397.8078458938819,
+          "fmax": 2.862922023100418e-08,
+          "pressure_gpa": -9.144254998774865e-08,
+          "scale": 0.9989027283415344
+        }
+      ]
+    },
+    {
+      "label": "zero_pressure_conventional_n500",
+      "perfect_atoms": 500,
+      "defective_atoms": 499,
+      "formation_energy_ev": 0.9987883118833452,
+      "initial_formation_energy_ev": 1.0306869859439303,
+      "energy_ev": -1858.8431950019124,
+      "reference_ev_per_atom": -3.727138243113819,
+      "scale": 0.999764294523637,
+      "initial_volume_a3": 6002.12500694173,
+      "final_volume_a3": 5997.881806042749,
+      "relaxation_volume_a3": -4.243200898980831,
+      "fmax_ev_per_angstrom": 3.672211306649585e-07,
+      "pressure_gpa": 1.2193050160145004e-09,
+      "max_absolute_stress_gpa": 1.219306146899873e-09,
+      "stress_tensor_gpa": [
+        [
+          -1.219306146899873e-09,
+          -9.343107123990471e-17,
+          1.505087023324711e-16
+        ],
+        [
+          -1.3828608078018606e-16,
+          -1.2193046725051273e-09,
+          -2.6964889762416104e-16
+        ],
+        [
+          1.7718858348241903e-16,
+          -2.683863272285017e-16,
+          -1.2193042286385008e-09
+        ]
+      ],
+      "optimizer_success": true,
+      "optimizer_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "iterations": 17,
+      "evaluations": 23,
+      "cell_gradient_fd_error": 1.5641727246773485e-08,
+      "history": [
+        {
+          "energy_ev": -1858.8112963278518,
+          "fmax": 0.12472999884008065,
+          "pressure_gpa": -0.08650055146722141,
+          "scale": 1.0
+        },
+        {
+          "energy_ev": -1858.8112843312924,
+          "fmax": 0.12472412514558243,
+          "pressure_gpa": -0.08700742609653382,
+          "scale": 1.0000012304111476
+        },
+        {
+          "energy_ev": -1858.811308254247,
+          "fmax": 0.12473587260259635,
+          "pressure_gpa": -0.08599366817722519,
+          "scale": 0.9999987695903662
+        },
+        {
+          "energy_ev": -1858.8112963278518,
+          "fmax": 0.12472999884008065,
+          "pressure_gpa": -0.08650055146722244,
+          "scale": 1.0
+        },
+        {
+          "energy_ev": -1858.1876317573908,
+          "fmax": 0.7299814769112376,
+          "pressure_gpa": 0.5550830413189053,
+          "scale": 0.998529330093211
+        },
+        {
+          "energy_ev": -1858.836277868839,
+          "fmax": 0.03261109884176562,
+          "pressure_gpa": 0.006223784756414688,
+          "scale": 0.9997556320919262
+        },
+        {
+          "energy_ev": -1858.840512709879,
+          "fmax": 0.015055329758026802,
+          "pressure_gpa": 0.012819420291733885,
+          "scale": 0.9997356374809686
+        },
+        {
+          "energy_ev": -1858.8422712593738,
+          "fmax": 0.007424258175505303,
+          "pressure_gpa": 0.002374480971906739,
+          "scale": 0.9997590659421332
+        },
+        {
+          "energy_ev": -1858.8429259258949,
+          "fmax": 0.0046220109856151,
+          "pressure_gpa": -0.003087420579278327,
+          "scale": 0.9997714232673408
+        },
+        {
+          "energy_ev": -1858.8431313865337,
+          "fmax": 0.0027752562100140142,
+          "pressure_gpa": 0.00011032402321487213,
+          "scale": 0.9997639207188804
+        },
+        {
+          "energy_ev": -1858.8431830842508,
+          "fmax": 0.0010993912449116768,
+          "pressure_gpa": 0.0003818129740588907,
+          "scale": 0.9997633886437539
+        },
+        {
+          "energy_ev": -1858.8431923851497,
+          "fmax": 0.00030856863467644536,
+          "pressure_gpa": 0.0002457020911239537,
+          "scale": 0.9997637112551044
+        },
+        {
+          "energy_ev": -1858.8431942808093,
+          "fmax": 0.0002815870072817161,
+          "pressure_gpa": -1.403164190420307e-05,
+          "scale": 0.9997643231723358
+        },
+        {
+          "energy_ev": -1858.843194746548,
+          "fmax": 0.0002630802246981089,
+          "pressure_gpa": -3.47968568616178e-05,
+          "scale": 0.999764373207639
+        },
+        {
+          "energy_ev": -1858.8431949387236,
+          "fmax": 8.98321593744928e-05,
+          "pressure_gpa": -2.052087401969695e-05,
+          "scale": 0.9997643396543873
+        },
+        {
+          "energy_ev": -1858.8431949962362,
+          "fmax": 2.430601253333797e-05,
+          "pressure_gpa": 5.029030654566551e-07,
+          "scale": 0.9997642924914478
+        },
+        {
+          "energy_ev": -1858.8431950007905,
+          "fmax": 1.0341134941971959e-05,
+          "pressure_gpa": -1.2633720786995672e-06,
+          "scale": 0.9997642978286491
+        },
+        {
+          "energy_ev": -1858.843195001443,
+          "fmax": 1.0759005909082248e-05,
+          "pressure_gpa": 5.000364664693905e-07,
+          "scale": 0.999764293431951
+        },
+        {
+          "energy_ev": -1858.8431950017741,
+          "fmax": 4.404146867491239e-06,
+          "pressure_gpa": 1.6932416820280048e-07,
+          "scale": 0.9997642942779073
+        },
+        {
+          "energy_ev": -1858.8431950018862,
+          "fmax": 1.721002075503117e-06,
+          "pressure_gpa": 4.709686182129238e-08,
+          "scale": 0.9997642944934584
+        },
+        {
+          "energy_ev": -1858.8431950019115,
+          "fmax": 6.068987760711333e-07,
+          "pressure_gpa": -1.0364158230986553e-07,
+          "scale": 0.9997642947618832
+        },
+        {
+          "energy_ev": -1858.843195001911,
+          "fmax": 1.0436960912357483e-06,
+          "pressure_gpa": 1.5970954026102728e-07,
+          "scale": 0.9997642941635445
+        },
+        {
+          "energy_ev": -1858.8431950019124,
+          "fmax": 3.672211306649585e-07,
+          "pressure_gpa": 1.2193050046461015e-09,
+          "scale": 0.999764294523637
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "zero_pressure_primitive_n27_cell_gradient_fd": true,
+    "zero_pressure_primitive_n27_force_converged": true,
+    "zero_pressure_primitive_n27_stress_converged": true,
+    "zero_pressure_primitive_n27_not_at_scale_bound": true,
+    "zero_pressure_primitive_n27_energy_lowered": true,
+    "zero_pressure_conventional_n108_cell_gradient_fd": true,
+    "zero_pressure_conventional_n108_force_converged": true,
+    "zero_pressure_conventional_n108_stress_converged": true,
+    "zero_pressure_conventional_n108_not_at_scale_bound": true,
+    "zero_pressure_conventional_n108_energy_lowered": true,
+    "zero_pressure_conventional_n500_cell_gradient_fd": true,
+    "zero_pressure_conventional_n500_force_converged": true,
+    "zero_pressure_conventional_n500_stress_converged": true,
+    "zero_pressure_conventional_n500_not_at_scale_bound": true,
+    "zero_pressure_conventional_n500_energy_lowered": true
+  },
+  "evaluations": 60,
+  "scope": "Joint atomic and isotropic cell relaxation at zero pressure; all 9 final stress components checked. Not a rerun of the original LAMMPS minimizer.",
+  "elapsed_seconds": 59.409941552206874
+}

@@ -1,0 +1,590 @@
+{
+  "status": "ENGINEERING_AND_SELF_CONSISTENCY_PASS",
+  "scientific_validation": false,
+  "started_at_utc": "2026-12-01T15:52:21.296125+00:00",
+  "hashes_before": {
+    "original": "af467cda5c477a7b8eb6d4b2398e7588ec73b8656d1bd34d7042b22691bacb44",
+    "converted": "ca4f6bf253998012e41d3a2d33c5d0d27ee9ba1a374ec520027bb6d899d3d0b5",
+    "deep_pot_source": "42a3b4ca5343e3da73f8bbc0eb292136b422776faaa5d29a4c823761d432c8b8",
+    "deep_eval_source": "5efb935848431350c4e1a89fc93ed74bc765b96a8b14ec74a829ec049f7aa139"
+  },
+  "environment": {
+    "python": "3.9.7 (default, Sep 16 2021, 13:09:58) \n[GCC 7.5.0]",
+    "executable": "[withheld: execution-site metadata]",
+    "numpy": "1.21.2",
+    "tensorflow": "2.7.0",
+    "deepmd": "2.1.0",
+    "hostname": "[withheld: execution-site metadata]",
+    "job_id": "[withheld: execution-site metadata]",
+    "cpu_affinity": "[withheld: execution-site metadata]"
+  },
+  "model": {
+    "ntypes": 1,
+    "type_map": [],
+    "rcut_angstrom": 8.0,
+    "descriptor_export_available": false,
+    "type_assignment_basis": "one type plus official Cu model card; no inferred element map"
+  },
+  "output_tensors": {
+    "t_energy": {
+      "tensor": "load/o_energy:0",
+      "dtype": "float64"
+    },
+    "t_force": {
+      "tensor": "load/o_force:0",
+      "dtype": "float64"
+    },
+    "t_virial": {
+      "tensor": "load/o_virial:0",
+      "dtype": "float64"
+    },
+    "t_ae": {
+      "tensor": "load/o_atom_energy:0",
+      "dtype": "float64"
+    },
+    "t_av": {
+      "tensor": "load/o_atom_virial:0",
+      "dtype": "float64"
+    }
+  },
+  "checks": {
+    "descriptor_request_explicitly_rejected": true,
+    "required_tensors_strict": true,
+    "descriptor_export_missing_as_expected": true,
+    "perfect_repeat": true,
+    "perturbed_repeat": true,
+    "perfect_atomic_energy_sum": true,
+    "perfect_atomic_virial_sum": true,
+    "perfect_net_force_zero": true,
+    "perturbed_atomic_energy_sum": true,
+    "perturbed_atomic_virial_sum": true,
+    "perturbed_net_force_zero": true,
+    "translation": true,
+    "permutation": true,
+    "cubic_rotation": true,
+    "force_derivative_0_0.001": true,
+    "force_derivative_1_0.001": true,
+    "force_derivative_2_0.001": true,
+    "force_derivative_0_0.0005": true,
+    "force_derivative_1_0.0005": true,
+    "force_derivative_2_0.0005": true,
+    "virial_trace_derivative_1e-05": true,
+    "virial_trace_derivative_5e-06": true,
+    "model_and_library_files_unchanged": true,
+    "all_evaluations_finite_and_shapes_valid": true
+  },
+  "negative_contract_cases": [
+    "t_ntypes",
+    "t_rcut",
+    "t_dfparam",
+    "t_daparam",
+    "t_tmap",
+    "t_coord",
+    "t_type",
+    "t_natoms",
+    "t_box",
+    "t_mesh",
+    "t_energy",
+    "t_force",
+    "t_virial",
+    "t_ae",
+    "t_av",
+    "('o_descriptor:0', None)",
+    "('o_descriptor:0', 'wrong_attr')",
+    "('o_force:0', 't_descriptor')"
+  ],
+  "evaluations": [
+    {
+      "label": "perfect",
+      "energy_ev": -119.26595606026821,
+      "max_force_ev_per_angstrom": 3.895682483380405e-15,
+      "virial_ev": [
+        1.2817423680198863,
+        7.965356160644751e-17,
+        4.1532508021149704e-16,
+        2.0607256393191684e-16,
+        1.2817423680198856,
+        1.9111618699613276e-16,
+        4.616198228247841e-16,
+        1.9013559883441388e-16,
+        1.2817423680198845
+      ]
+    },
+    {
+      "label": "perfect_repeat",
+      "energy_ev": -119.26595606026821,
+      "max_force_ev_per_angstrom": 3.895682483380405e-15,
+      "virial_ev": [
+        1.2817423680198872,
+        1.490425006455198e-16,
+        3.6935490809811166e-16,
+        1.470919657487054e-16,
+        1.2817423680198847,
+        1.776720800573125e-16,
+        4.277927150432365e-16,
+        1.957734501313385e-16,
+        1.2817423680198838
+      ]
+    },
+    {
+      "label": "perturbed",
+      "energy_ev": -119.25796237871586,
+      "max_force_ev_per_angstrom": 0.27775975227956107,
+      "virial_ev": [
+        1.3115098049362863,
+        -0.014429162107944376,
+        0.010461819661796271,
+        -0.014429162107944432,
+        1.311334907974733,
+        -0.00993567501553991,
+        0.010461819661796387,
+        -0.00993567501553988,
+        1.311288287447762
+      ]
+    },
+    {
+      "label": "perturbed_repeat",
+      "energy_ev": -119.25796237871586,
+      "max_force_ev_per_angstrom": 0.27775975227956107,
+      "virial_ev": [
+        1.3115098049362888,
+        -0.014429162107944298,
+        0.010461819661796344,
+        -0.014429162107944243,
+        1.3113349079747316,
+        -0.009935675015539741,
+        0.010461819661796542,
+        -0.009935675015539897,
+        1.31128828744776
+      ]
+    },
+    {
+      "label": "translated",
+      "energy_ev": -119.25796237871583,
+      "max_force_ev_per_angstrom": 0.2777597522795609,
+      "virial_ev": [
+        1.3115098049362883,
+        -0.014429162107947039,
+        0.01046181966180314,
+        -0.014429162107946971,
+        1.311334907974754,
+        -0.009935675015541557,
+        0.010461819661803519,
+        -0.00993567501554163,
+        1.3112882874477771
+      ]
+    },
+    {
+      "label": "permuted",
+      "energy_ev": -119.25796237871586,
+      "max_force_ev_per_angstrom": 0.2777597522795609,
+      "virial_ev": [
+        1.3115098049362832,
+        -0.01442916210794425,
+        0.010461819661796722,
+        -0.014429162107944319,
+        1.3113349079747247,
+        -0.009935675015539812,
+        0.010461819661796408,
+        -0.009935675015539457,
+        1.3112882874477523
+      ]
+    },
+    {
+      "label": "rotated_cubic_90deg",
+      "energy_ev": -119.25796237871583,
+      "max_force_ev_per_angstrom": 0.27775975227956107,
+      "virial_ev": [
+        1.311334907974755,
+        0.014429162107944864,
+        0.009935675015537852,
+        0.014429162107944897,
+        1.3115098049362997,
+        0.010461819661796861,
+        0.009935675015537984,
+        0.010461819661796844,
+        1.3112882874477751
+      ]
+    },
+    {
+      "label": "force_plus_0_0.001",
+      "energy_ev": -119.2577549012237,
+      "max_force_ev_per_angstrom": 0.2826554461860332,
+      "virial_ev": [
+        1.3122915299195044,
+        -0.014789525007756484,
+        0.010728418788294577,
+        -0.014789525007757083,
+        1.3121013300824356,
+        -0.009933732509395733,
+        0.010728418788294471,
+        -0.009933732509395695,
+        1.3120540101878932
+      ]
+    },
+    {
+      "label": "force_minus_0_0.001",
+      "energy_ev": -119.25816327670735,
+      "max_force_ev_per_angstrom": 0.27293682022223725,
+      "virial_ev": [
+        1.3107529010093015,
+        -0.014068841485077544,
+        0.010195284984569088,
+        -0.014068841485077269,
+        1.31059290190227,
+        -0.009937567073764947,
+        0.010195284984569068,
+        -0.00993756707376498,
+        1.3105469560899168
+      ]
+    },
+    {
+      "label": "force_plus_1_0.001",
+      "energy_ev": -119.2581105222466,
+      "max_force_ev_per_angstrom": 0.27420418498530585,
+      "virial_ev": [
+        1.3109629562798006,
+        -0.013941154474416437,
+        0.010464204930117167,
+        -0.013941154474416599,
+        1.3107816343341134,
+        -0.009670143946324287,
+        0.010464204930117002,
+        -0.009670143946324344,
+        1.3107419630690313
+      ]
+    },
+    {
+      "label": "force_minus_1_0.001",
+      "energy_ev": -119.25780765860054,
+      "max_force_ev_per_angstrom": 0.28142587370566413,
+      "virial_ev": [
+        1.3120810598602208,
+        -0.014917228688456284,
+        0.010459371960750637,
+        -0.014917228688456524,
+        1.3119130004588841,
+        -0.010201238726794157,
+        0.010459371960750651,
+        -0.010201238726793955,
+        1.311858941438816
+      ]
+    },
+    {
+      "label": "force_plus_2_0.001",
+      "energy_ev": -119.25784716952063,
+      "max_force_ev_per_angstrom": 0.28049768472359676,
+      "virial_ev": [
+        1.3119352622951808,
+        -0.01442668160940957,
+        0.010948994300446558,
+        -0.0144266816094096,
+        1.3117601683818763,
+        -0.010294262567172816,
+        0.010948994300446564,
+        -0.010294262567173102,
+        1.3117194566015098
+      ]
+    },
+    {
+      "label": "force_minus_2_0.001",
+      "energy_ev": -119.2580710127679,
+      "max_force_ev_per_angstrom": 0.2751534632969467,
+      "virial_ev": [
+        1.311108723100658,
+        -0.014431545916663995,
+        0.009974694198706622,
+        -0.01443154591666346,
+        1.3109339730513514,
+        -0.009577120154011434,
+        0.009974694198706996,
+        -0.009577120154011456,
+        1.3108819302906078
+      ]
+    },
+    {
+      "label": "force_plus_0_0.0005",
+      "energy_ev": -119.25785946250775,
+      "max_force_ev_per_angstrom": 0.28019873169193193,
+      "virial_ev": [
+        1.3118975644097561,
+        -0.014609338127040811,
+        0.010595111078224808,
+        -0.01460933812704097,
+        1.31171506661195,
+        -0.009934710077154053,
+        0.010595111078224698,
+        -0.009934710077154045,
+        1.311668099493074
+      ]
+    },
+    {
+      "label": "force_minus_0_0.0005",
+      "energy_ev": -119.2580636500496,
+      "max_force_ev_per_angstrom": 0.27533896013856285,
+      "virial_ev": [
+        1.311128250724865,
+        -0.014248996657802833,
+        0.01032854435752858,
+        -0.014248996657802795,
+        1.3109608533430785,
+        -0.009936627341953922,
+        0.010328544357528564,
+        -0.009936627341954204,
+        1.3109145732448177
+      ]
+    },
+    {
+      "label": "force_plus_1_0.0005",
+      "energy_ev": -119.25803727248112,
+      "max_force_ev_per_angstrom": 0.27596788614043477,
+      "virial_ev": [
+        1.3112333301302421,
+        -0.014185151105896507,
+        0.01046302009603847,
+        -0.014185151105896448,
+        1.311055169096249,
+        -0.009802905495602122,
+        0.010463020096038833,
+        -0.009802905495602256,
+        1.311012084345178
+      ]
+    },
+    {
+      "label": "force_minus_1_0.0005",
+      "energy_ev": -119.25788584080527,
+      "max_force_ev_per_angstrom": 0.27957925552697294,
+      "virial_ev": [
+        1.311792381305864,
+        -0.01467318784648943,
+        0.010460603619406747,
+        -0.014673187846489499,
+        1.3116208515613703,
+        -0.010068452695830423,
+        0.010460603619406183,
+        -0.010068452695830423,
+        1.311570572950259
+      ]
+    },
+    {
+      "label": "force_plus_2_0.0005",
+      "energy_ev": -119.25790559606595,
+      "max_force_ev_per_angstrom": 0.2791124956709755,
+      "virial_ev": [
+        1.311719486452565,
+        -0.014427933948760735,
+        0.01070540065889437,
+        -0.01442793394876076,
+        1.3115444972752224,
+        -0.01011496457841861,
+        0.010705400658894084,
+        -0.010114964578418288,
+        1.3115007702961552
+      ]
+    },
+    {
+      "label": "force_minus_2_0.0005",
+      "energy_ev": -119.2580175175808,
+      "max_force_ev_per_angstrom": 0.2764399203679597,
+      "virial_ev": [
+        1.311306217297538,
+        -0.014430366094713692,
+        0.010218250958401566,
+        -0.01443036609471398,
+        1.3111314000419882,
+        -0.009756393625033461,
+        0.010218250958401648,
+        -0.009756393625033404,
+        1.3110820075954244
+      ]
+    },
+    {
+      "label": "strain_plus_1e-05",
+      "energy_ev": -119.25800156950795,
+      "max_force_ev_per_angstrom": 0.27772604359026065,
+      "virial_ev": [
+        1.3014869926333312,
+        -0.014427660319941252,
+        0.010460746475046757,
+        -0.014427660319940973,
+        1.3013122227232439,
+        -0.009934655075799357,
+        0.010460746475046887,
+        -0.009934655075799256,
+        1.3012657350017147
+      ]
+    },
+    {
+      "label": "strain_minus_1e-05",
+      "energy_ev": -119.25792288683584,
+      "max_force_ev_per_angstrom": 0.277793464855465,
+      "virial_ev": [
+        1.3215335220089084,
+        -0.014430664115785457,
+        0.010462892983883301,
+        -0.014430664115785261,
+        1.321358497941315,
+        -0.00993669509306138,
+        0.01046289298388349,
+        -0.009936695093061398,
+        1.3213117444913307
+      ]
+    },
+    {
+      "label": "strain_plus_5e-06",
+      "energy_ev": -119.25798201174558,
+      "max_force_ev_per_angstrom": 0.2777428974491285,
+      "virial_ev": [
+        1.3064982857019,
+        -0.014428411186453898,
+        0.010461283051497164,
+        -0.014428411186453924,
+        1.30632345227291,
+        -0.009935165028442192,
+        0.010461283051497138,
+        -0.009935165028442194,
+        1.3062768981633681
+      ]
+    },
+    {
+      "label": "strain_minus_5e-06",
+      "energy_ev": -119.25794267041371,
+      "max_force_ev_per_angstrom": 0.2777766080816405,
+      "virial_ev": [
+        1.3165215503632726,
+        -0.014429913084393375,
+        0.010462356305933774,
+        -0.014429913084393349,
+        1.316346589855524,
+        -0.009936185037079081,
+        0.010462356305933696,
+        -0.00993618503707915,
+        1.3162999028817264
+      ]
+    }
+  ],
+  "comparisons": {
+    "perfect_repeat": {
+      "max_abs_differences_E_F_V": [
+        0.0,
+        0.0,
+        8.881784197001252e-16
+      ],
+      "pass": true
+    },
+    "perturbed_repeat": {
+      "max_abs_differences_E_F_V": [
+        0.0,
+        0.0,
+        2.4424906541753444e-15
+      ],
+      "pass": true
+    },
+    "translation": {
+      "max_abs_differences_E_F_V": [
+        2.842170943040401e-14,
+        7.055987738535663e-15,
+        2.1094237467877974e-14
+      ],
+      "pass": true
+    },
+    "permutation": {
+      "max_abs_differences_E_F_V": [
+        0.0,
+        3.122502256758253e-16,
+        9.769962616701378e-15
+      ],
+      "pass": true
+    },
+    "cubic_rotation": {
+      "max_abs_differences_E_F_V": [
+        2.842170943040401e-14,
+        3.039235529911366e-15,
+        2.19824158875781e-14
+      ],
+      "pass": true
+    }
+  },
+  "force_finite_differences": [
+    {
+      "axis": 0,
+      "step_angstrom": 0.001,
+      "numerical_force": -0.20418774182218158,
+      "predicted_force": -0.20418747520817584,
+      "abs_error": 2.666140057339117e-07,
+      "tolerance": 0.001204187475208176
+    },
+    {
+      "axis": 1,
+      "step_angstrom": 0.001,
+      "numerical_force": 0.15143182302779223,
+      "predicted_force": 0.15143162678282654,
+      "abs_error": 1.962449656944809e-07,
+      "tolerance": 0.0011514316267828267
+    },
+    {
+      "axis": 2,
+      "step_angstrom": 0.001,
+      "numerical_force": -0.11192162363471425,
+      "predicted_force": -0.11192147856609302,
+      "abs_error": 1.4506862122676267e-07,
+      "tolerance": 0.001111921478566093
+    },
+    {
+      "axis": 0,
+      "step_angstrom": 0.0005,
+      "numerical_force": -0.20418754185413945,
+      "predicted_force": -0.20418747520817584,
+      "abs_error": 6.66459636089467e-08,
+      "tolerance": 0.001204187475208176
+    },
+    {
+      "axis": 1,
+      "step_angstrom": 0.0005,
+      "numerical_force": 0.15143167584596995,
+      "predicted_force": 0.15143162678282654,
+      "abs_error": 4.906314340913376e-08,
+      "tolerance": 0.0011514316267828267
+    },
+    {
+      "axis": 2,
+      "step_angstrom": 0.0005,
+      "numerical_force": -0.11192151484351598,
+      "predicted_force": -0.11192147856609302,
+      "abs_error": 3.6277422954533733e-08,
+      "tolerance": 0.001111921478566093
+    }
+  ],
+  "strain_finite_differences": [
+    {
+      "step": 1e-05,
+      "negative_energy_strain_derivative_ev": 3.9341336055542793,
+      "trace_virial_ev": 3.9341330003587816,
+      "abs_error_ev": 6.051954977159824e-07,
+      "tolerance_ev": 0.023934133000358782
+    },
+    {
+      "step": 5e-06,
+      "negative_energy_strain_derivative_ev": 3.934133187044608,
+      "trace_virial_ev": 3.9341330003587816,
+      "abs_error_ev": 1.8668582635328335e-07,
+      "tolerance_ev": 0.023934133000358782
+    }
+  ],
+  "hashes_after": {
+    "original": "af467cda5c477a7b8eb6d4b2398e7588ec73b8656d1bd34d7042b22691bacb44",
+    "converted": "ca4f6bf253998012e41d3a2d33c5d0d27ee9ba1a374ec520027bb6d899d3d0b5",
+    "deep_pot_source": "42a3b4ca5343e3da73f8bbc0eb292136b422776faaa5d29a4c823761d432c8b8",
+    "deep_eval_source": "5efb935848431350c4e1a89fc93ed74bc765b96a8b14ec74a829ec049f7aa139"
+  },
+  "model_evaluation_count": 23,
+  "limitations": [
+    "No comparison against an original-version runtime or DFT reference",
+    "No equation of state, relaxation, vacancy, training or Agent run",
+    "3.63 angstrom is an initial input, not an equilibrium result",
+    "Finite differences cover atom 0 xyz and hydrostatic strain only",
+    "A small periodic cell checks the interface, not size convergence"
+  ],
+  "elapsed_seconds": 135.72091305535287,
+  "ended_at_utc": "2026-12-01T15:54:37.016606+00:00"
+}

@@ -1,0 +1,1412 @@
+{
+  "timestamp_utc": "2026-12-01T16:22:43.074194+00:00",
+  "scope": "same-runtime deterministic replay, not independent DFT accuracy",
+  "archive_verification": [
+    {
+      "run": "20261201_C01_box_compat",
+      "verified_files": 16,
+      "pass": true
+    },
+    {
+      "run": "20261201_C02_materials",
+      "verified_files": 15,
+      "pass": true
+    },
+    {
+      "run": "20261201_C03_materials_fix",
+      "verified_files": 42,
+      "pass": true
+    },
+    {
+      "run": "20261201_C04_size",
+      "verified_files": 42,
+      "pass": true
+    },
+    {
+      "run": "20261201_C05_validation",
+      "verified_files": 14,
+      "pass": true
+    },
+    {
+      "run": "20261201_C06_zero_pressure",
+      "verified_files": 23,
+      "pass": true
+    },
+    {
+      "run": "20261201_C07_replay",
+      "verified_files": 90,
+      "pass": true
+    }
+  ],
+  "metric_comparisons": {
+    "lattice_angstrom": {
+      "actual": 3.6346701787868265,
+      "reference": 3.6346701787868265,
+      "absolute_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    "volume_a3_per_atom": {
+      "actual": 12.00425001388347,
+      "reference": 12.00425001388347,
+      "absolute_error": 0.0,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    "cohesive_ev_per_atom": {
+      "actual": -3.7097945039644498,
+      "reference": -3.7097945039644498,
+      "absolute_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    "fixed_vacancy_500_ev": {
+      "actual": 1.0000762493700677,
+      "reference": 1.0000762493700677,
+      "absolute_error": 0.0,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    "zero_pressure_vacancy_27_ev": {
+      "actual": 0.9897415666631701,
+      "reference": 0.9897415666630849,
+      "absolute_error": 8.526512829121202e-14,
+      "tolerance": 1e-05,
+      "pass": true
+    }
+  },
+  "arrays": [
+    {
+      "stage": "compatibility",
+      "file": "singlepoint_arrays.npz",
+      "array": "energy",
+      "shape": [
+        1,
+        1
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "compatibility",
+      "file": "singlepoint_arrays.npz",
+      "array": "force",
+      "shape": [
+        1,
+        32,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "compatibility",
+      "file": "singlepoint_arrays.npz",
+      "array": "virial",
+      "shape": [
+        1,
+        9
+      ],
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "compatibility",
+      "file": "singlepoint_arrays.npz",
+      "array": "atom_energy",
+      "shape": [
+        1,
+        32,
+        1
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "compatibility",
+      "file": "singlepoint_arrays.npz",
+      "array": "atom_virial",
+      "shape": [
+        1,
+        32,
+        9
+      ],
+      "max_absolute_difference": 5.551115123125783e-17,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "compatibility",
+      "file": "singlepoint_arrays.npz",
+      "array": "perturbed_energy",
+      "shape": [
+        1,
+        1
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "compatibility",
+      "file": "singlepoint_arrays.npz",
+      "array": "perturbed_force",
+      "shape": [
+        1,
+        32,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "compatibility",
+      "file": "singlepoint_arrays.npz",
+      "array": "perturbed_virial",
+      "shape": [
+        1,
+        9
+      ],
+      "max_absolute_difference": 1.9984014443252818e-15,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "compatibility",
+      "file": "singlepoint_arrays.npz",
+      "array": "perturbed_atom_energy",
+      "shape": [
+        1,
+        32,
+        1
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "compatibility",
+      "file": "singlepoint_arrays.npz",
+      "array": "perturbed_atom_virial",
+      "shape": [
+        1,
+        32,
+        9
+      ],
+      "max_absolute_difference": 8.326672684688674e-17,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "bulk32_arrays.npz",
+      "array": "initial",
+      "shape": [
+        32,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "bulk32_arrays.npz",
+      "array": "final",
+      "shape": [
+        32,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "bulk32_arrays.npz",
+      "array": "cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "bulk32_arrays.npz",
+      "array": "forces",
+      "shape": [
+        32,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "bulk32_arrays.npz",
+      "array": "atom_energy",
+      "shape": [
+        32
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "bulk32_arrays.npz",
+      "array": "atom_virial",
+      "shape": [
+        32,
+        9
+      ],
+      "max_absolute_difference": 8.326672684688674e-17,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional2_arrays.npz",
+      "array": "initial",
+      "shape": [
+        31,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional2_arrays.npz",
+      "array": "final",
+      "shape": [
+        31,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional2_arrays.npz",
+      "array": "cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional2_arrays.npz",
+      "array": "forces",
+      "shape": [
+        31,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional2_arrays.npz",
+      "array": "atom_energy",
+      "shape": [
+        31
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional2_arrays.npz",
+      "array": "atom_virial",
+      "shape": [
+        31,
+        9
+      ],
+      "max_absolute_difference": 2.220446049250313e-16,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional2_displacements.npz",
+      "array": "initial_distances",
+      "shape": [
+        31
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional2_displacements.npz",
+      "array": "displacement",
+      "shape": [
+        31,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional2_displacements.npz",
+      "array": "radial_displacement",
+      "shape": [
+        31
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional2_displacements.npz",
+      "array": "first_shell",
+      "shape": [
+        31
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 0.0,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional3_arrays.npz",
+      "array": "initial",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional3_arrays.npz",
+      "array": "final",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional3_arrays.npz",
+      "array": "cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional3_arrays.npz",
+      "array": "forces",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional3_arrays.npz",
+      "array": "atom_energy",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional3_arrays.npz",
+      "array": "atom_virial",
+      "shape": [
+        107,
+        9
+      ],
+      "max_absolute_difference": 1.1102230246251565e-16,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional3_displacements.npz",
+      "array": "initial_distances",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional3_displacements.npz",
+      "array": "displacement",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional3_displacements.npz",
+      "array": "radial_displacement",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_conventional3_displacements.npz",
+      "array": "first_shell",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 0.0,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_primitive3_arrays.npz",
+      "array": "initial",
+      "shape": [
+        26,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_primitive3_arrays.npz",
+      "array": "final",
+      "shape": [
+        26,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_primitive3_arrays.npz",
+      "array": "cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_primitive3_arrays.npz",
+      "array": "forces",
+      "shape": [
+        26,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_primitive3_arrays.npz",
+      "array": "atom_energy",
+      "shape": [
+        26
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_primitive3_arrays.npz",
+      "array": "atom_virial",
+      "shape": [
+        26,
+        9
+      ],
+      "max_absolute_difference": 3.885780586188048e-16,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_primitive3_displacements.npz",
+      "array": "initial_distances",
+      "shape": [
+        26
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_primitive3_displacements.npz",
+      "array": "displacement",
+      "shape": [
+        26,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_primitive3_displacements.npz",
+      "array": "radial_displacement",
+      "shape": [
+        26
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "baseline",
+      "file": "vacancy_primitive3_displacements.npz",
+      "array": "first_shell",
+      "shape": [
+        26
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 0.0,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_perturbed_tight_arrays.npz",
+      "array": "initial",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_perturbed_tight_arrays.npz",
+      "array": "final",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_perturbed_tight_arrays.npz",
+      "array": "cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_perturbed_tight_arrays.npz",
+      "array": "forces",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_perturbed_tight_arrays.npz",
+      "array": "atom_energy",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_perturbed_tight_arrays.npz",
+      "array": "atom_virial",
+      "shape": [
+        107,
+        9
+      ],
+      "max_absolute_difference": 6.071532165918825e-17,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_perturbed_tight_displacements.npz",
+      "array": "initial_distances",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_perturbed_tight_displacements.npz",
+      "array": "displacement",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_perturbed_tight_displacements.npz",
+      "array": "radial_displacement",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_perturbed_tight_displacements.npz",
+      "array": "first_shell",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 0.0,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_tight_arrays.npz",
+      "array": "initial",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_tight_arrays.npz",
+      "array": "final",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_tight_arrays.npz",
+      "array": "cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_tight_arrays.npz",
+      "array": "forces",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_tight_arrays.npz",
+      "array": "atom_energy",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_tight_arrays.npz",
+      "array": "atom_virial",
+      "shape": [
+        107,
+        9
+      ],
+      "max_absolute_difference": 5.551115123125783e-17,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_tight_displacements.npz",
+      "array": "initial_distances",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_tight_displacements.npz",
+      "array": "displacement",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_tight_displacements.npz",
+      "array": "radial_displacement",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n108_tight_displacements.npz",
+      "array": "first_shell",
+      "shape": [
+        107
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 0.0,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n256_standard_arrays.npz",
+      "array": "initial",
+      "shape": [
+        255,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n256_standard_arrays.npz",
+      "array": "final",
+      "shape": [
+        255,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n256_standard_arrays.npz",
+      "array": "cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n256_standard_arrays.npz",
+      "array": "forces",
+      "shape": [
+        255,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n256_standard_arrays.npz",
+      "array": "atom_energy",
+      "shape": [
+        255
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n256_standard_arrays.npz",
+      "array": "atom_virial",
+      "shape": [
+        255,
+        9
+      ],
+      "max_absolute_difference": 1.1102230246251565e-16,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n256_standard_displacements.npz",
+      "array": "initial_distances",
+      "shape": [
+        255
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n256_standard_displacements.npz",
+      "array": "displacement",
+      "shape": [
+        255,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n256_standard_displacements.npz",
+      "array": "radial_displacement",
+      "shape": [
+        255
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n256_standard_displacements.npz",
+      "array": "first_shell",
+      "shape": [
+        255
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 0.0,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n500_standard_arrays.npz",
+      "array": "initial",
+      "shape": [
+        499,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n500_standard_arrays.npz",
+      "array": "final",
+      "shape": [
+        499,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n500_standard_arrays.npz",
+      "array": "cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n500_standard_arrays.npz",
+      "array": "forces",
+      "shape": [
+        499,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n500_standard_arrays.npz",
+      "array": "atom_energy",
+      "shape": [
+        499
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n500_standard_arrays.npz",
+      "array": "atom_virial",
+      "shape": [
+        499,
+        9
+      ],
+      "max_absolute_difference": 2.1510571102112408e-16,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n500_standard_displacements.npz",
+      "array": "initial_distances",
+      "shape": [
+        499
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n500_standard_displacements.npz",
+      "array": "displacement",
+      "shape": [
+        499,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n500_standard_displacements.npz",
+      "array": "radial_displacement",
+      "shape": [
+        499
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "size",
+      "file": "vacancy_n500_standard_displacements.npz",
+      "array": "first_shell",
+      "shape": [
+        499
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 0.0,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n108_arrays.npz",
+      "array": "initial",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n108_arrays.npz",
+      "array": "initial_cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n108_arrays.npz",
+      "array": "final",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 5.665242801294793e-26,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n108_arrays.npz",
+      "array": "cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n108_arrays.npz",
+      "array": "forces",
+      "shape": [
+        107,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n108_arrays.npz",
+      "array": "virial",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 8.992806499463768e-15,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n500_arrays.npz",
+      "array": "initial",
+      "shape": [
+        499,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n500_arrays.npz",
+      "array": "initial_cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n500_arrays.npz",
+      "array": "final",
+      "shape": [
+        499,
+        3
+      ],
+      "max_absolute_difference": 1.0975849296102069e-07,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n500_arrays.npz",
+      "array": "cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 6.544087938209486e-09,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n500_arrays.npz",
+      "array": "forces",
+      "shape": [
+        499,
+        3
+      ],
+      "max_absolute_difference": 6.764750238685515e-07,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n500_arrays.npz",
+      "array": "virial",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 5.933214182805114e-06,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": false
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_primitive_n27_arrays.npz",
+      "array": "initial",
+      "shape": [
+        26,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_primitive_n27_arrays.npz",
+      "array": "initial_cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_primitive_n27_arrays.npz",
+      "array": "final",
+      "shape": [
+        26,
+        3
+      ],
+      "max_absolute_difference": 6.544310426903621e-09,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_primitive_n27_arrays.npz",
+      "array": "cell",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 3.831433836865017e-09,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_primitive_n27_arrays.npz",
+      "array": "forces",
+      "shape": [
+        26,
+        3
+      ],
+      "max_absolute_difference": 3.30419994875936e-08,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    },
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_primitive_n27_arrays.npz",
+      "array": "virial",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 6.330200127344834e-07,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": true
+    }
+  ],
+  "eos_max_absolute_difference": 2.1316282072803006e-14,
+  "eos_tolerance": 1e-10,
+  "pass": false
+}

@@ -1,0 +1,16 @@
+models/
+runtime/
+download-cache/
+outputs/
+*.pb
+*.pbtxt
+*.zip
+*.tar
+*.tar.gz
+*.pem
+*.key
+.env
+.env.*
+slurm-*.out
+slurm-*.err
+__pycache__/

@@ -1,0 +1,132 @@
+{
+  "equilibrium": {
+    "lattice_angstrom": 3.6346701787868265,
+    "volume_a3_per_atom": 12.00425001388347,
+    "energy_ev_per_atom": -3.7271382431138287,
+    "pressure_gpa": -4.243278850532032e-06,
+    "fmax_ev_per_angstrom": 1.0419730835155729e-14,
+    "bulk_modulus_fd_gpa": 137.89468823589104,
+    "birch_murnaghan_parameters_E0_V0_B0_Bprime": [
+      -3.7271502489339263,
+      12.003820600476342,
+      0.8643412895086398,
+      4.805072258502551
+    ],
+    "birch_murnaghan_bulk_gpa": 138.4827417852172,
+    "birch_murnaghan_rmse_ev_per_atom": 9.739057297019386e-06,
+    "fit_point_count": 8
+  },
+  "paper_comparison": [
+    {
+      "property": "V0 / A^3 per atom",
+      "this_work": 12.00425001388347,
+      "paper_DP": 12.004,
+      "paper_DFT": 12.0,
+      "condition": "0 K perfect FCC",
+      "difference_vs_paper_DP": 0.0002500138834697907
+    },
+    {
+      "property": "E_bulk - E_isolated / eV per atom",
+      "this_work": -3.7097945039644498,
+      "paper_DP": -3.7098,
+      "paper_DFT": -3.712,
+      "condition": "single atom in 19 A box",
+      "difference_vs_paper_DP": 5.496035550223155e-06
+    },
+    {
+      "property": "vacancy formation / eV",
+      "this_work": 0.9897415666630849,
+      "paper_DP": 0.99,
+      "paper_DFT": 1.02,
+      "condition": "27-atom primitive supercell before removal; zero pressure",
+      "difference_vs_paper_DP": -0.0002584333369151093
+    }
+  ],
+  "full_replay_status": "WORKFLOW_PASS",
+  "full_replay_seconds": 199.06843498256058,
+  "full_replay_comparisons": {
+    "lattice_angstrom": {
+      "actual": 3.6346701787868265,
+      "reference": 3.6346701787868265,
+      "absolute_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    "volume_a3_per_atom": {
+      "actual": 12.00425001388347,
+      "reference": 12.00425001388347,
+      "absolute_error": 0.0,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    "cohesive_ev_per_atom": {
+      "actual": -3.7097945039644498,
+      "reference": -3.7097945039644498,
+      "absolute_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    "fixed_vacancy_500_ev": {
+      "actual": 1.0000762493700677,
+      "reference": 1.0000762493700677,
+      "absolute_error": 0.0,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    "zero_pressure_vacancy_27_ev": {
+      "actual": 0.9897415666631701,
+      "reference": 0.9897415666630849,
+      "absolute_error": 8.526512829121202e-14,
+      "tolerance": 1e-05,
+      "pass": true
+    }
+  },
+  "strict_array_comparison_pass": false,
+  "strict_array_total": 104,
+  "strict_array_failed": [
+    {
+      "stage": "zero_pressure",
+      "file": "zero_pressure_conventional_n500_arrays.npz",
+      "array": "virial",
+      "shape": [
+        3,
+        3
+      ],
+      "max_absolute_difference": 5.933214182805114e-06,
+      "absolute_tolerance": 1e-06,
+      "units": "native saved array units; no relative tolerance",
+      "pass": false
+    }
+  ],
+  "snapshot_diagnostic_status": "DIAGNOSTIC_PASS",
+  "snapshot_diagnostic_checks": 23,
+  "fixed_cell_vacancy_500_ev": 1.0000762493700677,
+  "size_256_to_500_difference_ev": 0.0008648059280176312,
+  "force_tightening_difference_ev": 1.7922729966812767e-10,
+  "perturbed_start_difference_ev": 1.1368683772161603e-12,
+  "initial_checks": 24,
+  "extended_checks": 42,
+  "zero_pressure_cases": [
+    {
+      "perfect_atoms": 27,
+      "formation_energy_ev": 0.9897415666630849,
+      "relaxation_volume_a3": -4.341565690222922,
+      "fmax_ev_per_angstrom": 9.471719350233715e-08,
+      "max_absolute_stress_gpa": 6.304679981491802e-07
+    },
+    {
+      "perfect_atoms": 108,
+      "formation_energy_ev": 0.9959461192976278,
+      "relaxation_volume_a3": -4.26302203918317,
+      "fmax_ev_per_angstrom": 2.862922023100418e-08,
+      "max_absolute_stress_gpa": 9.144255151494597e-08
+    },
+    {
+      "perfect_atoms": 500,
+      "formation_energy_ev": 0.9987883118842547,
+      "relaxation_volume_a3": -4.243207379890009,
+      "fmax_ev_per_angstrom": 1.0436961511856681e-06,
+      "max_absolute_stress_gpa": 1.5970954204861723e-07
+    }
+  ]
+}

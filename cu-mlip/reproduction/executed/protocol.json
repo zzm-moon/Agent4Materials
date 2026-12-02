@@ -1,0 +1,10 @@
+{
+  "mode": "complete deterministic replay in a fresh process",
+  "automatic_retries": 0,
+  "walltime_seconds": 600,
+  "internal_timeout_seconds": 480,
+  "stages": ["compatibility", "baseline", "size", "extended", "zero_pressure"],
+  "gate_sources": ["C01", "C02/C03", "C04", "C05", "C06"],
+  "reference_metrics_source": "Previously executed same-model results, not literature targets",
+  "note": "All stages preserve prior physical gates; same model and existing runtime."
+}

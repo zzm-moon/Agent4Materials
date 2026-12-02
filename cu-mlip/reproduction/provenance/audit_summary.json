@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-12-01T16:22:43.741468+00:00",
+  "no_active_side_project_jobs": true,
+  "preserved_hashes_match": true,
+  "executed_bundle_matches_transfer_receipt": true,
+  "local_files_with_documented_upload_lf_normalization": [
+    "reference_metrics.json"
+  ],
+  "array_checks": 104,
+  "npz_files": 19,
+  "archives": 7,
+  "archived_files_verified": 242,
+  "comparison_pass": false
+}

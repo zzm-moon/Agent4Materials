@@ -1,0 +1,9 @@
+{
+  "url": "https://raw.githubusercontent.com/deepmodeling/deepmd-kit/v2.2.11/deepmd/utils/convert.py",
+  "retrieved_at_utc": "2026-11-30T15:33:50.377583+00:00",
+  "bytes": 12334,
+  "sha256": "aa21690a8de398d665c154dfdd4bb911aaa835536c8532925a4f3abb721c4999",
+  "license": "LGPL-3.0-or-later",
+  "local_file": "deepmd_convert_v2_2_11.upstream.py",
+  "unmodified": true
+}

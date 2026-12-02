@@ -1,0 +1,15 @@
+{
+  "reason": "The completed workflow passed its five property gates, but one of 104 post-hoc uniform array comparisons failed: N500 zero-pressure virial differs by 5.933214182805114e-6 eV, exceeding 1e-6 eV. Preserve the failed gate and diagnose at identical saved geometries.",
+  "max_submissions": 1,
+  "automatic_retries": 0,
+  "walltime_seconds": 600,
+  "internal_timeout_seconds": 480,
+  "cpus": 2,
+  "memory_gib": 4,
+  "gpus": 0,
+  "max_model_evaluations": 8,
+  "same_geometry_forces_and_virial_atol": 1e-8,
+  "force_gate_ev_per_angstrom": 1e-5,
+  "all_component_stress_gate_gpa": 0.001,
+  "change_original_uniform_array_gate": false
+}

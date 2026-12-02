@@ -1,0 +1,467 @@
+{
+  "status": "CONVERGENCE_PASS",
+  "checks": {
+    "vacancy_n256_standard_force": true,
+    "vacancy_n256_standard_bulk_reference": true,
+    "vacancy_n500_standard_force": true,
+    "vacancy_n500_standard_bulk_reference": true,
+    "vacancy_n108_tight_force": true,
+    "vacancy_n108_tight_bulk_reference": true,
+    "vacancy_n108_perturbed_tight_force": true,
+    "vacancy_n108_perturbed_tight_bulk_reference": true,
+    "size_convergence_10mev": true,
+    "tight_force_energy_stability": true,
+    "perturbed_start_energy_stability": true,
+    "isolated_box_invariance": true
+  },
+  "lattice_angstrom": 3.6346701787868265,
+  "cases": [
+    {
+      "label": "vacancy_n256_standard",
+      "perfect_atoms": 256,
+      "defective_atoms": 255,
+      "formation_energy_ev": 1.0009410552980853,
+      "relaxation": {
+        "label": "vacancy_n256_standard",
+        "atoms": 255,
+        "energy_ev": -949.4193109387269,
+        "initial_energy_ev": -949.389565735528,
+        "fmax_ev_per_angstrom": 6.1190620134450605e-06,
+        "force_tolerance_ev_per_angstrom": 0.0001,
+        "converged": true,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "iterations": 10,
+        "evaluations": 13,
+        "pressure_gpa": -0.18947596180826443,
+        "history": [
+          {
+            "evaluation": 0,
+            "energy_ev": -949.389565735528,
+            "fmax": 0.12482860108872436
+          },
+          {
+            "evaluation": 1,
+            "energy_ev": -946.5058258284412,
+            "fmax": 1.8289176984953017
+          },
+          {
+            "evaluation": 2,
+            "energy_ev": -949.4132471015371,
+            "fmax": 0.031636565988771945
+          },
+          {
+            "evaluation": 3,
+            "energy_ev": -949.4174579905274,
+            "fmax": 0.014924519083944147
+          },
+          {
+            "evaluation": 4,
+            "energy_ev": -949.4189467805337,
+            "fmax": 0.007255038793758575
+          },
+          {
+            "evaluation": 5,
+            "energy_ev": -949.4192420024691,
+            "fmax": 0.0045386613767095085
+          },
+          {
+            "evaluation": 6,
+            "energy_ev": -949.4193053577171,
+            "fmax": 0.0016281234153749785
+          },
+          {
+            "evaluation": 7,
+            "energy_ev": -949.4193106135557,
+            "fmax": 0.0001813456806514719
+          },
+          {
+            "evaluation": 8,
+            "energy_ev": -949.4193108079731,
+            "fmax": 0.00011800049564412806
+          },
+          {
+            "evaluation": 9,
+            "energy_ev": -949.419310932795,
+            "fmax": 3.287103000378469e-05
+          },
+          {
+            "evaluation": 10,
+            "energy_ev": -949.4193109271864,
+            "fmax": 5.736617910930113e-05
+          },
+          {
+            "evaluation": 11,
+            "energy_ev": -949.4193109377741,
+            "fmax": 2.1027581925911623e-05
+          },
+          {
+            "evaluation": 12,
+            "energy_ev": -949.4193109387269,
+            "fmax": 6.1190620134450605e-06
+          }
+        ]
+      },
+      "bulk_reference_ev_per_atom": -3.7271382431138234,
+      "nearest_shell_mean_radial_displacement_angstrom": -0.025749352748607127,
+      "nearest_shell_std_radial_displacement_angstrom": 1.0960487566417122e-15,
+      "max_displacement_angstrom": 0.02574935274860896
+    },
+    {
+      "label": "vacancy_n500_standard",
+      "perfect_atoms": 500,
+      "defective_atoms": 499,
+      "formation_energy_ev": 1.0000762493700677,
+      "relaxation": {
+        "label": "vacancy_n500_standard",
+        "atoms": 499,
+        "energy_ev": -1858.8419070644256,
+        "initial_energy_ev": -1858.8112963278518,
+        "fmax_ev_per_angstrom": 4.86277847134081e-06,
+        "force_tolerance_ev_per_angstrom": 0.0001,
+        "converged": true,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "iterations": 13,
+        "evaluations": 15,
+        "pressure_gpa": -0.09719705126043786,
+        "history": [
+          {
+            "evaluation": 0,
+            "energy_ev": -1858.8112963278518,
+            "fmax": 0.12472999884008065
+          },
+          {
+            "evaluation": 1,
+            "energy_ev": -1855.9311466990007,
+            "fmax": 1.8234010371085252
+          },
+          {
+            "evaluation": 2,
+            "energy_ev": -1858.835042796163,
+            "fmax": 0.0318877853653909
+          },
+          {
+            "evaluation": 3,
+            "energy_ev": -1858.839266375151,
+            "fmax": 0.015063532129886524
+          },
+          {
+            "evaluation": 4,
+            "energy_ev": -1858.8410080610786,
+            "fmax": 0.007479435733489432
+          },
+          {
+            "evaluation": 5,
+            "energy_ev": -1858.8416421827687,
+            "fmax": 0.004614267004610867
+          },
+          {
+            "evaluation": 6,
+            "energy_ev": -1858.8418490922732,
+            "fmax": 0.0027035326265792674
+          },
+          {
+            "evaluation": 7,
+            "energy_ev": -1858.8418956609169,
+            "fmax": 0.0010934701669413993
+          },
+          {
+            "evaluation": 8,
+            "energy_ev": -1858.841904765628,
+            "fmax": 0.0003155039611748317
+          },
+          {
+            "evaluation": 9,
+            "energy_ev": -1858.8419063643082,
+            "fmax": 0.0003162309470271633
+          },
+          {
+            "evaluation": 10,
+            "energy_ev": -1858.841906855374,
+            "fmax": 0.00011422620207014573
+          },
+          {
+            "evaluation": 11,
+            "energy_ev": -1858.8419070116931,
+            "fmax": 8.265877886302673e-05
+          },
+          {
+            "evaluation": 12,
+            "energy_ev": -1858.841907058467,
+            "fmax": 4.948003181209872e-05
+          },
+          {
+            "evaluation": 13,
+            "energy_ev": -1858.8419070633915,
+            "fmax": 1.517770073569864e-05
+          },
+          {
+            "evaluation": 14,
+            "energy_ev": -1858.8419070644256,
+            "fmax": 4.86277847134081e-06
+          }
+        ]
+      },
+      "bulk_reference_ev_per_atom": -3.727138243113819,
+      "nearest_shell_mean_radial_displacement_angstrom": -0.02621590281431631,
+      "nearest_shell_std_radial_displacement_angstrom": 7.245020210780138e-16,
+      "max_displacement_angstrom": 0.026215902814317817
+    },
+    {
+      "label": "vacancy_n108_tight",
+      "perfect_atoms": 108,
+      "defective_atoms": 107,
+      "formation_energy_ev": 1.0019149869340254,
+      "relaxation": {
+        "label": "vacancy_n108_tight",
+        "atoms": 107,
+        "energy_ev": -397.8018770262455,
+        "initial_energy_ev": -397.7731857034028,
+        "fmax_ev_per_angstrom": 6.97127736500219e-07,
+        "force_tolerance_ev_per_angstrom": 1e-05,
+        "converged": true,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "iterations": 9,
+        "evaluations": 12,
+        "pressure_gpa": -0.44727758070977636,
+        "history": [
+          {
+            "evaluation": 0,
+            "energy_ev": -397.7731857034028,
+            "fmax": 0.1247207862407577
+          },
+          {
+            "evaluation": 1,
+            "energy_ev": -394.9380988592431,
+            "fmax": 1.7932471053668873
+          },
+          {
+            "evaluation": 2,
+            "energy_ev": -397.7976692951691,
+            "fmax": 0.030928288238955787
+          },
+          {
+            "evaluation": 3,
+            "energy_ev": -397.801304062288,
+            "fmax": 0.013280964469750935
+          },
+          {
+            "evaluation": 4,
+            "energy_ev": -397.8018580863234,
+            "fmax": 0.006004565606993407
+          },
+          {
+            "evaluation": 5,
+            "energy_ev": -397.8018716337327,
+            "fmax": 0.003617000099154393
+          },
+          {
+            "evaluation": 6,
+            "energy_ev": -397.80187690686273,
+            "fmax": 0.00022179381737771369
+          },
+          {
+            "evaluation": 7,
+            "energy_ev": -397.8018769920067,
+            "fmax": 0.00012792025899005706
+          },
+          {
+            "evaluation": 8,
+            "energy_ev": -397.8018770260663,
+            "fmax": 8.895231027154847e-06
+          },
+          {
+            "evaluation": 9,
+            "energy_ev": -397.80187702609436,
+            "fmax": 1.0118373818944048e-05
+          },
+          {
+            "evaluation": 10,
+            "energy_ev": -397.80187702624005,
+            "fmax": 1.8063288625577994e-06
+          },
+          {
+            "evaluation": 11,
+            "energy_ev": -397.8018770262455,
+            "fmax": 6.97127736500219e-07
+          }
+        ]
+      },
+      "bulk_reference_ev_per_atom": -3.7271382431138274,
+      "nearest_shell_mean_radial_displacement_angstrom": -0.024711512368466377,
+      "nearest_shell_std_radial_displacement_angstrom": 3.413866458090562e-16,
+      "max_displacement_angstrom": 0.024711512368466675
+    },
+    {
+      "label": "vacancy_n108_perturbed_tight",
+      "perfect_atoms": 108,
+      "defective_atoms": 107,
+      "formation_energy_ev": 1.0019149869328885,
+      "relaxation": {
+        "label": "vacancy_n108_perturbed_tight",
+        "atoms": 107,
+        "energy_ev": -397.80187702624664,
+        "initial_energy_ev": -397.7474909009337,
+        "fmax_ev_per_angstrom": 4.239276502564379e-07,
+        "force_tolerance_ev_per_angstrom": 1e-05,
+        "converged": true,
+        "optimizer_success": true,
+        "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "iterations": 21,
+        "evaluations": 25,
+        "pressure_gpa": -0.44727751964576856,
+        "history": [
+          {
+            "evaluation": 0,
+            "energy_ev": -397.7474909009337,
+            "fmax": 0.1697703528898551
+          },
+          {
+            "evaluation": 1,
+            "energy_ev": -394.7319559347351,
+            "fmax": 1.6739116160689063
+          },
+          {
+            "evaluation": 2,
+            "energy_ev": -397.79224823921055,
+            "fmax": 0.059675334509876006
+          },
+          {
+            "evaluation": 3,
+            "energy_ev": -397.8000026342014,
+            "fmax": 0.02312182914884867
+          },
+          {
+            "evaluation": 4,
+            "energy_ev": -397.80154636924846,
+            "fmax": 0.009179113244735073
+          },
+          {
+            "evaluation": 5,
+            "energy_ev": -397.8017650781062,
+            "fmax": 0.006920332018116664
+          },
+          {
+            "evaluation": 6,
+            "energy_ev": -397.8018402684864,
+            "fmax": 0.002128517922778868
+          },
+          {
+            "evaluation": 7,
+            "energy_ev": -397.80185775316,
+            "fmax": 0.0017938240385766092
+          },
+          {
+            "evaluation": 8,
+            "energy_ev": -397.8018739242056,
+            "fmax": 0.0013209694534479378
+          },
+          {
+            "evaluation": 9,
+            "energy_ev": -397.8018718307617,
+            "fmax": 0.0018310610988148143
+          },
+          {
+            "evaluation": 10,
+            "energy_ev": -397.8018763263563,
+            "fmax": 0.0004076434919826481
+          },
+          {
+            "evaluation": 11,
+            "energy_ev": -397.80187674041247,
+            "fmax": 0.00018826964965544326
+          },
+          {
+            "evaluation": 12,
+            "energy_ev": -397.8018769075018,
+            "fmax": 0.00012499174619870192
+          },
+          {
+            "evaluation": 13,
+            "energy_ev": -397.80187699913296,
+            "fmax": 0.00010333295132953809
+          },
+          {
+            "evaluation": 14,
+            "energy_ev": -397.8018769958848,
+            "fmax": 0.00013575028483010985
+          },
+          {
+            "evaluation": 15,
+            "energy_ev": -397.8018770176038,
+            "fmax": 4.7459246925790315e-05
+          },
+          {
+            "evaluation": 16,
+            "energy_ev": -397.8018770234955,
+            "fmax": 2.026150023106764e-05
+          },
+          {
+            "evaluation": 17,
+            "energy_ev": -397.801877025029,
+            "fmax": 1.2767372547002879e-05
+          },
+          {
+            "evaluation": 18,
+            "energy_ev": -397.8018770258592,
+            "fmax": 1.0824474420057637e-05
+          },
+          {
+            "evaluation": 19,
+            "energy_ev": -397.8018770260222,
+            "fmax": 1.1686979272887569e-05
+          },
+          {
+            "evaluation": 20,
+            "energy_ev": -397.80187702621305,
+            "fmax": 2.228305719979702e-06
+          },
+          {
+            "evaluation": 21,
+            "energy_ev": -397.80187702622607,
+            "fmax": 1.7160747132710173e-06
+          },
+          {
+            "evaluation": 22,
+            "energy_ev": -397.80187702623937,
+            "fmax": 1.1674184925213706e-06
+          },
+          {
+            "evaluation": 23,
+            "energy_ev": -397.80187702624374,
+            "fmax": 1.8760829904502535e-06
+          },
+          {
+            "evaluation": 24,
+            "energy_ev": -397.80187702624664,
+            "fmax": 4.239276502564379e-07
+          }
+        ]
+      },
+      "bulk_reference_ev_per_atom": -3.7271382431138274,
+      "nearest_shell_mean_radial_displacement_angstrom": -0.02471148455970303,
+      "nearest_shell_std_radial_displacement_angstrom": 6.339323248160223e-08,
+      "max_displacement_angstrom": 0.024711601429576343
+    }
+  ],
+  "size_256_to_500_difference_ev": 0.0008648059280176312,
+  "force_tightening_difference_ev": 1.7922729966812767e-10,
+  "perturbed_start_difference_ev": 1.1368683772161603e-12,
+  "isolated_atom": [
+    {
+      "box_angstrom": 19.0,
+      "energy_ev": -0.017343739149378923,
+      "fmax": 0.0
+    },
+    {
+      "box_angstrom": 25.0,
+      "energy_ev": -0.017343739149378923,
+      "fmax": 0.0
+    }
+  ],
+  "cohesive_energy_bulk_minus_isolated_ev": -3.7097945039644498,
+  "evaluations": 75,
+  "elapsed_seconds": 66.55614749714732
+}

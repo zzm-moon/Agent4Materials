@@ -1,0 +1,4 @@
+﻿property,this_work,paper_DP,paper_DFT,condition,difference_vs_paper_DP
+V0 / A^3 per atom,12.00425001388347,12.004,12.0,0 K perfect FCC,0.0002500138834697907
+E_bulk - E_isolated / eV per atom,-3.7097945039644498,-3.7098,-3.712,single atom in 19 A box,5.496035550223155e-06
+vacancy formation / eV,0.9897415666630849,0.99,1.02,27-atom primitive supercell before removal; zero pressure,-0.0002584333369151093

@@ -1,0 +1,22 @@
+{
+  "lattice_angstrom": {
+    "value": 3.6346701787868265,
+    "tolerance": 1e-06
+  },
+  "volume_a3_per_atom": {
+    "value": 12.00425001388347,
+    "tolerance": 1e-05
+  },
+  "cohesive_ev_per_atom": {
+    "value": -3.7097945039644498,
+    "tolerance": 1e-06
+  },
+  "fixed_vacancy_500_ev": {
+    "value": 1.0000762493700677,
+    "tolerance": 1e-05
+  },
+  "zero_pressure_vacancy_27_ev": {
+    "value": 0.9897415666630849,
+    "tolerance": 1e-05
+  }
+}

@@ -1,0 +1,558 @@
+{
+  "status": "CONVERTED_CONSTANTS_UNCHANGED",
+  "original_sha256": "af467cda5c477a7b8eb6d4b2398e7588ec73b8656d1bd34d7042b22691bacb44",
+  "converted_sha256": "ca4f6bf253998012e41d3a2d33c5d0d27ee9ba1a374ec520027bb6d899d3d0b5",
+  "converter_source_sha256": "aa21690a8de398d665c154dfdd4bb911aaa835536c8532925a4f3abb721c4999",
+  "source_graph_family_inferred": "0.12; official detector uses DescrptNorot",
+  "target_graph_model_version": "1.1",
+  "transformations": [
+    "convert_dp012_to_dp10",
+    "convert_dp10_to_dp11",
+    "convert_dp12_to_dp13",
+    "convert_dp13_to_dp20",
+    "convert_dp20_to_dp21"
+  ],
+  "original_constant_count": 107,
+  "constant_checks": [
+    {
+      "original_node": "t_avg",
+      "converted_node": "t_avg",
+      "unchanged": true
+    },
+    {
+      "original_node": "t_std",
+      "converted_node": "t_std",
+      "unchanged": true
+    },
+    {
+      "original_node": "t_rcut",
+      "converted_node": "descrpt_attr/rcut",
+      "unchanged": true
+    },
+    {
+      "original_node": "t_ntypes",
+      "converted_node": "descrpt_attr/ntypes",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice/stack",
+      "converted_node": "strided_slice/stack",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice/stack_1",
+      "converted_node": "strided_slice/stack_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice/stack_2",
+      "converted_node": "strided_slice/stack_2",
+      "unchanged": true
+    },
+    {
+      "original_node": "mul/y",
+      "converted_node": "mul/y",
+      "unchanged": true
+    },
+    {
+      "original_node": "Reshape/shape/0",
+      "converted_node": "Reshape/shape/0",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_1/stack",
+      "converted_node": "strided_slice_1/stack",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_1/stack_1",
+      "converted_node": "strided_slice_1/stack_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_1/stack_2",
+      "converted_node": "strided_slice_1/stack_2",
+      "unchanged": true
+    },
+    {
+      "original_node": "Reshape_1/shape/0",
+      "converted_node": "Reshape_1/shape/0",
+      "unchanged": true
+    },
+    {
+      "original_node": "Reshape_2/shape",
+      "converted_node": "Reshape_2/shape",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_2/stack",
+      "converted_node": "strided_slice_2/stack",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_2/stack_1",
+      "converted_node": "strided_slice_2/stack_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_2/stack_2",
+      "converted_node": "strided_slice_2/stack_2",
+      "unchanged": true
+    },
+    {
+      "original_node": "mul_1/x",
+      "converted_node": "mul_1/x",
+      "unchanged": true
+    },
+    {
+      "original_node": "Reshape_3/shape/0",
+      "converted_node": "Reshape_3/shape/0",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_3/stack",
+      "converted_node": "strided_slice_3/stack",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_3/stack_1",
+      "converted_node": "strided_slice_3/stack_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_3/stack_2",
+      "converted_node": "strided_slice_3/stack_2",
+      "unchanged": true
+    },
+    {
+      "original_node": "mul_2/y",
+      "converted_node": "mul_2/y",
+      "unchanged": true
+    },
+    {
+      "original_node": "Slice/begin",
+      "converted_node": "Slice/begin",
+      "unchanged": true
+    },
+    {
+      "original_node": "Slice/size/0",
+      "converted_node": "Slice/size/0",
+      "unchanged": true
+    },
+    {
+      "original_node": "Reshape_4/shape",
+      "converted_node": "Reshape_4/shape",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/Slice/begin",
+      "converted_node": "DS_layer_type_0/Slice/begin",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/Slice/size",
+      "converted_node": "DS_layer_type_0/Slice/size",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/Reshape/shape",
+      "converted_node": "DS_layer_type_0/Reshape/shape",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/Slice_1/begin",
+      "converted_node": "DS_layer_type_0/Slice_1/begin",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/Slice_1/size",
+      "converted_node": "DS_layer_type_0/Slice_1/size",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/Reshape_1/shape",
+      "converted_node": "DS_layer_type_0/Reshape_1/shape",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/matrix_1_0",
+      "converted_node": "DS_layer_type_0/matrix_1_0",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/bias_1_0",
+      "converted_node": "DS_layer_type_0/bias_1_0",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/matrix_2_0",
+      "converted_node": "DS_layer_type_0/matrix_2_0",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/bias_2_0",
+      "converted_node": "DS_layer_type_0/bias_2_0",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/concat/axis",
+      "converted_node": "DS_layer_type_0/concat/axis",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/matrix_3_0",
+      "converted_node": "DS_layer_type_0/matrix_3_0",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/bias_3_0",
+      "converted_node": "DS_layer_type_0/bias_3_0",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/concat_1/axis",
+      "converted_node": "DS_layer_type_0/concat_1/axis",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/Reshape_2/shape",
+      "converted_node": "DS_layer_type_0/Reshape_2/shape",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/Reshape_3/shape",
+      "converted_node": "DS_layer_type_0/Reshape_3/shape",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/mul/y",
+      "converted_node": "DS_layer_type_0/mul/y",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/Slice_2/begin",
+      "converted_node": "DS_layer_type_0/Slice_2/begin",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/Slice_2/size",
+      "converted_node": "DS_layer_type_0/Slice_2/size",
+      "unchanged": true
+    },
+    {
+      "original_node": "DS_layer_type_0/Reshape_4/shape",
+      "converted_node": "DS_layer_type_0/Reshape_4/shape",
+      "unchanged": true
+    },
+    {
+      "original_node": "layer_0_type_0/matrix",
+      "converted_node": "layer_0_type_0/matrix",
+      "unchanged": true
+    },
+    {
+      "original_node": "layer_0_type_0/bias",
+      "converted_node": "layer_0_type_0/bias",
+      "unchanged": true
+    },
+    {
+      "original_node": "layer_1_type_0/matrix",
+      "converted_node": "layer_1_type_0/matrix",
+      "unchanged": true
+    },
+    {
+      "original_node": "layer_1_type_0/bias",
+      "converted_node": "layer_1_type_0/bias",
+      "unchanged": true
+    },
+    {
+      "original_node": "layer_1_type_0/idt",
+      "converted_node": "layer_1_type_0/idt",
+      "unchanged": true
+    },
+    {
+      "original_node": "layer_2_type_0/matrix",
+      "converted_node": "layer_2_type_0/matrix",
+      "unchanged": true
+    },
+    {
+      "original_node": "layer_2_type_0/bias",
+      "converted_node": "layer_2_type_0/bias",
+      "unchanged": true
+    },
+    {
+      "original_node": "layer_2_type_0/idt",
+      "converted_node": "layer_2_type_0/idt",
+      "unchanged": true
+    },
+    {
+      "original_node": "final_layer_type_0/matrix",
+      "converted_node": "final_layer_type_0/matrix",
+      "unchanged": true
+    },
+    {
+      "original_node": "final_layer_type_0/bias",
+      "converted_node": "final_layer_type_0/bias",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_5/stack",
+      "converted_node": "strided_slice_5/stack",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_5/stack_1",
+      "converted_node": "strided_slice_5/stack_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_5/stack_2",
+      "converted_node": "strided_slice_5/stack_2",
+      "unchanged": true
+    },
+    {
+      "original_node": "Reshape_5/shape/0",
+      "converted_node": "Reshape_5/shape/0",
+      "unchanged": true
+    },
+    {
+      "original_node": "Reshape_6/shape",
+      "converted_node": "Reshape_6/shape",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_6/stack",
+      "converted_node": "strided_slice_6/stack",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_6/stack_1",
+      "converted_node": "strided_slice_6/stack_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_6/stack_2",
+      "converted_node": "strided_slice_6/stack_2",
+      "unchanged": true
+    },
+    {
+      "original_node": "atom_energy_test/shape/0",
+      "converted_node": "o_atom_energy/shape/0",
+      "unchanged": true
+    },
+    {
+      "original_node": "energy_test/reduction_indices",
+      "converted_node": "o_energy/reduction_indices",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/grad_ys_0",
+      "converted_node": "gradients/grad_ys_0",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/final_layer_type_0/add_grad/Shape_1",
+      "converted_node": "gradients/final_layer_type_0/add_grad/Shape_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/mul_4_grad/Shape_1",
+      "converted_node": "gradients/mul_4_grad/Shape_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/layer_2_type_0/add_grad/Shape_1",
+      "converted_node": "gradients/layer_2_type_0/add_grad/Shape_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/mul_3_grad/Shape_1",
+      "converted_node": "gradients/mul_3_grad/Shape_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/layer_1_type_0/add_grad/Shape_1",
+      "converted_node": "gradients/layer_1_type_0/add_grad/Shape_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/layer_0_type_0/add_grad/Shape_1",
+      "converted_node": "gradients/layer_0_type_0/add_grad/Shape_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/Slice_2_grad/Rank",
+      "converted_node": "gradients/DS_layer_type_0/Slice_2_grad/Rank",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/Slice_2_grad/stack/1",
+      "converted_node": "gradients/DS_layer_type_0/Slice_2_grad/stack/1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/Slice_2_grad/concat/axis",
+      "converted_node": "gradients/DS_layer_type_0/Slice_2_grad/concat/axis",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/mul_grad/Shape_1",
+      "converted_node": "gradients/DS_layer_type_0/mul_grad/Shape_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/concat_1_grad/Rank",
+      "converted_node": "gradients/DS_layer_type_0/concat_1_grad/Rank",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/add_3_grad/Shape_1",
+      "converted_node": "gradients/DS_layer_type_0/add_3_grad/Shape_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/concat_grad/Rank",
+      "converted_node": "gradients/DS_layer_type_0/concat_grad/Rank",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/add_1_grad/Shape_1",
+      "converted_node": "gradients/DS_layer_type_0/add_1_grad/Shape_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/add_grad/Shape_1",
+      "converted_node": "gradients/DS_layer_type_0/add_grad/Shape_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/Slice_1_grad/Rank",
+      "converted_node": "gradients/DS_layer_type_0/Slice_1_grad/Rank",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/Slice_1_grad/stack/1",
+      "converted_node": "gradients/DS_layer_type_0/Slice_1_grad/stack/1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/Slice_1_grad/concat/axis",
+      "converted_node": "gradients/DS_layer_type_0/Slice_1_grad/concat/axis",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/Slice_grad/Rank",
+      "converted_node": "gradients/DS_layer_type_0/Slice_grad/Rank",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/Slice_grad/stack/1",
+      "converted_node": "gradients/DS_layer_type_0/Slice_grad/stack/1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/DS_layer_type_0/Slice_grad/concat/axis",
+      "converted_node": "gradients/DS_layer_type_0/Slice_grad/concat/axis",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/Slice_grad/Rank",
+      "converted_node": "gradients/Slice_grad/Rank",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/Slice_grad/stack/1",
+      "converted_node": "gradients/Slice_grad/stack/1",
+      "unchanged": true
+    },
+    {
+      "original_node": "gradients/Slice_grad/concat/axis",
+      "converted_node": "gradients/Slice_grad/concat/axis",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_7/stack",
+      "converted_node": "strided_slice_7/stack",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_7/stack_1",
+      "converted_node": "strided_slice_7/stack_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_7/stack_2",
+      "converted_node": "strided_slice_7/stack_2",
+      "unchanged": true
+    },
+    {
+      "original_node": "mul_5/y",
+      "converted_node": "mul_5/y",
+      "unchanged": true
+    },
+    {
+      "original_node": "Reshape_7/shape/0",
+      "converted_node": "Reshape_7/shape/0",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_8/stack",
+      "converted_node": "strided_slice_8/stack",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_8/stack_1",
+      "converted_node": "strided_slice_8/stack_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_8/stack_2",
+      "converted_node": "strided_slice_8/stack_2",
+      "unchanged": true
+    },
+    {
+      "original_node": "mul_6/x",
+      "converted_node": "mul_6/x",
+      "unchanged": true
+    },
+    {
+      "original_node": "force_test/shape/0",
+      "converted_node": "o_force/shape/0",
+      "unchanged": true
+    },
+    {
+      "original_node": "virial_test/shape",
+      "converted_node": "o_virial/shape",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_9/stack",
+      "converted_node": "strided_slice_9/stack",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_9/stack_1",
+      "converted_node": "strided_slice_9/stack_1",
+      "unchanged": true
+    },
+    {
+      "original_node": "strided_slice_9/stack_2",
+      "converted_node": "strided_slice_9/stack_2",
+      "unchanged": true
+    },
+    {
+      "original_node": "mul_7/x",
+      "converted_node": "mul_7/x",
+      "unchanged": true
+    },
+    {
+      "original_node": "atom_virial_test/shape/0",
+      "converted_node": "o_atom_virial/shape/0",
+      "unchanged": true
+    }
+  ],
+  "original_graph_node_count": 371,
+  "converted_graph_node_count": 376,
+  "adapter_difference": "Parse/serialize GraphDef without importing obsolete ops; call unmodified upstream text transformations.",
+  "old_runtime_numerical_equivalence_tested": false,
+  "limitations": "Unchanged constants do not prove cross-runtime numerical equivalence. Original graph cannot execute in this environment."
+}

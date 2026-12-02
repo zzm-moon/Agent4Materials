@@ -1,0 +1,61 @@
+{
+  "label": "vacancy_conventional3",
+  "atoms": 107,
+  "energy_ev": -397.8018770260663,
+  "initial_energy_ev": -397.7731857034028,
+  "fmax_ev_per_angstrom": 8.895231027154847e-06,
+  "force_tolerance_ev_per_angstrom": 0.0001,
+  "converged": true,
+  "optimizer_success": true,
+  "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+  "iterations": 7,
+  "evaluations": 9,
+  "pressure_gpa": -0.4472762511918983,
+  "history": [
+    {
+      "evaluation": 0,
+      "energy_ev": -397.7731857034028,
+      "fmax": 0.1247207862407577
+    },
+    {
+      "evaluation": 1,
+      "energy_ev": -394.9380988592431,
+      "fmax": 1.7932471053668873
+    },
+    {
+      "evaluation": 2,
+      "energy_ev": -397.7976692951691,
+      "fmax": 0.030928288238955787
+    },
+    {
+      "evaluation": 3,
+      "energy_ev": -397.801304062288,
+      "fmax": 0.013280964469750935
+    },
+    {
+      "evaluation": 4,
+      "energy_ev": -397.8018580863234,
+      "fmax": 0.006004565606993407
+    },
+    {
+      "evaluation": 5,
+      "energy_ev": -397.8018716337327,
+      "fmax": 0.003617000099154393
+    },
+    {
+      "evaluation": 6,
+      "energy_ev": -397.80187690686273,
+      "fmax": 0.00022179381737771369
+    },
+    {
+      "evaluation": 7,
+      "energy_ev": -397.8018769920067,
+      "fmax": 0.00012792025899005706
+    },
+    {
+      "evaluation": 8,
+      "energy_ev": -397.8018770260663,
+      "fmax": 8.895231027154847e-06
+    }
+  ]
+}

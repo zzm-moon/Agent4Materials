@@ -1,0 +1,13 @@
+{
+  "url": "https://aisquare.oss-us-east-1.aliyuncs.com/AIS-Square/models/Cu-dpgen-model/Cu-dpgen-model.pb",
+  "started_at_utc": "2026-11-30T15:27:44.650556+00:00",
+  "bytes": 3363213,
+  "sha256": "af467cda5c477a7b8eb6d4b2398e7588ec73b8656d1bd34d7042b22691bacb44",
+  "license_statement": "LGPL-3.0",
+  "converted_sha256": "ca4f6bf253998012e41d3a2d33c5d0d27ee9ba1a374ec520027bb6d899d3d0b5",
+  "redistribution": "Model binaries are intentionally excluded from this repository.",
+  "exact_paper_model_identity": "Unconfirmed",
+  "model_card": "https://github.com/deepmodeling/AIS-Square/blob/27b91fc56c9897c7867b0613b258b2e3bfa4cbd3/models/Cu-dpgen-model/readme.md",
+  "license_statement_source": "https://www.aissquare.com/models/detail?name=Cu-dpgen-model&pageType=models",
+  "license_observed_date": "2026-11-30"
+}

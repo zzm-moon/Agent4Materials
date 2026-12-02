@@ -1,0 +1,87 @@
+{
+  "status": "WORKFLOW_PASS",
+  "stages": [
+    {
+      "stage": "compatibility",
+      "status": "ENGINEERING_AND_SELF_CONSISTENCY_PASS",
+      "seconds": 37.75139177124947
+    },
+    {
+      "stage": "baseline",
+      "status": "BASELINE_PASS",
+      "seconds": 13.562353684566915
+    },
+    {
+      "stage": "size",
+      "status": "CONVERGENCE_PASS",
+      "seconds": 66.55614749714732
+    },
+    {
+      "stage": "extended",
+      "status": "EXTENDED_VALIDATION_PASS",
+      "seconds": 8.122226919047534
+    },
+    {
+      "stage": "zero_pressure",
+      "status": "ZERO_PRESSURE_PASS",
+      "seconds": 59.409941552206874
+    }
+  ],
+  "scientific_scope": "Public pretrained Cu model inference workflow, not full DP-GEN training reproduction",
+  "metrics": {
+    "lattice_angstrom": 3.6346701787868265,
+    "volume_a3_per_atom": 12.00425001388347,
+    "cohesive_ev_per_atom": -3.7097945039644498,
+    "fixed_vacancy_500_ev": 1.0000762493700677,
+    "zero_pressure_vacancy_27_ev": 0.9897415666631701
+  },
+  "replay_comparisons": {
+    "lattice_angstrom": {
+      "actual": 3.6346701787868265,
+      "reference": 3.6346701787868265,
+      "absolute_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    "volume_a3_per_atom": {
+      "actual": 12.00425001388347,
+      "reference": 12.00425001388347,
+      "absolute_error": 0.0,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    "cohesive_ev_per_atom": {
+      "actual": -3.7097945039644498,
+      "reference": -3.7097945039644498,
+      "absolute_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    "fixed_vacancy_500_ev": {
+      "actual": 1.0000762493700677,
+      "reference": 1.0000762493700677,
+      "absolute_error": 0.0,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    "zero_pressure_vacancy_27_ev": {
+      "actual": 0.9897415666631701,
+      "reference": 0.9897415666630849,
+      "absolute_error": 8.526512829121202e-14,
+      "tolerance": 1e-05,
+      "pass": true
+    }
+  },
+  "elapsed_seconds": 199.06843498256058,
+  "script_sha256": {
+    "zero_pressure_vacancy.py": "95e225cb43618e831d38840b3b11deeff2b18873918c061412fc8729a5d5ffb0",
+    "reproduce.py": "9db5b7ad7056fc07620c70ce0f0da60a4cb1db6fba757600a72fc5ee2916c832",
+    "materials_core.py": "8f51fbf272af202b06c26187c6b42df96b7159a41848e3c3bbc19f2ad13f7ec9",
+    "verify_compatibility.py": "0671fd82bfcd0efac2c576b48614199ba07df5f492e1d3ba53f92771b5638d9f",
+    "extended_validation.py": "c0b85e7ca548d9c76c52a02385bab9b81f18b5727904be147ad27113f8459c69",
+    "legacy_adapter_v2_candidate.py": "70d8c258b47bdbb667983097ddfee0e18fc6bca527429f3c417f85ed99550509",
+    "legacy_adapter.py": "4c785ec7f5f7e1cdc9f96d236796aaec82f2543112cbcceb78aaa8d9c8015fb4",
+    "size_convergence.py": "e78513c17238d4d4dffc3245334bc647a1d2eaba624e641aa83921c664e9bc89",
+    "science_baseline.py": "5e85ad84060e4bcb1afbd23e9de40e011d7bddd3581dfcd271a497da9d569d3c"
+  }
+}

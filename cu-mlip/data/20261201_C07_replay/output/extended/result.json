@@ -1,0 +1,168 @@
+{
+  "status": "EXTENDED_VALIDATION_PASS",
+  "checks": {
+    "conventional32_translation_0": true,
+    "conventional32_translation_1": true,
+    "conventional32_translation_2": true,
+    "conventional32_arbitrary_rotation": true,
+    "conventional32_force_fd_0": true,
+    "conventional32_force_fd_1": true,
+    "conventional32_force_fd_2": true,
+    "conventional32_virial_fd_00": true,
+    "conventional32_virial_fd_01": true,
+    "conventional32_virial_fd_02": true,
+    "conventional32_virial_fd_10": true,
+    "conventional32_virial_fd_11": true,
+    "conventional32_virial_fd_12": true,
+    "conventional32_virial_fd_20": true,
+    "conventional32_virial_fd_21": true,
+    "conventional32_virial_fd_22": true,
+    "conventional32_batch_frame_0": true,
+    "conventional32_batch_frame_1": true,
+    "conventional32_direct_session_mesh_2": true,
+    "conventional32_direct_session_mesh_3": true,
+    "conventional32_direct_session_mesh_4": true,
+    "primitive27_translation_0": true,
+    "primitive27_translation_1": true,
+    "primitive27_translation_2": true,
+    "primitive27_arbitrary_rotation": true,
+    "primitive27_force_fd_0": true,
+    "primitive27_force_fd_1": true,
+    "primitive27_force_fd_2": true,
+    "primitive27_virial_fd_00": true,
+    "primitive27_virial_fd_01": true,
+    "primitive27_virial_fd_02": true,
+    "primitive27_virial_fd_10": true,
+    "primitive27_virial_fd_11": true,
+    "primitive27_virial_fd_12": true,
+    "primitive27_virial_fd_20": true,
+    "primitive27_virial_fd_21": true,
+    "primitive27_virial_fd_22": true,
+    "primitive27_batch_frame_0": true,
+    "primitive27_batch_frame_1": true,
+    "primitive27_direct_session_mesh_2": true,
+    "primitive27_direct_session_mesh_3": true,
+    "primitive27_direct_session_mesh_4": true
+  },
+  "differences": {
+    "conventional32_translation_0": {
+      "energy_ev_per_atom": 0.0,
+      "force_ev_per_angstrom": 2.4123498337802474e-14,
+      "virial_ev": 2.042810365310288e-14
+    },
+    "conventional32_translation_1": {
+      "energy_ev_per_atom": 4.440892098500626e-16,
+      "force_ev_per_angstrom": 2.850551825833714e-14,
+      "virial_ev": 2.5868196473766147e-14
+    },
+    "conventional32_translation_2": {
+      "energy_ev_per_atom": 4.440892098500626e-16,
+      "force_ev_per_angstrom": 1.640571359318166e-14,
+      "virial_ev": 2.9753977059954195e-14
+    },
+    "conventional32_arbitrary_rotation": {
+      "energy_ev_per_atom": 8.881784197001252e-16,
+      "force_ev_per_angstrom": 1.9234613901630837e-14,
+      "virial_ev": 3.552713678800501e-14
+    },
+    "conventional32_force_fd_0": 7.450637949484029e-10,
+    "conventional32_force_fd_1": 1.1530338503429327e-08,
+    "conventional32_force_fd_2": 1.3414914894205321e-08,
+    "conventional32_virial_fd_00": 2.4927441444333454e-08,
+    "conventional32_virial_fd_01": 5.1031863179673564e-09,
+    "conventional32_virial_fd_02": 3.347722099533712e-09,
+    "conventional32_virial_fd_10": 6.524264684060199e-09,
+    "conventional32_virial_fd_11": 2.2741020733185735e-08,
+    "conventional32_virial_fd_12": 1.0191212318488851e-09,
+    "conventional32_virial_fd_20": 3.3477243199797613e-09,
+    "conventional32_virial_fd_21": 2.5335999964681832e-09,
+    "conventional32_virial_fd_22": 3.668256987054974e-08,
+    "conventional32_batch_frame_0": {
+      "energy_ev_per_atom": 0.0,
+      "force_ev_per_angstrom": 1.7208456881689926e-14,
+      "virial_ev": 2.398081733190338e-14
+    },
+    "conventional32_batch_frame_1": {
+      "energy_ev_per_atom": 4.440892098500626e-16,
+      "force_ev_per_angstrom": 1.823888262642015e-14,
+      "virial_ev": 1.7541523789077473e-14
+    },
+    "conventional32_direct_session_mesh_2": {
+      "energy_ev_per_atom": 0.0,
+      "force_ev_per_angstrom": 0.0,
+      "virial_ev": 5.329070518200751e-15
+    },
+    "conventional32_direct_session_mesh_3": {
+      "energy_ev_per_atom": 0.0,
+      "force_ev_per_angstrom": 0.0,
+      "virial_ev": 7.993605777301127e-15
+    },
+    "conventional32_direct_session_mesh_4": {
+      "energy_ev_per_atom": 0.0,
+      "force_ev_per_angstrom": 0.0,
+      "virial_ev": 4.440892098500626e-15
+    },
+    "primitive27_translation_0": {
+      "energy_ev_per_atom": 0.0,
+      "force_ev_per_angstrom": 2.3722560374417334e-14,
+      "virial_ev": 1.4654943925052066e-14
+    },
+    "primitive27_translation_1": {
+      "energy_ev_per_atom": 0.0,
+      "force_ev_per_angstrom": 2.626284606455087e-14,
+      "virial_ev": 7.993605777301127e-15
+    },
+    "primitive27_translation_2": {
+      "energy_ev_per_atom": 0.0,
+      "force_ev_per_angstrom": 1.6313990089389385e-14,
+      "virial_ev": 1.509903313490213e-14
+    },
+    "primitive27_arbitrary_rotation": {
+      "energy_ev_per_atom": 5.26327952414889e-16,
+      "force_ev_per_angstrom": 1.7007228958476617e-14,
+      "virial_ev": 2.4868995751603507e-14
+    },
+    "primitive27_force_fd_0": 7.938017005867937e-10,
+    "primitive27_force_fd_1": 1.1553481102377638e-08,
+    "primitive27_force_fd_2": 1.4294934812253413e-08,
+    "primitive27_virial_fd_00": 1.989136055868812e-08,
+    "primitive27_virial_fd_01": 6.577507427607543e-09,
+    "primitive27_virial_fd_02": 2.7069084751474293e-09,
+    "primitive27_virial_fd_10": 5.156405080697368e-09,
+    "primitive27_virial_fd_11": 2.170658230937761e-08,
+    "primitive27_virial_fd_12": 1.9297647924076955e-09,
+    "primitive27_virial_fd_20": 1.3525491837640402e-10,
+    "primitive27_virial_fd_21": 1.2192238330044347e-09,
+    "primitive27_virial_fd_22": 3.1122019183982275e-08,
+    "primitive27_batch_frame_0": {
+      "energy_ev_per_atom": 5.26327952414889e-16,
+      "force_ev_per_angstrom": 1.443636876707899e-14,
+      "virial_ev": 1.1102230246251565e-14
+    },
+    "primitive27_batch_frame_1": {
+      "energy_ev_per_atom": 5.26327952414889e-16,
+      "force_ev_per_angstrom": 1.5794006727465337e-14,
+      "virial_ev": 9.325873406851315e-15
+    },
+    "primitive27_direct_session_mesh_2": {
+      "energy_ev_per_atom": 0.0,
+      "force_ev_per_angstrom": 0.0,
+      "virial_ev": 2.6645352591003757e-15
+    },
+    "primitive27_direct_session_mesh_3": {
+      "energy_ev_per_atom": 0.0,
+      "force_ev_per_angstrom": 0.0,
+      "virial_ev": 1.7763568394002505e-15
+    },
+    "primitive27_direct_session_mesh_4": {
+      "energy_ev_per_atom": 0.0,
+      "force_ev_per_angstrom": 0.0,
+      "virial_ev": 2.886579864025407e-15
+    }
+  },
+  "calculator_calls": 58,
+  "extra_api_calls": 2,
+  "extra_direct_session_calls": 6,
+  "scope": "Same model and kernel; validates feed/output mapping, batches, boundary translations, mesh choices, rotations and derivatives. Not an independent DFT or original-runtime comparison.",
+  "elapsed_seconds": 8.122226919047534
+}

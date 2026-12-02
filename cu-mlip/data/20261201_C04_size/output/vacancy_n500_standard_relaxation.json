@@ -1,0 +1,91 @@
+{
+  "label": "vacancy_n500_standard",
+  "atoms": 499,
+  "energy_ev": -1858.8419070644256,
+  "initial_energy_ev": -1858.8112963278518,
+  "fmax_ev_per_angstrom": 4.86277847134081e-06,
+  "force_tolerance_ev_per_angstrom": 0.0001,
+  "converged": true,
+  "optimizer_success": true,
+  "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+  "iterations": 13,
+  "evaluations": 15,
+  "pressure_gpa": -0.09719705126043819,
+  "history": [
+    {
+      "evaluation": 0,
+      "energy_ev": -1858.8112963278518,
+      "fmax": 0.12472999884008065
+    },
+    {
+      "evaluation": 1,
+      "energy_ev": -1855.9311466990007,
+      "fmax": 1.8234010371085252
+    },
+    {
+      "evaluation": 2,
+      "energy_ev": -1858.835042796163,
+      "fmax": 0.0318877853653909
+    },
+    {
+      "evaluation": 3,
+      "energy_ev": -1858.839266375151,
+      "fmax": 0.015063532129886524
+    },
+    {
+      "evaluation": 4,
+      "energy_ev": -1858.8410080610786,
+      "fmax": 0.007479435733489432
+    },
+    {
+      "evaluation": 5,
+      "energy_ev": -1858.8416421827687,
+      "fmax": 0.004614267004610867
+    },
+    {
+      "evaluation": 6,
+      "energy_ev": -1858.8418490922732,
+      "fmax": 0.0027035326265792674
+    },
+    {
+      "evaluation": 7,
+      "energy_ev": -1858.8418956609169,
+      "fmax": 0.0010934701669413993
+    },
+    {
+      "evaluation": 8,
+      "energy_ev": -1858.841904765628,
+      "fmax": 0.0003155039611748317
+    },
+    {
+      "evaluation": 9,
+      "energy_ev": -1858.8419063643082,
+      "fmax": 0.0003162309470271633
+    },
+    {
+      "evaluation": 10,
+      "energy_ev": -1858.841906855374,
+      "fmax": 0.00011422620207014573
+    },
+    {
+      "evaluation": 11,
+      "energy_ev": -1858.8419070116931,
+      "fmax": 8.265877886302673e-05
+    },
+    {
+      "evaluation": 12,
+      "energy_ev": -1858.841907058467,
+      "fmax": 4.948003181209872e-05
+    },
+    {
+      "evaluation": 13,
+      "energy_ev": -1858.8419070633915,
+      "fmax": 1.517770073569864e-05
+    },
+    {
+      "evaluation": 14,
+      "energy_ev": -1858.8419070644256,
+      "fmax": 4.86277847134081e-06
+    }
+  ]
+}
