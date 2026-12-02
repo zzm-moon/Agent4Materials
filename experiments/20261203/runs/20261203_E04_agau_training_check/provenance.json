@@ -1,0 +1,29 @@
+{
+  "name": "20261203_E04_agau_training_check",
+  "scheduler_state": "COMPLETED",
+  "exit_code": "0:0",
+  "scheduler_elapsed": "00:00:39",
+  "cpus": 2,
+  "gpus": 0,
+  "memory_limit_gib": 4,
+  "walltime_limit_seconds": 600,
+  "automatic_retries": 0,
+  "model_before_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "model_after_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "request_sha256": "8b202d00f41f5165ec08dc40b2aec8f802f6ecebc7ad63f424a16ecbcfc0954f",
+  "private_archive_verified": true,
+  "private_archive_file_count": 14,
+  "source_sha256": {
+    "binary_core.py": "3cf1e5dfe0276dbfed683149d52891570696ea5b5b875ac1a9213ee91a3b3f28",
+    "label_check.py": "4d3869bff070e7cfff56fdb66fa291c53b76535e79238df812e73e57004c73c7"
+  },
+  "status": "completed",
+  "evaluations": 16,
+  "worker_elapsed_seconds": 33.762763363309205,
+  "omissions": [
+    "weights",
+    "raw scheduler logs",
+    "private paths",
+    "raw traceback"
+  ]
+}

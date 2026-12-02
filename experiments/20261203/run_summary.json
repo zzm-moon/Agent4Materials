@@ -1,0 +1,237 @@
+[
+  {
+    "name": "20261202_E01_cu_regression",
+    "scheduler_state": "COMPLETED",
+    "exit_code": "0:0",
+    "scheduler_elapsed": "00:02:03",
+    "cpus": 2,
+    "gpus": 0,
+    "memory_limit_gib": 4,
+    "walltime_limit_seconds": 600,
+    "automatic_retries": 0,
+    "model_before_sha256": "ca4f6bf253998012e41d3a2d33c5d0d27ee9ba1a374ec520027bb6d899d3d0b5",
+    "model_after_sha256": "ca4f6bf253998012e41d3a2d33c5d0d27ee9ba1a374ec520027bb6d899d3d0b5",
+    "request_sha256": "c2aefbd59564499ee2ae0577e0669a627cd72a5e17a7825197b1c516d8135632",
+    "private_archive_verified": true,
+    "private_archive_file_count": 27,
+    "source_sha256": {
+      "cu-mlip/reproduction/executed/legacy_adapter.py": "4c785ec7f5f7e1cdc9f96d236796aaec82f2543112cbcceb78aaa8d9c8015fb4",
+      "cu-mlip/reproduction/executed/legacy_adapter_v2_candidate.py": "70d8c258b47bdbb667983097ddfee0e18fc6bca527429f3c417f85ed99550509",
+      "cu-mlip/reproduction/executed/materials_core.py": "8f51fbf272af202b06c26187c6b42df96b7159a41848e3c3bbc19f2ad13f7ec9",
+      "cu-mlip/tools/cu_worker.py": "180c00957272719d464e4de2609e112bba84f2678130dcf064d837efe3cb1d61",
+      "src/agent4materials/cu_contract.py": "c70be8ea148e5c94c44d7c365620d0f2f78b81be8c65d1bc8992ad941cdb5cd1"
+    },
+    "status": "completed",
+    "evaluations": 62,
+    "worker_elapsed_seconds": 115.8718316713348,
+    "omissions": [
+      "weights",
+      "raw scheduler logs",
+      "private paths",
+      "raw traceback"
+    ]
+  },
+  {
+    "name": "20261202_E02_agau_probe",
+    "scheduler_state": "FAILED",
+    "exit_code": "1:0",
+    "scheduler_elapsed": "00:00:06",
+    "cpus": 2,
+    "gpus": 0,
+    "memory_limit_gib": 4,
+    "walltime_limit_seconds": 600,
+    "automatic_retries": 0,
+    "model_before_sha256": "c836cb3ddaffe5c3500f716d189c1c287b219b6d94fe00c1c7ec8dc6a69ded8a",
+    "model_after_sha256": "c836cb3ddaffe5c3500f716d189c1c287b219b6d94fe00c1c7ec8dc6a69ded8a",
+    "request_sha256": "70baa6dedb16e91cde7c20900ed3799908b28cdccd185b5bbdf776543582a168",
+    "private_archive_verified": true,
+    "private_archive_file_count": 12,
+    "source_sha256": {
+      "binary_core.py": "3cf1e5dfe0276dbfed683149d52891570696ea5b5b875ac1a9213ee91a3b3f28",
+      "probe.py": "29a9d589e65cdfd11a8293bb64286948e6a2fb13aba951c28b9500f304335429"
+    },
+    "status": "failed",
+    "evaluations": 0,
+    "worker_elapsed_seconds": 5.3752732230350375,
+    "omissions": [
+      "weights",
+      "raw scheduler logs",
+      "private paths",
+      "raw traceback"
+    ]
+  },
+  {
+    "name": "20261203_E03_agau_probe_repair",
+    "scheduler_state": "COMPLETED",
+    "exit_code": "0:0",
+    "scheduler_elapsed": "00:00:18",
+    "cpus": 2,
+    "gpus": 0,
+    "memory_limit_gib": 4,
+    "walltime_limit_seconds": 600,
+    "automatic_retries": 0,
+    "model_before_sha256": "c836cb3ddaffe5c3500f716d189c1c287b219b6d94fe00c1c7ec8dc6a69ded8a",
+    "model_after_sha256": "c836cb3ddaffe5c3500f716d189c1c287b219b6d94fe00c1c7ec8dc6a69ded8a",
+    "request_sha256": "8629b3af16a994cb48e352d8bfd61faab1e6725913c06fb68d804c7de81b7eea",
+    "private_archive_verified": true,
+    "private_archive_file_count": 18,
+    "source_sha256": {
+      "binary_core.py": "3cf1e5dfe0276dbfed683149d52891570696ea5b5b875ac1a9213ee91a3b3f28",
+      "probe.py": "c7f55da3d5b153eb6517d795be54891a987e8f7bc2116981e81c748da4312acc"
+    },
+    "status": "numerical_checks_pass",
+    "evaluations": 66,
+    "worker_elapsed_seconds": 16.908806956373155,
+    "omissions": [
+      "weights",
+      "raw scheduler logs",
+      "private paths",
+      "raw traceback"
+    ]
+  },
+  {
+    "name": "20261203_E04_agau_training_check",
+    "scheduler_state": "COMPLETED",
+    "exit_code": "0:0",
+    "scheduler_elapsed": "00:00:39",
+    "cpus": 2,
+    "gpus": 0,
+    "memory_limit_gib": 4,
+    "walltime_limit_seconds": 600,
+    "automatic_retries": 0,
+    "model_before_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+    "model_after_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+    "request_sha256": "8b202d00f41f5165ec08dc40b2aec8f802f6ecebc7ad63f424a16ecbcfc0954f",
+    "private_archive_verified": true,
+    "private_archive_file_count": 14,
+    "source_sha256": {
+      "binary_core.py": "3cf1e5dfe0276dbfed683149d52891570696ea5b5b875ac1a9213ee91a3b3f28",
+      "label_check.py": "4d3869bff070e7cfff56fdb66fa291c53b76535e79238df812e73e57004c73c7"
+    },
+    "status": "completed",
+    "evaluations": 16,
+    "worker_elapsed_seconds": 33.762763363309205,
+    "omissions": [
+      "weights",
+      "raw scheduler logs",
+      "private paths",
+      "raw traceback"
+    ]
+  },
+  {
+    "name": "20261203_E05_agau_binding108",
+    "scheduler_state": "COMPLETED",
+    "exit_code": "0:0",
+    "scheduler_elapsed": "00:01:34",
+    "cpus": 2,
+    "gpus": 0,
+    "memory_limit_gib": 4,
+    "walltime_limit_seconds": 600,
+    "automatic_retries": 0,
+    "model_before_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+    "model_after_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+    "request_sha256": "99688d101be8baffe4feb360f0972eaae6b8fec230877266b0774a37df47446b",
+    "private_archive_verified": true,
+    "private_archive_file_count": 50,
+    "source_sha256": {
+      "binary_core.py": "f734d69aa92d4270512ff815055bbfa0c4384b9f8361aad5bac84c471f8a186f",
+      "binding.py": "6c9d133dd2ae2b448b0341912a35b0089e4ec9e57577a0fa7fd9cb9c44351744"
+    },
+    "status": "completed",
+    "evaluations": 224,
+    "worker_elapsed_seconds": 87.07000459823757,
+    "omissions": [
+      "weights",
+      "raw scheduler logs",
+      "private paths",
+      "raw traceback"
+    ]
+  },
+  {
+    "name": "20261203_E06_agau_binding256",
+    "scheduler_state": "COMPLETED",
+    "exit_code": "0:0",
+    "scheduler_elapsed": "00:03:31",
+    "cpus": 2,
+    "gpus": 0,
+    "memory_limit_gib": 4,
+    "walltime_limit_seconds": 600,
+    "automatic_retries": 0,
+    "model_before_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+    "model_after_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+    "request_sha256": "92b25c4524dd5e855a05038276607ee9e398b85521fe3a43902758fcaab21352",
+    "private_archive_verified": true,
+    "private_archive_file_count": 50,
+    "source_sha256": {
+      "binary_core.py": "f734d69aa92d4270512ff815055bbfa0c4384b9f8361aad5bac84c471f8a186f",
+      "binding.py": "6c9d133dd2ae2b448b0341912a35b0089e4ec9e57577a0fa7fd9cb9c44351744"
+    },
+    "status": "completed",
+    "evaluations": 247,
+    "worker_elapsed_seconds": 204.28906690701842,
+    "omissions": [
+      "weights",
+      "raw scheduler logs",
+      "private paths",
+      "raw traceback"
+    ]
+  },
+  {
+    "name": "20261203_E07_agau_binding500_Ag",
+    "scheduler_state": "COMPLETED",
+    "exit_code": "0:0",
+    "scheduler_elapsed": "00:02:59",
+    "cpus": 2,
+    "gpus": 0,
+    "memory_limit_gib": 4,
+    "walltime_limit_seconds": 600,
+    "automatic_retries": 0,
+    "model_before_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+    "model_after_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+    "request_sha256": "78317db75023fb5a1dd2f1b6d4e99c8047ccd12d7d736cbbce160725c9682e03",
+    "private_archive_verified": true,
+    "private_archive_file_count": 32,
+    "source_sha256": {
+      "binary_core.py": "f734d69aa92d4270512ff815055bbfa0c4384b9f8361aad5bac84c471f8a186f",
+      "binding.py": "6c9d133dd2ae2b448b0341912a35b0089e4ec9e57577a0fa7fd9cb9c44351744"
+    },
+    "status": "completed",
+    "evaluations": 124,
+    "worker_elapsed_seconds": 176.26463541015983,
+    "omissions": [
+      "weights",
+      "raw scheduler logs",
+      "private paths",
+      "raw traceback"
+    ]
+  },
+  {
+    "name": "20261203_E08_agau_binding256_perturbed",
+    "scheduler_state": "COMPLETED",
+    "exit_code": "0:0",
+    "scheduler_elapsed": "00:05:24",
+    "cpus": 2,
+    "gpus": 0,
+    "memory_limit_gib": 4,
+    "walltime_limit_seconds": 600,
+    "automatic_retries": 0,
+    "model_before_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+    "model_after_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+    "request_sha256": "d33626a45bae646d04ce23c344bd109b938bb99ff24d23162860b81c0004150a",
+    "private_archive_verified": true,
+    "private_archive_file_count": 50,
+    "source_sha256": {
+      "binary_core.py": "f734d69aa92d4270512ff815055bbfa0c4384b9f8361aad5bac84c471f8a186f",
+      "binding.py": "6c9d133dd2ae2b448b0341912a35b0089e4ec9e57577a0fa7fd9cb9c44351744"
+    },
+    "status": "completed",
+    "evaluations": 427,
+    "worker_elapsed_seconds": 316.2363236779347,
+    "omissions": [
+      "weights",
+      "raw scheduler logs",
+      "private paths",
+      "raw traceback"
+    ]
+  }
+]

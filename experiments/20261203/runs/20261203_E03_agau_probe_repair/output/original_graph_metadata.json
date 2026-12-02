@@ -1,0 +1,44 @@
+{
+  "type_map": [
+    "Ag",
+    "Au"
+  ],
+  "ntypes": 2,
+  "node_count": 1112,
+  "operations": {
+    "Placeholder": 5,
+    "Const": 314,
+    "Identity": 51,
+    "StridedSlice": 30,
+    "Mul": 26,
+    "Pack": 32,
+    "Reshape": 149,
+    "DescrptSeA": 1,
+    "Slice": 38,
+    "MatMul": 40,
+    "Add": 34,
+    "Tanh": 18,
+    "ConcatV2": 26,
+    "BatchMatMulV2": 12,
+    "Shape": 118,
+    "Sum": 59,
+    "Fill": 1,
+    "FloorMod": 12,
+    "ShapeN": 12,
+    "ConcatOffset": 12,
+    "BroadcastGradientArgs": 42,
+    "TanhGrad": 18,
+    "AddN": 18,
+    "Sub": 28,
+    "Pad": 14,
+    "ProdForceSeA": 1,
+    "ProdVirialSeA": 1
+  },
+  "descriptor_attributes": [
+    "rcut_a",
+    "rcut_r",
+    "rcut_r_smth",
+    "sel_a",
+    "sel_r"
+  ]
+}

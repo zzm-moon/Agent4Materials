@@ -1,0 +1,129 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "DFT_submitted": false,
+  "DFT_completed": false,
+  "primary_question": "Does a separately computed near/far energy difference confirm or reverse the predicted sign?",
+  "primary_single_points": 4,
+  "optional_full_reference_states_total": 10,
+  "selection_bias": "Targeted audit selected after MLIP prediction, not a random population-wide test",
+  "geometry": "MLIP-relaxed 107-atom defective cells and 108-atom references; fixed-cell single points first",
+  "caution": "DFT single points on these geometries are not DFT-relaxed formation or binding energies",
+  "pending": [
+    "reference code and pseudopotential license",
+    "PBE versus PBE-D3 and exact damping variant",
+    "consistent pseudopotential/version/relativistic settings",
+    "cutoff and k-mesh convergence",
+    "new runtime/resource authorization before any reference calculation"
+  ],
+  "proposed_numerical_target_not_achieved": "Near/far energy difference stable within 2 meV under reference cutoff and k-mesh refinement",
+  "candidates": [
+    {
+      "file": "Ag_host_substitution.vasp",
+      "sha256": "59c810bd6563cd37a2e03a016aee607aded529c164db598874b0b6c6a85b4544",
+      "host": "Ag",
+      "atoms": 108,
+      "source_run": "20261203_E05_agau_binding108",
+      "source_npz": "runs/20261203_E05_agau_binding108/output/Ag_host_substitution.npz",
+      "mlip_predicted_energy_ev": -346.6867502662491,
+      "independent_DFT_energy_ev": null,
+      "priority": "optional: absolute binding reference"
+    },
+    {
+      "file": "Ag_host_vacancy.vasp",
+      "sha256": "fd52a99b1f1990ff3e9255cd6f5a38d16a8e3143a93added0b2073337cea2684",
+      "host": "Ag",
+      "atoms": 107,
+      "source_run": "20261203_E05_agau_binding108",
+      "source_npz": "runs/20261203_E05_agau_binding108/output/Ag_host_vacancy.npz",
+      "mlip_predicted_energy_ev": -341.5518601284724,
+      "independent_DFT_energy_ev": null,
+      "priority": "optional: absolute binding reference"
+    },
+    {
+      "file": "Ag_host_shell_1.vasp",
+      "sha256": "da477a4348ad06a845f6ecce904ee87d19763ebeff9ec53d28d42d2be60b653b",
+      "host": "Ag",
+      "atoms": 107,
+      "source_run": "20261203_E05_agau_binding108",
+      "source_npz": "runs/20261203_E05_agau_binding108/output/Ag_host_shell_1.npz",
+      "mlip_predicted_energy_ev": -342.47756152384244,
+      "independent_DFT_energy_ev": null,
+      "priority": "first: near/far contrast"
+    },
+    {
+      "file": "Ag_host_far.vasp",
+      "sha256": "7063b89ffd9bab84c57e7c686666effa16ce1d2a7928369463351d391834bdd5",
+      "host": "Ag",
+      "atoms": 107,
+      "source_run": "20261203_E05_agau_binding108",
+      "source_npz": "runs/20261203_E05_agau_binding108/output/Ag_host_far.npz",
+      "mlip_predicted_energy_ev": -342.46402293142927,
+      "independent_DFT_energy_ev": null,
+      "priority": "first: near/far contrast"
+    },
+    {
+      "file": "Ag_host_perfect.vasp",
+      "sha256": "43862186976d42d8c1881862185471beca983cb08d5f2a2d8e2927042cb03ffc",
+      "host": "Ag",
+      "atoms": 108,
+      "source_run": "20261203_E05_agau_binding108",
+      "mlip_predicted_energy_ev": -345.77331079400994,
+      "independent_DFT_energy_ev": null,
+      "priority": "optional: absolute binding reference"
+    },
+    {
+      "file": "Au_host_substitution.vasp",
+      "sha256": "4db28d485285bbc8fc5252a07f5563236db49d1f7f0d95dc6e4d8e51090d8ec4",
+      "host": "Au",
+      "atoms": 108,
+      "source_run": "20261203_E05_agau_binding108",
+      "source_npz": "runs/20261203_E05_agau_binding108/output/Au_host_substitution.npz",
+      "mlip_predicted_energy_ev": -419.28986395945765,
+      "independent_DFT_energy_ev": null,
+      "priority": "optional: absolute binding reference"
+    },
+    {
+      "file": "Au_host_vacancy.vasp",
+      "sha256": "06668a3a1bfd3bcc5a62c4b5e8fd0ce834fc6dec0dd3c7a93833457b4d0ea0a8",
+      "host": "Au",
+      "atoms": 107,
+      "source_run": "20261203_E05_agau_binding108",
+      "source_npz": "runs/20261203_E05_agau_binding108/output/Au_host_vacancy.npz",
+      "mlip_predicted_energy_ev": -415.0686518177333,
+      "independent_DFT_energy_ev": null,
+      "priority": "optional: absolute binding reference"
+    },
+    {
+      "file": "Au_host_shell_1.vasp",
+      "sha256": "e65d5b048171dc6e368cc904bf7d5ba30b10b5052b5965bbb50815669be4dbdd",
+      "host": "Au",
+      "atoms": 107,
+      "source_run": "20261203_E05_agau_binding108",
+      "source_npz": "runs/20261203_E05_agau_binding108/output/Au_host_shell_1.npz",
+      "mlip_predicted_energy_ev": -414.41090064261266,
+      "independent_DFT_energy_ev": null,
+      "priority": "first: near/far contrast"
+    },
+    {
+      "file": "Au_host_far.vasp",
+      "sha256": "661bbfd56824c5a245861caf4de652c623e3b16491eaf2a8ea86d40970641661",
+      "host": "Au",
+      "atoms": 107,
+      "source_run": "20261203_E05_agau_binding108",
+      "source_npz": "runs/20261203_E05_agau_binding108/output/Au_host_far.npz",
+      "mlip_predicted_energy_ev": -414.4687084367474,
+      "independent_DFT_energy_ev": null,
+      "priority": "first: near/far contrast"
+    },
+    {
+      "file": "Au_host_perfect.vasp",
+      "sha256": "99e9f997d3565ea8416a0fa10f1ad03ed5a4c0ef2ff8fce9b7711ace7c572b2c",
+      "host": "Au",
+      "atoms": 108,
+      "source_run": "20261203_E05_agau_binding108",
+      "mlip_predicted_energy_ev": -419.8859428907985,
+      "independent_DFT_energy_ev": null,
+      "priority": "optional: absolute binding reference"
+    }
+  ]
+}

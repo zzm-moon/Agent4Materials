@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "scope": "inference audit and endpoint fingerprint, not independent DFT validation",
+  "error": "Not the audited double-precision 1.3-compatible descriptor graph",
+  "elapsed_seconds": 5.3752732230350375,
+  "traceback_policy": "Raw trace retained privately; failure message and frozen source are public"
+}

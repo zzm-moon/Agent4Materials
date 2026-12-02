@@ -1,0 +1,29 @@
+{
+  "name": "20261203_E06_agau_binding256",
+  "scheduler_state": "COMPLETED",
+  "exit_code": "0:0",
+  "scheduler_elapsed": "00:03:31",
+  "cpus": 2,
+  "gpus": 0,
+  "memory_limit_gib": 4,
+  "walltime_limit_seconds": 600,
+  "automatic_retries": 0,
+  "model_before_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "model_after_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "request_sha256": "92b25c4524dd5e855a05038276607ee9e398b85521fe3a43902758fcaab21352",
+  "private_archive_verified": true,
+  "private_archive_file_count": 50,
+  "source_sha256": {
+    "binary_core.py": "f734d69aa92d4270512ff815055bbfa0c4384b9f8361aad5bac84c471f8a186f",
+    "binding.py": "6c9d133dd2ae2b448b0341912a35b0089e4ec9e57577a0fa7fd9cb9c44351744"
+  },
+  "status": "completed",
+  "evaluations": 247,
+  "worker_elapsed_seconds": 204.28906690701842,
+  "omissions": [
+    "weights",
+    "raw scheduler logs",
+    "private paths",
+    "raw traceback"
+  ]
+}

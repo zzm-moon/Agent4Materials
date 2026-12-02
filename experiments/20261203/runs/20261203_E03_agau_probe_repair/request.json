@@ -1,0 +1,18 @@
+{
+  "name": "20261203_E03_agau_probe_repair",
+  "elements": [
+    "Ag",
+    "Au"
+  ],
+  "reason": "E02 wire audit confirmed absent T attributes: use official 1.2 converter instead of 1.3; repair attempt 1 of 2",
+  "source_sha256": {
+    "binary_core.py": "3cf1e5dfe0276dbfed683149d52891570696ea5b5b875ac1a9213ee91a3b3f28",
+    "probe.py": "c7f55da3d5b153eb6517d795be54891a987e8f7bc2116981e81c748da4312acc"
+  },
+  "walltime_seconds": 600,
+  "cpus": 2,
+  "memory_gib": 4,
+  "gpus": 0,
+  "automatic_retries": 0,
+  "claim": "Single-potential calculation, not independent accuracy validation"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "20261203_E04_agau_training_check",
+  "samples": 16,
+  "npz_sha256": "6838464542f99260c270e3b59d36574071d3a599aeffb79713397e4af5ed34f7",
+  "model_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "walltime_seconds": 600,
+  "cpus": 2,
+  "memory_gib": 4,
+  "gpus": 0,
+  "automatic_retries": 0,
+  "scope": "Frozen training diagnostic; no independent validation or pass/fail accuracy gate"
+}

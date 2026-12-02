@@ -1,0 +1,51 @@
+{
+  "original_sha256": "c836cb3ddaffe5c3500f716d189c1c287b219b6d94fe00c1c7ec8dc6a69ded8a",
+  "converted_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "ntypes": 2,
+  "type_map": [
+    "Ag",
+    "Au"
+  ],
+  "original_node_count": 1112,
+  "converted_node_count": 1113,
+  "original_operations": {
+    "Placeholder": 5,
+    "Const": 314,
+    "Identity": 51,
+    "StridedSlice": 30,
+    "Mul": 26,
+    "Pack": 32,
+    "Reshape": 149,
+    "DescrptSeA": 1,
+    "Slice": 38,
+    "MatMul": 40,
+    "Add": 34,
+    "Tanh": 18,
+    "ConcatV2": 26,
+    "BatchMatMulV2": 12,
+    "Shape": 118,
+    "Sum": 59,
+    "Fill": 1,
+    "FloorMod": 12,
+    "ShapeN": 12,
+    "ConcatOffset": 12,
+    "BroadcastGradientArgs": 42,
+    "TanhGrad": 18,
+    "AddN": 18,
+    "Sub": 28,
+    "Pad": 14,
+    "ProdForceSeA": 1,
+    "ProdVirialSeA": 1
+  },
+  "converted_model_version": "1.1",
+  "unchanged_nodes_modulo_official_renames": 1112,
+  "conversion": "deepmd.utils.convert.convert_12_to_21",
+  "deepmd_version": "2.1.0",
+  "precision_attributes_added_by_official_converter": [
+    "DescrptSeA",
+    "ProdForceSeA",
+    "ProdVirialSeA"
+  ],
+  "exported_descriptor_present": true,
+  "rcut_angstrom": 6.0
+}

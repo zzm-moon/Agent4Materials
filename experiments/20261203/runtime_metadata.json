@@ -1,0 +1,14 @@
+{
+  "python": "3.9.7",
+  "packages": {
+    "protobuf": "3.14.0",
+    "deepmd-kit": "2.1.0",
+    "scipy": "1.7.3",
+    "tensorflow": "2.7.0",
+    "numpy": "1.21.2"
+  },
+  "observed_at_utc": "2026-12-02T16:53:12.113124+00:00",
+  "scope": "Post-run read-only metadata from the same existing runtime prefix; not a complete per-job environment lock",
+  "method": "Python standard-library package metadata only; no potential import or calculation",
+  "installs": false
+}

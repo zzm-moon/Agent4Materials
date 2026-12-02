@@ -1,0 +1,29 @@
+{
+  "name": "20261203_E03_agau_probe_repair",
+  "scheduler_state": "COMPLETED",
+  "exit_code": "0:0",
+  "scheduler_elapsed": "00:00:18",
+  "cpus": 2,
+  "gpus": 0,
+  "memory_limit_gib": 4,
+  "walltime_limit_seconds": 600,
+  "automatic_retries": 0,
+  "model_before_sha256": "c836cb3ddaffe5c3500f716d189c1c287b219b6d94fe00c1c7ec8dc6a69ded8a",
+  "model_after_sha256": "c836cb3ddaffe5c3500f716d189c1c287b219b6d94fe00c1c7ec8dc6a69ded8a",
+  "request_sha256": "8629b3af16a994cb48e352d8bfd61faab1e6725913c06fb68d804c7de81b7eea",
+  "private_archive_verified": true,
+  "private_archive_file_count": 18,
+  "source_sha256": {
+    "binary_core.py": "3cf1e5dfe0276dbfed683149d52891570696ea5b5b875ac1a9213ee91a3b3f28",
+    "probe.py": "c7f55da3d5b153eb6517d795be54891a987e8f7bc2116981e81c748da4312acc"
+  },
+  "status": "numerical_checks_pass",
+  "evaluations": 66,
+  "worker_elapsed_seconds": 16.908806956373155,
+  "omissions": [
+    "weights",
+    "raw scheduler logs",
+    "private paths",
+    "raw traceback"
+  ]
+}

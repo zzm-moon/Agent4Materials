@@ -1,0 +1,327 @@
+{
+  "archive_sha256": "b8a3389c5ab639cec1b36f62d30477d5c460b222e0ad809826464f9d1213bc2d",
+  "nested_member": "AgAu-nanoalloy/AgAuD3.tar",
+  "selection_rule": "Lexicographic systems, four evenly spaced indices per composition/stage stratum, frame zero; frozen before inference",
+  "strata_system_counts": {
+    "Ag/initial": 113,
+    "mixed/initial": 91,
+    "Au/initial": 132,
+    "mixed/iteration": 1505
+  },
+  "samples": [
+    {
+      "sample_id": "sample_000",
+      "system": "init/Ag/init/high_pressure/ag.bcc.02x02x02/02.md/sys-0016/deepmd",
+      "frame_index": 0,
+      "system_frames": 780,
+      "stratum": [
+        "Ag",
+        "initial"
+      ],
+      "atoms": 16,
+      "original_type_map": [
+        "Ag"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 0
+    },
+    {
+      "sample_id": "sample_001",
+      "system": "init/Ag/iter.000022/02.fp/data.006",
+      "frame_index": 0,
+      "system_frames": 7,
+      "stratum": [
+        "Ag",
+        "initial"
+      ],
+      "atoms": 32,
+      "original_type_map": [
+        "Ag"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 0
+    },
+    {
+      "sample_id": "sample_002",
+      "system": "init/Ag/iter.000041/02.fp/data.037",
+      "frame_index": 0,
+      "system_frames": 13,
+      "stratum": [
+        "Ag",
+        "initial"
+      ],
+      "atoms": 6,
+      "original_type_map": [
+        "Ag"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 0
+    },
+    {
+      "sample_id": "sample_003",
+      "system": "init/Ag/iter.000055/02.fp/data.039",
+      "frame_index": 0,
+      "system_frames": 5,
+      "stratum": [
+        "Ag",
+        "initial"
+      ],
+      "atoms": 6,
+      "original_type_map": [
+        "Ag"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 0
+    },
+    {
+      "sample_id": "sample_004",
+      "system": "init/Au/init/au.bcc.02x02x02/02.md/sys-0016/deepmd",
+      "frame_index": 0,
+      "system_frames": 240,
+      "stratum": [
+        "Au",
+        "initial"
+      ],
+      "atoms": 16,
+      "original_type_map": [
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 16
+    },
+    {
+      "sample_id": "sample_005",
+      "system": "init/Au/iter.000018/02.fp/data.010",
+      "frame_index": 0,
+      "system_frames": 5,
+      "stratum": [
+        "Au",
+        "initial"
+      ],
+      "atoms": 16,
+      "original_type_map": [
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 16
+    },
+    {
+      "sample_id": "sample_006",
+      "system": "init/Au/iter.000033/02.fp/data.025",
+      "frame_index": 0,
+      "system_frames": 100,
+      "stratum": [
+        "Au",
+        "initial"
+      ],
+      "atoms": 12,
+      "original_type_map": [
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 12
+    },
+    {
+      "sample_id": "sample_007",
+      "system": "init/Au/iter.000047/02.fp/data.039",
+      "frame_index": 0,
+      "system_frames": 100,
+      "stratum": [
+        "Au",
+        "initial"
+      ],
+      "atoms": 6,
+      "original_type_map": [
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 6
+    },
+    {
+      "sample_id": "sample_008",
+      "system": "init/Au-Ag/agau.bcc.02x02x02/02.md/sys-0001-0015/deepmd",
+      "frame_index": 0,
+      "system_frames": 150,
+      "stratum": [
+        "mixed",
+        "initial"
+      ],
+      "atoms": 16,
+      "original_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 15
+    },
+    {
+      "sample_id": "sample_009",
+      "system": "init/Au-Ag/agau.fcc.02x02x02/02.md/sys-0016-0016/deepmd",
+      "frame_index": 0,
+      "system_frames": 150,
+      "stratum": [
+        "mixed",
+        "initial"
+      ],
+      "atoms": 32,
+      "original_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 16
+    },
+    {
+      "sample_id": "sample_010",
+      "system": "init/Au-Ag/agau.hcp.02x02x02/02.md/sys-0015-0001/deepmd",
+      "frame_index": 0,
+      "system_frames": 150,
+      "stratum": [
+        "mixed",
+        "initial"
+      ],
+      "atoms": 16,
+      "original_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 1
+    },
+    {
+      "sample_id": "sample_011",
+      "system": "init/Au-Ag/high_pressure/agau.hcp.02x02x02/02.md/sys-0015-0001/deepmd",
+      "frame_index": 0,
+      "system_frames": 380,
+      "stratum": [
+        "mixed",
+        "initial"
+      ],
+      "atoms": 16,
+      "original_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 1
+    },
+    {
+      "sample_id": "sample_012",
+      "system": "iter.000000/02.fp/data.000",
+      "frame_index": 0,
+      "system_frames": 15,
+      "stratum": [
+        "mixed",
+        "iteration"
+      ],
+      "atoms": 32,
+      "original_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 31
+    },
+    {
+      "sample_id": "sample_013",
+      "system": "iter.000027/02.fp/data.379",
+      "frame_index": 0,
+      "system_frames": 5,
+      "stratum": [
+        "mixed",
+        "iteration"
+      ],
+      "atoms": 16,
+      "original_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 14
+    },
+    {
+      "sample_id": "sample_014",
+      "system": "iter.000042/02.fp/data.550",
+      "frame_index": 0,
+      "system_frames": 12,
+      "stratum": [
+        "mixed",
+        "iteration"
+      ],
+      "atoms": 32,
+      "original_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 15
+    },
+    {
+      "sample_id": "sample_015",
+      "system": "iter.000047/02.fp/data.843",
+      "frame_index": 0,
+      "system_frames": 9,
+      "stratum": [
+        "mixed",
+        "iteration"
+      ],
+      "atoms": 48,
+      "original_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "model_type_map": [
+        "Ag",
+        "Au"
+      ],
+      "Au_count": 1
+    }
+  ],
+  "independence": "Public training data; NOT an independent test",
+  "npz_sha256": "6838464542f99260c270e3b59d36574071d3a599aeffb79713397e4af5ed34f7"
+}

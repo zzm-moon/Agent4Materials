@@ -1,0 +1,32 @@
+{
+  "model_and_license": [
+    {
+      "file": "AgAu-nanoalloy-model.pb",
+      "url": "https://aisquare.oss-us-east-1.aliyuncs.com/AIS-Square/models/AgAu-nanoalloy-model/AgAu-nanoalloy-model.pb",
+      "bytes": 6854727,
+      "sha256": "c836cb3ddaffe5c3500f716d189c1c287b219b6d94fe00c1c7ec8dc6a69ded8a",
+      "retrieved_at_utc": "2026-12-02T15:53:34.186480+00:00"
+    },
+    {
+      "file": "AIS-Square-LICENSE.md",
+      "url": "https://raw.githubusercontent.com/deepmodeling/AIS-Square/7ceb258d3c8dc40ae8eb3b342541b468703caf15/LICENSE.md",
+      "bytes": 7652,
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+      "retrieved_at_utc": "2026-12-02T15:53:35.097084+00:00"
+    }
+  ],
+  "training_archive": {
+    "url": "https://aisquare.oss-us-east-1.aliyuncs.com/AIS-Square/datasets/AgAu-nanoalloy/AgAu-nanoalloy.zip",
+    "bytes": 145687594,
+    "sha256": "b8a3389c5ab639cec1b36f62d30477d5c460b222e0ad809826464f9d1213bc2d",
+    "retrieved_at_utc": "2026-12-02T16:00:13.606813+00:00",
+    "independence": "training_data_not_independent_test"
+  },
+  "official_card_commit": "7ceb258d3c8dc40ae8eb3b342541b468703caf15",
+  "paper": {
+    "doi": "10.1088/1361-651X/ac4002",
+    "arxiv": "https://arxiv.org/html/2108.06232v1",
+    "boundary": "Audited download is not proven byte-identical to a specific paper checkpoint"
+  },
+  "license_boundary": "Repository root has LGPL-3.0; linked external weights have no separately verified license attachment. No weights or training archive redistributed."
+}

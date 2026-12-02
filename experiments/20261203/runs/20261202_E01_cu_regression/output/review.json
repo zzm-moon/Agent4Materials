@@ -1,0 +1,69 @@
+{
+  "status": "numerical_checks_pass",
+  "checks": {
+    "completed": true,
+    "request_identity": true,
+    "model_identity": true,
+    "source_identity": true,
+    "units_and_reference": true,
+    "resource_budget": true,
+    "artifact_integrity": true,
+    "elastic_raw_sample_agreement": true,
+    "bulk_cell": true,
+    "bulk_no_overlapping_atoms": true,
+    "bulk_force": true,
+    "bulk_atoms": true,
+    "bulk_energy": true,
+    "bulk_optimizer": true,
+    "vacancy_cell": true,
+    "vacancy_no_overlapping_atoms": true,
+    "vacancy_force": true,
+    "vacancy_atoms": true,
+    "vacancy_energy": true,
+    "vacancy_optimizer": true,
+    "vacancy_reference_arithmetic": true,
+    "equilibrium_pressure": true,
+    "strained_crystal_force": true,
+    "elastic_step_convergence": true,
+    "cubic_tensor_symmetry": true,
+    "energy_stress_agreement": true,
+    "cubic_born_stability": true
+  },
+  "analysis": {
+    "checks": {
+      "elastic_step_convergence": true,
+      "cubic_tensor_symmetry": true,
+      "energy_stress_agreement": true,
+      "cubic_born_stability": true
+    },
+    "constants_gpa": {
+      "C11": 172.30814804356055,
+      "C12": 120.68756817160202,
+      "C44": 75.22365461836095
+    },
+    "step_error_gpa": 0.0008403391088762646,
+    "cubic_error_gpa": 1.2278178473934531e-11,
+    "energy_stress_error_gpa": 0.0016738600965027217,
+    "literature_comparison": {
+      "C11": {
+        "model_gpa": 172.30814804356055,
+        "literature_dft_gpa": 171.74,
+        "relative_error_percent": 0.33081870476332487
+      },
+      "C12": {
+        "model_gpa": 120.68756817160202,
+        "literature_dft_gpa": 118.91,
+        "relative_error_percent": 1.494885351612174
+      },
+      "C44": {
+        "model_gpa": 75.22365461836095,
+        "literature_dft_gpa": 81.59,
+        "relative_error_percent": -7.802850081675516
+      }
+    }
+  },
+  "advance": "no",
+  "independent_validation": "literature_comparison_only_not_new_DFT",
+  "training_disjoint": "unknown",
+  "reason": "Numerical acceptance is not transferable accuracy; human review required."
+}

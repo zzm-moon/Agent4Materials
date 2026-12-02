@@ -1,0 +1,32 @@
+{
+  "name": "20261202_E01_cu_regression",
+  "scheduler_state": "COMPLETED",
+  "exit_code": "0:0",
+  "scheduler_elapsed": "00:02:03",
+  "cpus": 2,
+  "gpus": 0,
+  "memory_limit_gib": 4,
+  "walltime_limit_seconds": 600,
+  "automatic_retries": 0,
+  "model_before_sha256": "ca4f6bf253998012e41d3a2d33c5d0d27ee9ba1a374ec520027bb6d899d3d0b5",
+  "model_after_sha256": "ca4f6bf253998012e41d3a2d33c5d0d27ee9ba1a374ec520027bb6d899d3d0b5",
+  "request_sha256": "c2aefbd59564499ee2ae0577e0669a627cd72a5e17a7825197b1c516d8135632",
+  "private_archive_verified": true,
+  "private_archive_file_count": 27,
+  "source_sha256": {
+    "cu-mlip/reproduction/executed/legacy_adapter.py": "4c785ec7f5f7e1cdc9f96d236796aaec82f2543112cbcceb78aaa8d9c8015fb4",
+    "cu-mlip/reproduction/executed/legacy_adapter_v2_candidate.py": "70d8c258b47bdbb667983097ddfee0e18fc6bca527429f3c417f85ed99550509",
+    "cu-mlip/reproduction/executed/materials_core.py": "8f51fbf272af202b06c26187c6b42df96b7159a41848e3c3bbc19f2ad13f7ec9",
+    "cu-mlip/tools/cu_worker.py": "180c00957272719d464e4de2609e112bba84f2678130dcf064d837efe3cb1d61",
+    "src/agent4materials/cu_contract.py": "c70be8ea148e5c94c44d7c365620d0f2f78b81be8c65d1bc8992ad941cdb5cd1"
+  },
+  "status": "completed",
+  "evaluations": 62,
+  "worker_elapsed_seconds": 115.8718316713348,
+  "omissions": [
+    "weights",
+    "raw scheduler logs",
+    "private paths",
+    "raw traceback"
+  ]
+}

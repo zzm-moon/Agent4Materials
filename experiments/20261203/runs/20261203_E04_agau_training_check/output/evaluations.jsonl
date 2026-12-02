@@ -1,0 +1,16 @@
+{"evaluation": 1, "label": "sample_000", "atoms": 16, "energy_ev": -49.580267375156154, "fmax_ev_per_angstrom": 0.025652279478319908, "seconds": 1.837308949790895}
+{"evaluation": 2, "label": "sample_001", "atoms": 32, "energy_ev": -89.86801168937845, "fmax_ev_per_angstrom": 5.4472019121525745, "seconds": 0.09327408112585545}
+{"evaluation": 3, "label": "sample_002", "atoms": 6, "energy_ev": -11.6532233261194, "fmax_ev_per_angstrom": 4.9208734897339435, "seconds": 0.030480182729661465}
+{"evaluation": 4, "label": "sample_003", "atoms": 6, "energy_ev": -4.103616548229721, "fmax_ev_per_angstrom": 24.518424565193943, "seconds": 0.019483989104628563}
+{"evaluation": 5, "label": "sample_004", "atoms": 16, "energy_ev": -61.511959514072416, "fmax_ev_per_angstrom": 3.8162864433379835e-05, "seconds": 0.045663679018616676}
+{"evaluation": 6, "label": "sample_005", "atoms": 16, "energy_ev": -59.10732793710774, "fmax_ev_per_angstrom": 6.9025747413037495, "seconds": 0.04512807261198759}
+{"evaluation": 7, "label": "sample_006", "atoms": 12, "energy_ev": -39.64914227971272, "fmax_ev_per_angstrom": 2.879389970943645, "seconds": 0.03503832221031189}
+{"evaluation": 8, "label": "sample_007", "atoms": 6, "energy_ev": -20.475951356647087, "fmax_ev_per_angstrom": 6.443087202957498, "seconds": 0.019100858829915524}
+{"evaluation": 9, "label": "sample_008", "atoms": 16, "energy_ev": -40.8889054574285, "fmax_ev_per_angstrom": 0.11845391015949948, "seconds": 0.047756342217326164}
+{"evaluation": 10, "label": "sample_009", "atoms": 32, "energy_ev": -113.41729482600445, "fmax_ev_per_angstrom": 0.5950278882223754, "seconds": 0.09051697049289942}
+{"evaluation": 11, "label": "sample_010", "atoms": 16, "energy_ev": -51.72019376117555, "fmax_ev_per_angstrom": 0.09525787127086559, "seconds": 0.04866890609264374}
+{"evaluation": 12, "label": "sample_011", "atoms": 16, "energy_ev": -14.39389910585398, "fmax_ev_per_angstrom": 0.8971242359202075, "seconds": 0.04911623056977987}
+{"evaluation": 13, "label": "sample_012", "atoms": 32, "energy_ev": -122.07253780010288, "fmax_ev_per_angstrom": 1.0410229395542911, "seconds": 0.09175136126577854}
+{"evaluation": 14, "label": "sample_013", "atoms": 16, "energy_ev": -46.36247158631247, "fmax_ev_per_angstrom": 12.667155521429613, "seconds": 0.04702017456293106}
+{"evaluation": 15, "label": "sample_014", "atoms": 32, "energy_ev": -91.66809654554893, "fmax_ev_per_angstrom": 2.5638478169851506, "seconds": 0.09036649391055107}
+{"evaluation": 16, "label": "sample_015", "atoms": 48, "energy_ev": -131.812823811489, "fmax_ev_per_angstrom": 7.0028632506482715, "seconds": 0.13669854402542114}

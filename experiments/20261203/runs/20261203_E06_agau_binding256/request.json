@@ -1,0 +1,26 @@
+{
+  "name": "20261203_E06_agau_binding256",
+  "perfect_atoms": 256,
+  "hosts": [
+    "Ag",
+    "Au"
+  ],
+  "solute_shells": [
+    1,
+    2,
+    3,
+    "farthest_in_periodic_cell"
+  ],
+  "force_tolerance_ev_per_angstrom": 0.0001,
+  "perturbation_angstrom": 0.0,
+  "model_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "endpoints_sha256": "8173ed01376661836407943352dda942104cc7b1cd173f22af4d4b47e0aa60a0",
+  "walltime_seconds": 600,
+  "cpus": 2,
+  "memory_gib": 4,
+  "gpus": 0,
+  "automatic_retries": 0,
+  "max_evaluations": 1800,
+  "max_relaxation_iterations_per_state": 200,
+  "scope": "Fixed-cell single-potential hypothesis generation; training-data diagnostics do not validate defect accuracy"
+}

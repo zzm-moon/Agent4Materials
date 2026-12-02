@@ -1,0 +1,46 @@
+{
+  "binding_size": [
+    {
+      "run": "20261203_E05_agau_binding108",
+      "host": "Ag",
+      "atoms": 108,
+      "nearest_binding_mev": 12.261923130893138,
+      "far_binding_mev": -1.2766692822765435
+    },
+    {
+      "run": "20261203_E05_agau_binding108",
+      "host": "Au",
+      "atoms": 108,
+      "nearest_binding_mev": -61.67224377981029,
+      "far_binding_mev": -3.864449645050172
+    },
+    {
+      "run": "20261203_E06_agau_binding256",
+      "host": "Ag",
+      "atoms": 256,
+      "nearest_binding_mev": 13.045997768472262,
+      "far_binding_mev": -0.7777103954822451
+    },
+    {
+      "run": "20261203_E06_agau_binding256",
+      "host": "Au",
+      "atoms": 256,
+      "nearest_binding_mev": -59.95732233293438,
+      "far_binding_mev": -2.2882793662120093
+    },
+    {
+      "run": "20261203_E07_agau_binding500_Ag",
+      "host": "Ag",
+      "atoms": 500,
+      "nearest_binding_mev": 13.311371217696433,
+      "far_binding_mev": -0.4004290656212106
+    }
+  ],
+  "sources": [
+    "runs/*/output/result.json",
+    "runs/*/output/review.json",
+    "runs/*/output/per_sample.json",
+    "runs/*E06*/output/Ag_host_shell_1.npz"
+  ],
+  "no_fitted_uncertainty_bands": true
+}

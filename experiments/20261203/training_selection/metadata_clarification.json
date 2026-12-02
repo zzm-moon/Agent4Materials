@@ -1,0 +1,87 @@
+{
+  "change": "Metadata clarification only; no new sample selection, predictions, fitted thresholds, or erased errors",
+  "reason": "Top-level init/ bundle includes nested iter.* systems; original stratum name initial meant bundle, not all frames came from AIMD initialization.",
+  "source_npz_sha256": "6838464542f99260c270e3b59d36574071d3a599aeffb79713397e4af5ed34f7",
+  "samples": [
+    {
+      "sample_id": "sample_000",
+      "origin_stage": "initial",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_001",
+      "origin_stage": "iteration",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_002",
+      "origin_stage": "iteration",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_003",
+      "origin_stage": "iteration",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_004",
+      "origin_stage": "initial",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_005",
+      "origin_stage": "iteration",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_006",
+      "origin_stage": "iteration",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_007",
+      "origin_stage": "iteration",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_008",
+      "origin_stage": "initial",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_009",
+      "origin_stage": "initial",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_010",
+      "origin_stage": "initial",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_011",
+      "origin_stage": "initial",
+      "bundle": "seed_bundle"
+    },
+    {
+      "sample_id": "sample_012",
+      "origin_stage": "iteration",
+      "bundle": "alloy_iteration_bundle"
+    },
+    {
+      "sample_id": "sample_013",
+      "origin_stage": "iteration",
+      "bundle": "alloy_iteration_bundle"
+    },
+    {
+      "sample_id": "sample_014",
+      "origin_stage": "iteration",
+      "bundle": "alloy_iteration_bundle"
+    },
+    {
+      "sample_id": "sample_015",
+      "origin_stage": "iteration",
+      "bundle": "alloy_iteration_bundle"
+    }
+  ]
+}

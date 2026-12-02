@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "scope": "TRAINING-data diagnostic, not an independent holdout",
+  "model_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "independent_accuracy": "not_validated",
+  "energy_reference": "Raw matching labels; no fitted per-element offsets",
+  "stress_convention": "-virial/volume; eV/angstrom^3 to GPa",
+  "model_accuracy_gate": "not_defined",
+  "samples": 16,
+  "force_components": 954,
+  "energy_rmse_ev_per_atom": 0.030715236239129487,
+  "energy_mae_ev_per_atom": 0.016709202356453894,
+  "force_rmse_ev_per_angstrom": 0.07988246649624278,
+  "force_mae_ev_per_angstrom": 0.04465120949908395,
+  "force_max_abs_ev_per_angstrom": 0.5784765347072032,
+  "stress_rmse_gpa": 4.474404396757942,
+  "stress_max_abs_gpa": 33.00445942098542,
+  "evaluations": 16,
+  "elapsed_seconds": 33.762763363309205
+}

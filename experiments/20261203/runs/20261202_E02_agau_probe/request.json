@@ -1,0 +1,19 @@
+{
+  "name": "20261202_E02_agau_probe",
+  "model_sha256": "c836cb3ddaffe5c3500f716d189c1c287b219b6d94fe00c1c7ec8dc6a69ded8a",
+  "elements": [
+    "Ag",
+    "Au"
+  ],
+  "source_sha256": {
+    "binary_core.py": "3cf1e5dfe0276dbfed683149d52891570696ea5b5b875ac1a9213ee91a3b3f28",
+    "probe.py": "29a9d589e65cdfd11a8293bb64286948e6a2fb13aba951c28b9500f304335429"
+  },
+  "max_evaluations": 160,
+  "walltime_seconds": 600,
+  "cpus": 2,
+  "memory_gib": 4,
+  "gpus": 0,
+  "automatic_retries": 0,
+  "claim": "Numerical audit only; endpoint comparison is not independent validation"
+}

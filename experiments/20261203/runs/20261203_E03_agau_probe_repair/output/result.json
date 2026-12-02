@@ -1,0 +1,400 @@
+{
+  "status": "numerical_checks_pass",
+  "scope": "inference audit and endpoint fingerprint, not independent DFT validation",
+  "graph_audit": {
+    "original_sha256": "c836cb3ddaffe5c3500f716d189c1c287b219b6d94fe00c1c7ec8dc6a69ded8a",
+    "converted_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+    "ntypes": 2,
+    "type_map": [
+      "Ag",
+      "Au"
+    ],
+    "original_node_count": 1112,
+    "converted_node_count": 1113,
+    "original_operations": {
+      "Placeholder": 5,
+      "Const": 314,
+      "Identity": 51,
+      "StridedSlice": 30,
+      "Mul": 26,
+      "Pack": 32,
+      "Reshape": 149,
+      "DescrptSeA": 1,
+      "Slice": 38,
+      "MatMul": 40,
+      "Add": 34,
+      "Tanh": 18,
+      "ConcatV2": 26,
+      "BatchMatMulV2": 12,
+      "Shape": 118,
+      "Sum": 59,
+      "Fill": 1,
+      "FloorMod": 12,
+      "ShapeN": 12,
+      "ConcatOffset": 12,
+      "BroadcastGradientArgs": 42,
+      "TanhGrad": 18,
+      "AddN": 18,
+      "Sub": 28,
+      "Pad": 14,
+      "ProdForceSeA": 1,
+      "ProdVirialSeA": 1
+    },
+    "converted_model_version": "1.1",
+    "unchanged_nodes_modulo_official_renames": 1112,
+    "conversion": "deepmd.utils.convert.convert_12_to_21",
+    "deepmd_version": "2.1.0",
+    "precision_attributes_added_by_official_converter": [
+      "DescrptSeA",
+      "ProdForceSeA",
+      "ProdVirialSeA"
+    ],
+    "exported_descriptor_present": true,
+    "rcut_angstrom": 6.0
+  },
+  "errors": {
+    "translation_energy_ev": 0.0,
+    "translation_force_ev_per_angstrom": 1.0283440765590512e-14,
+    "permutation_energy_ev": 0.0,
+    "permutation_force_ev_per_angstrom": 2.220446049250313e-16,
+    "rotation_energy_ev": 0.0,
+    "rotation_force_ev_per_angstrom": 1.532107773982716e-14,
+    "rotation_virial_ev": 8.526512829121202e-14,
+    "net_force_ev_per_angstrom": 6.366033368964415e-16,
+    "virial_energy_derivative_ev": 5.860765739384988e-08,
+    "force_finite_difference_ev_per_angstrom": 2.097160643060869e-09
+  },
+  "limits": {
+    "translation_energy_ev": 1e-06,
+    "translation_force_ev_per_angstrom": 1e-06,
+    "permutation_energy_ev": 1e-06,
+    "permutation_force_ev_per_angstrom": 1e-06,
+    "rotation_energy_ev": 1e-06,
+    "rotation_force_ev_per_angstrom": 1e-06,
+    "rotation_virial_ev": 1e-05,
+    "net_force_ev_per_angstrom": 1e-06,
+    "virial_energy_derivative_ev": 0.0001,
+    "force_finite_difference_ev_per_angstrom": 0.0001
+  },
+  "checks": {
+    "translation_energy_ev": true,
+    "translation_force_ev_per_angstrom": true,
+    "permutation_energy_ev": true,
+    "permutation_force_ev_per_angstrom": true,
+    "rotation_energy_ev": true,
+    "rotation_force_ev_per_angstrom": true,
+    "rotation_virial_ev": true,
+    "net_force_ev_per_angstrom": true,
+    "virial_energy_derivative_ev": true,
+    "force_finite_difference_ev_per_angstrom": true
+  },
+  "endpoints": {
+    "Ag": {
+      "lattice_angstrom": 4.076225760125016,
+      "energy_ev_per_atom": -3.2016047295741603,
+      "optimizer_success": true,
+      "samples": [
+        {
+          "lattice_angstrom": 3.95,
+          "energy_ev_per_atom": -3.1467828498470567,
+          "pressure_gpa": 12.852729296117905,
+          "fmax_ev_per_angstrom": 8.62118985792951e-15
+        },
+        {
+          "lattice_angstrom": 3.975,
+          "energy_ev_per_atom": -3.1674620973609406,
+          "pressure_gpa": 9.715600932957472,
+          "fmax_ev_per_angstrom": 6.090069756508634e-15
+        },
+        {
+          "lattice_angstrom": 4.0,
+          "energy_ev_per_atom": -3.182860571550483,
+          "pressure_gpa": 6.891333911952053,
+          "fmax_ev_per_angstrom": 1.1474182578223756e-16
+        },
+        {
+          "lattice_angstrom": 4.025,
+          "energy_ev_per_atom": -3.193410602201945,
+          "pressure_gpa": 4.359528480958943,
+          "fmax_ev_per_angstrom": 4.97641195262366e-16
+        },
+        {
+          "lattice_angstrom": 4.05,
+          "energy_ev_per_atom": -3.1995260139831885,
+          "pressure_gpa": 2.100007806295301,
+          "fmax_ev_per_angstrom": 1.068570371487283e-14
+        },
+        {
+          "lattice_angstrom": 4.075,
+          "energy_ev_per_atom": -3.2016003346312853,
+          "pressure_gpa": 0.09232467836936305,
+          "fmax_ev_per_angstrom": 2.0840137308798238e-14
+        },
+        {
+          "lattice_angstrom": 4.1,
+          "energy_ev_per_atom": -3.2000045153051175,
+          "pressure_gpa": -1.6842361151111809,
+          "fmax_ev_per_angstrom": 9.969344753963618e-16
+        },
+        {
+          "lattice_angstrom": 4.125,
+          "energy_ev_per_atom": -3.195084922393359,
+          "pressure_gpa": -3.2503524921932243,
+          "fmax_ev_per_angstrom": 8.052885568229544e-17
+        },
+        {
+          "lattice_angstrom": 4.15,
+          "energy_ev_per_atom": -3.187162044513115,
+          "pressure_gpa": -4.626237250478112,
+          "fmax_ev_per_angstrom": 6.295816306172142e-15
+        },
+        {
+          "lattice_angstrom": 4.175,
+          "energy_ev_per_atom": -3.1765300746774363,
+          "pressure_gpa": -5.8312195784364045,
+          "fmax_ev_per_angstrom": 1.447915768717127e-14
+        },
+        {
+          "lattice_angstrom": 4.2,
+          "energy_ev_per_atom": -3.1634573253635496,
+          "pressure_gpa": -6.883411580261352,
+          "fmax_ev_per_angstrom": 4.407048262748939e-15
+        },
+        {
+          "lattice_angstrom": 4.225,
+          "energy_ev_per_atom": -3.1481873204223785,
+          "pressure_gpa": -7.799488942933701,
+          "fmax_ev_per_angstrom": 4.0624271119715265e-15
+        },
+        {
+          "lattice_angstrom": 4.25,
+          "energy_ev_per_atom": -3.1309403691974746,
+          "pressure_gpa": -8.59456470166239,
+          "fmax_ev_per_angstrom": 9.735040496420877e-17
+        },
+        {
+          "lattice_angstrom": 4.064589803375032,
+          "energy_ev_per_atom": -3.2012032573924674,
+          "pressure_gpa": 0.899065093537038,
+          "fmax_ev_per_angstrom": 6.167568772807258e-15
+        },
+        {
+          "lattice_angstrom": 4.135410196624969,
+          "energy_ev_per_atom": -3.192133217995151,
+          "pressure_gpa": -3.845262939799302,
+          "fmax_ev_per_angstrom": 4.250190152469867e-16
+        },
+        {
+          "lattice_angstrom": 4.020820393249937,
+          "energy_ev_per_atom": -3.191966495774732,
+          "pressure_gpa": 4.7633022536871685,
+          "fmax_ev_per_angstrom": 1.43681744575064e-14
+        },
+        {
+          "lattice_angstrom": 4.0783611229618435,
+          "energy_ev_per_atom": -3.2015914503575686,
+          "pressure_gpa": -0.15951557076379325,
+          "fmax_ev_per_angstrom": 1.809152125806278e-14
+        },
+        {
+          "lattice_angstrom": 4.0766211602688704,
+          "energy_ev_per_atom": -3.201604273241009,
+          "pressure_gpa": -0.02966309755407096,
+          "fmax_ev_per_angstrom": 5.936169294526751e-15
+        },
+        {
+          "lattice_angstrom": 4.076244357287927,
+          "energy_ev_per_atom": -3.201604728564658,
+          "pressure_gpa": -0.0013961228506221943,
+          "fmax_ev_per_angstrom": 1.4383630345823318e-14
+        },
+        {
+          "lattice_angstrom": 4.076225181311617,
+          "energy_ev_per_atom": -3.2016047295731695,
+          "pressure_gpa": 4.381602591931548e-05,
+          "fmax_ev_per_angstrom": 1.3250503821266171e-16
+        },
+        {
+          "lattice_angstrom": 4.076225760125016,
+          "energy_ev_per_atom": -3.2016047295741603,
+          "pressure_gpa": 3.5049924988922816e-07,
+          "fmax_ev_per_angstrom": 6.844215556657307e-17
+        },
+        {
+          "lattice_angstrom": 4.076225853918548,
+          "energy_ev_per_atom": -3.20160472957415,
+          "pressure_gpa": -6.692839256013244e-06,
+          "fmax_ev_per_angstrom": 1.186763124801854e-14
+        },
+        {
+          "lattice_angstrom": 4.076225666331484,
+          "energy_ev_per_atom": -3.2016047295741212,
+          "pressure_gpa": 7.393840653788944e-06,
+          "fmax_ev_per_angstrom": 1.9183343086056266e-14
+        },
+        {
+          "lattice_angstrom": 4.076225760125016,
+          "energy_ev_per_atom": -3.2016047295741603,
+          "pressure_gpa": 3.504992498756243e-07,
+          "fmax_ev_per_angstrom": 6.844215556657307e-17
+        }
+      ],
+      "reference_pressure_gpa": 3.504992498756243e-07
+    },
+    "Au": {
+      "lattice_angstrom": 4.108300753846021,
+      "energy_ev_per_atom": -3.8878328045444284,
+      "optimizer_success": true,
+      "samples": [
+        {
+          "lattice_angstrom": 3.95,
+          "energy_ev_per_atom": -3.7496780731557653,
+          "pressure_gpa": 25.693327825017327,
+          "fmax_ev_per_angstrom": 1.1080714394086791e-14
+        },
+        {
+          "lattice_angstrom": 3.975,
+          "energy_ev_per_atom": -3.7922024372389025,
+          "pressure_gpa": 20.66620859300666,
+          "fmax_ev_per_angstrom": 5.599620531552958e-15
+        },
+        {
+          "lattice_angstrom": 4.0,
+          "energy_ev_per_atom": -3.8262647879209015,
+          "pressure_gpa": 16.016013547006573,
+          "fmax_ev_per_angstrom": 5.783371914092574e-17
+        },
+        {
+          "lattice_angstrom": 4.025,
+          "energy_ev_per_atom": -3.8523394871000924,
+          "pressure_gpa": 11.730509990192626,
+          "fmax_ev_per_angstrom": 6.467078891881732e-16
+        },
+        {
+          "lattice_angstrom": 4.05,
+          "energy_ev_per_atom": -3.8709075168909473,
+          "pressure_gpa": 7.802869142222947,
+          "fmax_ev_per_angstrom": 1.7029492075309292e-14
+        },
+        {
+          "lattice_angstrom": 4.075,
+          "energy_ev_per_atom": -3.882462186855152,
+          "pressure_gpa": 4.227567487469725,
+          "fmax_ev_per_angstrom": 2.890411820851289e-14
+        },
+        {
+          "lattice_angstrom": 4.1,
+          "energy_ev_per_atom": -3.887508546825276,
+          "pressure_gpa": 0.9976516510534058,
+          "fmax_ev_per_angstrom": 6.428951602268261e-16
+        },
+        {
+          "lattice_angstrom": 4.125,
+          "energy_ev_per_atom": -3.886558606875528,
+          "pressure_gpa": -1.8967680457862508,
+          "fmax_ev_per_angstrom": 1.0426512969709162e-16
+        },
+        {
+          "lattice_angstrom": 4.15,
+          "energy_ev_per_atom": -3.8801243008906017,
+          "pressure_gpa": -4.469026422127984,
+          "fmax_ev_per_angstrom": 8.619007534294126e-15
+        },
+        {
+          "lattice_angstrom": 4.175,
+          "energy_ev_per_atom": -3.8687097877088084,
+          "pressure_gpa": -6.735695209310177,
+          "fmax_ev_per_angstrom": 1.983455645086386e-14
+        },
+        {
+          "lattice_angstrom": 4.2,
+          "energy_ev_per_atom": -3.8528042380475895,
+          "pressure_gpa": -8.715945113953902,
+          "fmax_ev_per_angstrom": 3.4594984092603615e-15
+        },
+        {
+          "lattice_angstrom": 4.225,
+          "energy_ev_per_atom": -3.832875782708041,
+          "pressure_gpa": -10.430735116532208,
+          "fmax_ev_per_angstrom": 7.317978567964698e-15
+        },
+        {
+          "lattice_angstrom": 4.25,
+          "energy_ev_per_atom": -3.809367013591359,
+          "pressure_gpa": -11.901319074415062,
+          "fmax_ev_per_angstrom": 1.6717635315292205e-16
+        },
+        {
+          "lattice_angstrom": 4.064589803375032,
+          "energy_ev_per_atom": -3.878470730082766,
+          "pressure_gpa": 5.673930333648173,
+          "fmax_ev_per_angstrom": 1.1995611302410272e-14
+        },
+        {
+          "lattice_angstrom": 4.135410196624969,
+          "energy_ev_per_atom": -3.8845165132195634,
+          "pressure_gpa": -3.0061384813440415,
+          "fmax_ev_per_angstrom": 6.815802405233561e-16
+        },
+        {
+          "lattice_angstrom": 4.179179606750063,
+          "energy_ev_per_atom": -3.8663503126313,
+          "pressure_gpa": -7.086151464818731,
+          "fmax_ev_per_angstrom": 6.570583930245295e-15
+        },
+        {
+          "lattice_angstrom": 4.10977424559914,
+          "energy_ev_per_atom": -3.887822702920119,
+          "pressure_gpa": -0.1732628527051693,
+          "fmax_ev_per_angstrom": 1.4265586452840786e-14
+        },
+        {
+          "lattice_angstrom": 4.108998302151413,
+          "energy_ev_per_atom": -3.8878305385920737,
+          "pressure_gpa": -0.08216674588868816,
+          "fmax_ev_per_angstrom": 8.76166743774143e-15
+        },
+        {
+          "lattice_angstrom": 4.1082643889131125,
+          "energy_ev_per_atom": -3.8878327983861096,
+          "pressure_gpa": 0.004288758916076052,
+          "fmax_ev_per_angstrom": 8.592418292613901e-15
+        },
+        {
+          "lattice_angstrom": 4.10830017978433,
+          "energy_ev_per_atom": -3.8878328045429735,
+          "pressure_gpa": 6.593960990233226e-05,
+          "fmax_ev_per_angstrom": 1.1743188042444296e-14
+        },
+        {
+          "lattice_angstrom": 4.108300753846021,
+          "energy_ev_per_atom": -3.8878328045444284,
+          "pressure_gpa": -1.7860533198752613e-06,
+          "fmax_ev_per_angstrom": 2.577242898394123e-14
+        },
+        {
+          "lattice_angstrom": 4.10830065957674,
+          "energy_ev_per_atom": -3.8878328045444004,
+          "pressure_gpa": 9.33547387467881e-06,
+          "fmax_ev_per_angstrom": 4.877089423403738e-16
+        },
+        {
+          "lattice_angstrom": 4.108300848115302,
+          "energy_ev_per_atom": -3.8878328045443795,
+          "pressure_gpa": -1.2907575801661888e-05,
+          "fmax_ev_per_angstrom": 7.79238424626107e-15
+        },
+        {
+          "lattice_angstrom": 4.108300753846021,
+          "energy_ev_per_atom": -3.8878328045444284,
+          "pressure_gpa": -1.7860533195914269e-06,
+          "fmax_ev_per_angstrom": 2.577242898394123e-14
+        }
+      ],
+      "reference_pressure_gpa": -1.7860533195914269e-06
+    }
+  },
+  "independent_accuracy": "not_validated",
+  "evaluations": 66,
+  "elapsed_seconds": 16.908806956373155
+}

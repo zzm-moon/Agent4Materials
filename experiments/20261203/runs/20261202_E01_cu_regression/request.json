@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "task": {
+    "name": "cu-static-elastic-v1",
+    "system": "Cu",
+    "stage": 0,
+    "temperature_k": 0,
+    "max_cpu_hours": 0.34,
+    "operation": "cu_static_elastic_v1",
+    "cpus": 2,
+    "walltime_seconds": 600,
+    "max_retries": 0,
+    "question": "Do bounded fixed-cell relaxations and strain-converged elastic constants pass numerical checks?",
+    "notes": "Compare published DFT; no new DFT, no training-disjoint claim, no automatic stage escalation."
+  },
+  "protocol": {
+    "lattice_angstrom": 3.6346701787868265,
+    "repeats": 2,
+    "seed": 20261202,
+    "perturbation_angstrom": 0.02,
+    "force_tolerance": 0.0001,
+    "pressure_tolerance_gpa": 0.01,
+    "strain_steps": [
+      0.002,
+      0.001,
+      0.0005
+    ],
+    "elastic_step_tolerance_gpa": 0.5,
+    "elastic_symmetry_tolerance_gpa": 0.5,
+    "energy_stress_tolerance_gpa": 0.5,
+    "max_iterations": 200,
+    "max_evaluations": 240
+  },
+  "model_sha256": "ca4f6bf253998012e41d3a2d33c5d0d27ee9ba1a374ec520027bb6d899d3d0b5",
+  "units": {
+    "energy": "eV",
+    "length": "angstrom",
+    "force": "eV/angstrom",
+    "stress": "GPa"
+  },
+  "reference_state": {
+    "temperature_k": 0,
+    "vacancy_cell": "fixed",
+    "chemical_potential": "same_cell_perfect_bulk_energy_per_atom"
+  },
+  "literature": {
+    "source": "https://arxiv.org/html/1910.12690v1",
+    "location": "Table 2, DFT column",
+    "dft_gpa": {
+      "C11": 171.74,
+      "C12": 118.91,
+      "C44": 81.59
+    },
+    "training_disjoint": "unknown",
+    "accuracy_acceptance_threshold": null
+  },
+  "source_sha256": {
+    "src/agent4materials/cu_contract.py": "c70be8ea148e5c94c44d7c365620d0f2f78b81be8c65d1bc8992ad941cdb5cd1",
+    "cu-mlip/tools/cu_worker.py": "180c00957272719d464e4de2609e112bba84f2678130dcf064d837efe3cb1d61",
+    "cu-mlip/reproduction/executed/materials_core.py": "8f51fbf272af202b06c26187c6b42df96b7159a41848e3c3bbc19f2ad13f7ec9",
+    "cu-mlip/reproduction/executed/legacy_adapter.py": "4c785ec7f5f7e1cdc9f96d236796aaec82f2543112cbcceb78aaa8d9c8015fb4",
+    "cu-mlip/reproduction/executed/legacy_adapter_v2_candidate.py": "70d8c258b47bdbb667983097ddfee0e18fc6bca527429f3c417f85ed99550509"
+  }
+}

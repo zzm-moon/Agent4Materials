@@ -1,0 +1,16 @@
+{
+  "name": "Ag_host_substitution",
+  "atoms": 256,
+  "Ag_count": 255,
+  "Au_count": 1,
+  "initial_energy_ev": -820.521567209763,
+  "energy_ev": -820.524408125936,
+  "fmax_ev_per_angstrom": 4.642743702451383e-06,
+  "pressure_gpa": -0.019411117737281568,
+  "iterations": 10,
+  "optimizer_success": true,
+  "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+  "max_displacement_angstrom": 0.006622166499571591,
+  "minimum_distance_angstrom": 2.8763015066067106,
+  "converged": true
+}
