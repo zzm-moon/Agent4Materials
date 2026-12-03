@@ -1,0 +1,45 @@
+{
+  "scope": "Offline software, provenance and prior-evidence checks; NOT DFT validation",
+  "tests": [
+    {
+      "name": "qe_unit_tests",
+      "passed": true,
+      "returncode": 0,
+      "tests": 18,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "a4cb644ac09bf8a98a6d1132f1fa268d397e152e15d2089bdc526d9ae9f7bb1b"
+    },
+    {
+      "name": "binary_unit_tests",
+      "passed": true,
+      "returncode": 0,
+      "tests": 23,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "46141a45f9de43670ab900eaf8f8f2708a47204fda6b8d9ea0b4bf810da0ec42"
+    },
+    {
+      "name": "previous_binary_evidence",
+      "passed": true,
+      "returncode": 0,
+      "tests": null,
+      "stdout_sha256": "d9559672b1d78df3ae368d759d66fc6a7b8bd9b16a597655ebc78bb608c76cc7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checks_passed": 713,
+      "checks_total": 713
+    },
+    {
+      "name": "cu_contract_tests",
+      "passed": true,
+      "returncode": 0,
+      "tests": null,
+      "stdout_sha256": "98344e364230fdf383c55778901ef11cb6416e8af695f0dfd8dc0b8010112943",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checks_passed": 68,
+      "checks_total": 68
+    }
+  ],
+  "frozen_public_artifacts_byte_identical": 17,
+  "new_DFT_results": 0,
+  "repair_preflight": "login node only",
+  "private_archive_verified_files": 25
+}

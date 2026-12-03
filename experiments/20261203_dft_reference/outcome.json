@@ -1,0 +1,99 @@
+{
+  "date_local": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "experiment": "D01_QE_readiness",
+  "scheduler_state": "FAILED",
+  "exit_code": "127:0",
+  "scheduler_elapsed": "00:00:00",
+  "start_local": "2026-12-03T11:46:38+08:00",
+  "end_local": "2026-12-03T11:46:38+08:00",
+  "submissions": 1,
+  "automatic_retries": 0,
+  "remaining_submissions": 0,
+  "requested_resources": {
+    "cpus": 4,
+    "memory_gib": 16,
+    "gpus": 0,
+    "walltime_seconds": 900
+  },
+  "qe_evaluations_completed": 0,
+  "independent_energy_labels": 0,
+  "independent_force_labels": 0,
+  "private_archive_verified_file_count": 25,
+  "actual_pw_outputs_found": 0,
+  "worker_results_present": false,
+  "observed_error": "bash: module: command not found",
+  "exact_startup_substage": "UNRESOLVED: Slurm login-environment acquisition versus batch-shell initialization",
+  "fix_status": "LOGIN_NODE_PREFLIGHT_PASSED_NOT_BATCH_VALIDATED",
+  "repair_jobs_submitted": 0,
+  "defect_validation": "NOT_STARTED",
+  "runtime_cost_estimate": null,
+  "peak_DFT_memory": null,
+  "tasks": [
+    {
+      "name": "Ag_primitive_pbe",
+      "atoms": 1,
+      "method": "pbe",
+      "dry_run": false,
+      "timeout_seconds": 120,
+      "lattice_angstrom": 4.076225760125017,
+      "status": "NOT_EXECUTED_LAUNCH_FAILURE",
+      "energy_ev": null
+    },
+    {
+      "name": "Ag_primitive_pbe_d3zero_2body",
+      "atoms": 1,
+      "method": "pbe_d3zero_2body",
+      "dry_run": false,
+      "timeout_seconds": 120,
+      "lattice_angstrom": 4.076225760125017,
+      "status": "NOT_EXECUTED_LAUNCH_FAILURE",
+      "energy_ev": null
+    },
+    {
+      "name": "Au_primitive_pbe",
+      "atoms": 1,
+      "method": "pbe",
+      "dry_run": false,
+      "timeout_seconds": 120,
+      "lattice_angstrom": 4.108300754,
+      "status": "NOT_EXECUTED_LAUNCH_FAILURE",
+      "energy_ev": null
+    },
+    {
+      "name": "Au_primitive_pbe_d3zero_2body",
+      "atoms": 1,
+      "method": "pbe_d3zero_2body",
+      "dry_run": false,
+      "timeout_seconds": 120,
+      "lattice_angstrom": 4.108300754,
+      "status": "NOT_EXECUTED_LAUNCH_FAILURE",
+      "energy_ev": null
+    },
+    {
+      "name": "Ag_host_shell_1_init_only",
+      "atoms": 107,
+      "method": "pbe_d3zero_2body",
+      "dry_run": true,
+      "timeout_seconds": 120,
+      "source_file": "Ag_host_shell_1.vasp",
+      "source_sha256": "da477a4348ad06a845f6ecce904ee87d19763ebeff9ec53d28d42d2be60b653b",
+      "status": "NOT_EXECUTED_LAUNCH_FAILURE",
+      "energy_ev": null
+    },
+    {
+      "name": "Au_host_shell_1_init_only",
+      "atoms": 107,
+      "method": "pbe_d3zero_2body",
+      "dry_run": true,
+      "timeout_seconds": 120,
+      "source_file": "Au_host_shell_1.vasp",
+      "source_sha256": "e65d5b048171dc6e368cc904bf7d5ba30b10b5052b5965bbb50815669be4dbdd",
+      "status": "NOT_EXECUTED_LAUNCH_FAILURE",
+      "energy_ev": null
+    }
+  ],
+  "binary_sha256": "1c84b196905ec77ff804fd83ddc83bdbd5ee5a59a9c0f47b2c1a947bb458f400",
+  "software_version_status": "module label 7.3.1; runtime PWSCF banner not yet obtained",
+  "evidence_distinction": "Source snapshots are unchanged; public startup receipt is redacted; original launcher stays private"
+}

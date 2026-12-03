@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "scope": "Runtime smoke tests and large-cell initialization only",
+  "max_submissions": 1,
+  "automatic_retries": 0,
+  "cpus": 4,
+  "memory_gib": 16,
+  "gpus": 0,
+  "slurm_walltime_seconds": 900,
+  "wrapper_timeout_seconds": 840,
+  "max_pw_invocations": 6,
+  "pw_invocation_timeout_seconds": 120,
+  "method_identity": "New QE/PSlibrary reference, NOT matched VASP/POTCAR paper reproduction",
+  "d3_selection": "Explicit zero-damping two-body branch; paper variant/checkpoint still unresolved",
+  "pseudopotentials": {
+    "Ag": {
+      "file": "Ag.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "sha256": "1bf3b9d1ea5c878ed41c5a948ea6da200a6ff61a56263c459cc089c702bb02cb",
+      "header": {
+        "element": "Ag",
+        "pseudo_type": "PAW",
+        "relativistic": "scalar",
+        "has_so": "false",
+        "functional": " SLA  PW   PBX  PBC",
+        "z_valence": "1.100000000000e1",
+        "wfc_cutoff": "4.513392746417e1",
+        "rho_cutoff": "1.805357098567e2",
+        "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.2.2",
+        "date": " 2May2018"
+      }
+    },
+    "Au": {
+      "file": "Au.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "sha256": "66d989cca647c024b22c317231b68409c86a00568ea7c84ca96e170f6c0f0294",
+      "header": {
+        "element": "Au",
+        "pseudo_type": "PAW",
+        "relativistic": "scalar",
+        "has_so": "false",
+        "functional": " SLA  PW   PBX  PBC",
+        "z_valence": "1.100000000000e1",
+        "wfc_cutoff": "4.098945623105e1",
+        "rho_cutoff": "3.636949496594e2",
+        "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+        "date": " 6Sep2018"
+      }
+    }
+  },
+  "tasks": [
+    {
+      "name": "Ag_primitive_pbe",
+      "atoms": 1,
+      "method": "pbe",
+      "dry_run": false,
+      "timeout_seconds": 120,
+      "lattice_angstrom": 4.076225760125017
+    },
+    {
+      "name": "Ag_primitive_pbe_d3zero_2body",
+      "atoms": 1,
+      "method": "pbe_d3zero_2body",
+      "dry_run": false,
+      "timeout_seconds": 120,
+      "lattice_angstrom": 4.076225760125017
+    },
+    {
+      "name": "Au_primitive_pbe",
+      "atoms": 1,
+      "method": "pbe",
+      "dry_run": false,
+      "timeout_seconds": 120,
+      "lattice_angstrom": 4.108300754
+    },
+    {
+      "name": "Au_primitive_pbe_d3zero_2body",
+      "atoms": 1,
+      "method": "pbe_d3zero_2body",
+      "dry_run": false,
+      "timeout_seconds": 120,
+      "lattice_angstrom": 4.108300754
+    },
+    {
+      "name": "Ag_host_shell_1_init_only",
+      "atoms": 107,
+      "method": "pbe_d3zero_2body",
+      "dry_run": true,
+      "timeout_seconds": 120,
+      "source_file": "Ag_host_shell_1.vasp",
+      "source_sha256": "da477a4348ad06a845f6ecce904ee87d19763ebeff9ec53d28d42d2be60b653b"
+    },
+    {
+      "name": "Au_host_shell_1_init_only",
+      "atoms": 107,
+      "method": "pbe_d3zero_2body",
+      "dry_run": true,
+      "timeout_seconds": 120,
+      "source_file": "Au_host_shell_1.vasp",
+      "source_sha256": "e65d5b048171dc6e368cc904bf7d5ba30b10b5052b5965bbb50815669be4dbdd"
+    }
+  ],
+  "future_defect_single_points": [
+    {
+      "name": "Ag_host_shell_1_pbe",
+      "atoms": 107,
+      "method": "pbe",
+      "status": "PREPARED_NOT_EXECUTED",
+      "source_file": "Ag_host_shell_1.vasp",
+      "source_sha256": "da477a4348ad06a845f6ecce904ee87d19763ebeff9ec53d28d42d2be60b653b"
+    },
+    {
+      "name": "Ag_host_shell_1_pbe_d3zero_2body",
+      "atoms": 107,
+      "method": "pbe_d3zero_2body",
+      "status": "PREPARED_NOT_EXECUTED",
+      "source_file": "Ag_host_shell_1.vasp",
+      "source_sha256": "da477a4348ad06a845f6ecce904ee87d19763ebeff9ec53d28d42d2be60b653b"
+    },
+    {
+      "name": "Ag_host_far_pbe",
+      "atoms": 107,
+      "method": "pbe",
+      "status": "PREPARED_NOT_EXECUTED",
+      "source_file": "Ag_host_far.vasp",
+      "source_sha256": "7063b89ffd9bab84c57e7c686666effa16ce1d2a7928369463351d391834bdd5"
+    },
+    {
+      "name": "Ag_host_far_pbe_d3zero_2body",
+      "atoms": 107,
+      "method": "pbe_d3zero_2body",
+      "status": "PREPARED_NOT_EXECUTED",
+      "source_file": "Ag_host_far.vasp",
+      "source_sha256": "7063b89ffd9bab84c57e7c686666effa16ce1d2a7928369463351d391834bdd5"
+    },
+    {
+      "name": "Au_host_shell_1_pbe",
+      "atoms": 107,
+      "method": "pbe",
+      "status": "PREPARED_NOT_EXECUTED",
+      "source_file": "Au_host_shell_1.vasp",
+      "source_sha256": "e65d5b048171dc6e368cc904bf7d5ba30b10b5052b5965bbb50815669be4dbdd"
+    },
+    {
+      "name": "Au_host_shell_1_pbe_d3zero_2body",
+      "atoms": 107,
+      "method": "pbe_d3zero_2body",
+      "status": "PREPARED_NOT_EXECUTED",
+      "source_file": "Au_host_shell_1.vasp",
+      "source_sha256": "e65d5b048171dc6e368cc904bf7d5ba30b10b5052b5965bbb50815669be4dbdd"
+    },
+    {
+      "name": "Au_host_far_pbe",
+      "atoms": 107,
+      "method": "pbe",
+      "status": "PREPARED_NOT_EXECUTED",
+      "source_file": "Au_host_far.vasp",
+      "source_sha256": "661bbfd56824c5a245861caf4de652c623e3b16491eaf2a8ea86d40970641661"
+    },
+    {
+      "name": "Au_host_far_pbe_d3zero_2body",
+      "atoms": 107,
+      "method": "pbe_d3zero_2body",
+      "status": "PREPARED_NOT_EXECUTED",
+      "source_file": "Au_host_far.vasp",
+      "source_sha256": "661bbfd56824c5a245861caf4de652c623e3b16491eaf2a8ea86d40970641661"
+    }
+  ]
+}

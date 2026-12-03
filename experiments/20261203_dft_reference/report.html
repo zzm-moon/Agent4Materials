@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ag–Au独立DFT：准备与启动诊断</title>
+<style>
+:root{color-scheme:light;font-family:"Microsoft YaHei",system-ui,sans-serif;color:#183046;background:#f3f6fa}*{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;padding:44px 24px}h1{font-size:clamp(28px,5vw,46px);line-height:1.3;margin:10px 0 18px}h2{font-size:23px;margin:30px 0 14px}p,li{line-height:1.85}small,.muted{color:#566b7c}.tag{font-size:13px;letter-spacing:2px;color:#326679}.banner{background:#fff2da;border-left:5px solid #c17b14;padding:18px 22px;border-radius:8px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}.card{background:white;border:1px solid #d9e3ec;border-radius:12px;padding:20px}.number{font-size:36px;font-weight:700}.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.step{padding:18px 14px;border-radius:10px;border:1px solid #c6d7d8;background:#edf7f4}.pending{background:#edf0f4;border-color:#cbd4dd}.failed{background:#fff0e9;border-color:#dbad93}.step b{display:block;margin-bottom:10px}.step span{font-size:13px;line-height:1.7;display:block}.pill{font-size:12px;border-radius:30px;padding:4px 8px;display:inline-block;margin-bottom:8px;background:#d2eae1}.failed .pill{background:#f2cdb8}.pending .pill{background:#dbe2ea}table{width:100%;border-collapse:collapse;background:white;font-size:14px}th,td{border-bottom:1px solid #dfe6ed;text-align:left;padding:13px;vertical-align:top;line-height:1.75}th{background:#e8eef4}.table-wrap{overflow:auto;border:1px solid #dfe6ed;border-radius:10px}code{overflow-wrap:anywhere;font-size:13px}a{color:#166b97}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}footer{margin-top:32px;padding-top:20px;border-top:1px solid #ccd8e3;font-size:13px}@media(max-width:650px){main{padding:26px 16px}.grid,.two{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.step{padding:14px}.number{font-size:30px}th,td{padding:9px;font-size:13px}}
+</style>
+</head>
+<body><main>
+<div class="tag">AGENT4MATERIALS · 2026-12-03 · 北京时间</div>
+<h1>从机器学习势预测<br>迈向独立DFT检验</h1>
+<p class="muted">本轮只围绕Ag–Au的近邻／远邻缺陷，不扩展材料种类。环境与输入准备有进展，但计算启动失败，材料精度结论没有升级。</p>
+<div class="banner"><strong>新增DFT标签：0。</strong>一次短作业在QE启动前失败；修正版已通过登录节点只读预检，尚未重新提交，不能称为“DFT复现成功”。</div>
+<div class="grid"><div class="card"><div class="number">4</div><b>优先缺陷构型</b><p>Ag／Au两种基体，各取近邻和远邻；每个107原子。</p></div><div class="card"><div class="number">1 / 1</div><b>本轮提交额度已用完</b><p>4 CPU，请求16 GiB，0 GPU，最长15分钟，零自动重试。</p></div><div class="card"><div class="number">0</div><b>有效独立DFT结果</b><p>没有SCF总能量、原子力、实际计算耗时或大胞内存测量。</p></div></div>
+<h2>工作流走到哪里了？</h2>
+<div class="flow"><div class="step"><div class="pill">已核查</div><b>① 软件与来源</b><span>HPC4找到QE二进制；官方Ag/Au UPF已验头信息与哈希。</span></div><div class="step"><div class="pill">已准备</div><b>② 输入冻结</b><span>小原胞SCF与大胞初始化；正式缺陷输入另存，未执行。</span></div><div class="step failed"><div class="pill">失败保留</div><b>③ 批处理启动</b><span><code>module: command not found</code><br>退出127，QE尚未运行。</span></div><div class="step pending"><div class="pill">待新预算</div><b>④ 修复版预检</b><span>显式环境初始化已通过登录节点检查；计算节点仍待测。</span></div><div class="step pending"><div class="pill">未开始</div><b>⑤ 缺陷独立验证</b><span>先做成本试点，再算近远能差与收敛性，不直接开长作业。</span></div></div>
+<h2>发现的问题与修复边界</h2>
+<div class="two"><section class="card"><h3>路径问题：已定位</h3><p>QE模块提供的搜索路径少了一层<code>bin</code>。真实可执行文件已经定位并验SHA-256；不改动系统模块或共享环境。</p></section><section class="card"><h3>启动问题：部分定位</h3><p>批处理报<code>module</code>不存在，登录节点却正常。具体是Slurm获取登录环境还是批处理初始化失败，尚不能精确区分。修正版增加显式初始化和阶段标记，保留待实跑状态。</p></section></div>
+<h2>独立参考不是“换个名字的同一势”</h2>
+<div class="table-wrap"><table><thead><tr><th>层级</th><th>本轮做法</th><th>不可越过的边界</th></tr></thead><tbody><tr><td>原论文方法</td><td>VASP／PAW／PBE，并有D3迁移分支</td><td>完整POTCAR、D3阻尼／三体与权重身份尚未配对</td></tr><tr><td>新参考方案</td><td>QE＋PSlibrary PBE PAW，11价电子、标量相对论</td><td>不是原VASP设置的完整复现，也没有显式SOC</td></tr><tr><td>初始参数</td><td>60／480 Ry；展宽0.02 Ry；大胞2³ k点</td><td>只是起点，不等于2 meV近远能差已收敛</td></tr><tr><td>两套方法输入</td><td>PBE与显式D3(0)两体分支分别准备</td><td>不默认认定哪一套与旧权重一致，不自动提交8个大胞</td></tr><tr><td>检验对象</td><td>同组成、同晶胞下的近邻／远邻单点差</td><td>MLIP弛豫几何上的单点，不是DFT弛豫结合能</td></tr></tbody></table></div>
+<h2>下一步只跨一小步</h2>
+<ol><li><b>一次修复版预检：</b>新目录、新请求，4 CPU／16 GiB／15分钟／零重试。</li><li><b>先拿到真实成本：</b>小原胞SCF及107原子初始化通过后，再单独做一个受限大胞SCF试点。</li><li><b>最后验证科学假设：</b>成对计算4个构型，逐步收敛k点、截断、展宽；不把SCF残差当全部误差。</li></ol>
+<p>上轮的Au/Ag约+13 meV、Ag/Au约−58 meV近远偏好仍是单势预测。单个模型的数值稳定不能代替独立DFT证据，DFT本身也不是无误差的实验真值。</p>
+<footer>离线复核：新增18项DFT工具测试通过；二元23/23、Cu工具68/68、上一轮证据713/713通过。它们是软件／证据检查，不是材料精度评分。历史严格数组103/104失败仍保留。<br><a href="README.md">完整说明与来源</a> · <a href="outcome.json">实际结果回执</a> · <a href="checks.json">离线检查</a> · <a href="../20261203/report.html">上一轮真实MLIP图文结果</a></footer>
+</main></body></html>

@@ -1,0 +1,22 @@
+{
+  "network_policy": "HTTP(S) blocked; offline local report",
+  "viewports": [
+    {
+      "viewport": 1360,
+      "document_width": 1360,
+      "title": "Ag–Au独立DFT：准备与启动诊断",
+      "steps": 5,
+      "scripts": 0,
+      "external_assets": []
+    },
+    {
+      "viewport": 390,
+      "document_width": 390,
+      "title": "Ag–Au独立DFT：准备与启动诊断",
+      "steps": 5,
+      "scripts": 0,
+      "external_assets": []
+    }
+  ],
+  "errors": []
+}

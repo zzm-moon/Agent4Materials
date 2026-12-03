@@ -1,0 +1,102 @@
+{
+  "sources": [
+    {
+      "name": "Ag.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "url": "https://pseudopotentials.quantum-espresso.org/upf_files/Ag.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "retrieved_utc": "2026-12-03T03:41:07.078007+00:00",
+      "final_url": "https://pseudopotentials.quantum-espresso.org/upf_files/Ag.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "http_status": 200,
+      "status": "DOWNLOADED",
+      "bytes": 2006848,
+      "sha256": "1bf3b9d1ea5c878ed41c5a948ea6da200a6ff61a56263c459cc089c702bb02cb",
+      "redistributed_in_repository": false
+    },
+    {
+      "name": "Au.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "url": "https://pseudopotentials.quantum-espresso.org/upf_files/Au.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "retrieved_utc": "2026-12-03T03:41:09.475504+00:00",
+      "final_url": "https://pseudopotentials.quantum-espresso.org/upf_files/Au.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "http_status": 200,
+      "status": "DOWNLOADED",
+      "bytes": 2195304,
+      "sha256": "66d989cca647c024b22c317231b68409c86a00568ea7c84ca96e170f6c0f0294",
+      "redistributed_in_repository": false
+    },
+    {
+      "name": "INPUT_PW_qe731.def",
+      "url": "https://raw.githubusercontent.com/QEF/q-e/qe-7.3.1/PW/Doc/INPUT_PW.def",
+      "retrieved_utc": "2026-12-03T03:41:11.534995+00:00",
+      "final_url": "https://raw.githubusercontent.com/QEF/q-e/qe-7.3.1/PW/Doc/INPUT_PW.def",
+      "http_status": 200,
+      "status": "DOWNLOADED",
+      "bytes": 190720,
+      "sha256": "b284a72545ea83f792b4e131b8cfb3fa69905804e4eb865b8b70386776b71868",
+      "redistributed_in_repository": false
+    },
+    {
+      "name": "QE_License",
+      "url": "https://raw.githubusercontent.com/QEF/q-e/qe-7.3.1/License",
+      "retrieved_utc": "2026-12-03T03:41:12.141205+00:00",
+      "final_url": "https://raw.githubusercontent.com/QEF/q-e/qe-7.3.1/License",
+      "http_status": 200,
+      "status": "DOWNLOADED",
+      "bytes": 18009,
+      "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "redistributed_in_repository": false
+    },
+    {
+      "name": "pslibrary_home.html",
+      "url": "https://dalcorso.github.io/pslibrary/",
+      "retrieved_utc": "2026-12-03T03:41:12.702289+00:00",
+      "final_url": "https://dalcorso.github.io/pslibrary/",
+      "http_status": 200,
+      "status": "DOWNLOADED",
+      "bytes": 6709,
+      "sha256": "8e3783d8352d57ed9b3bab82cfd9c957d96e57f0a52c5bc92f7b0b7ca8df49ba",
+      "redistributed_in_repository": false
+    },
+    {
+      "url": "https://arxiv.org/html/2108.06232v1",
+      "role": "Original methods; does not fully resolve D3/potential identity"
+    },
+    {
+      "url": "https://slurm.schedmd.com/sbatch.html",
+      "role": "NONE implicit login-environment acquisition and SLURM_EXPORT_ENV"
+    }
+  ],
+  "pseudopotentials": {
+    "Ag": {
+      "file": "Ag.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "sha256": "1bf3b9d1ea5c878ed41c5a948ea6da200a6ff61a56263c459cc089c702bb02cb",
+      "header": {
+        "element": "Ag",
+        "pseudo_type": "PAW",
+        "relativistic": "scalar",
+        "has_so": "false",
+        "functional": " SLA  PW   PBX  PBC",
+        "z_valence": "1.100000000000e1",
+        "wfc_cutoff": "4.513392746417e1",
+        "rho_cutoff": "1.805357098567e2",
+        "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.2.2",
+        "date": " 2May2018"
+      }
+    },
+    "Au": {
+      "file": "Au.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "sha256": "66d989cca647c024b22c317231b68409c86a00568ea7c84ca96e170f6c0f0294",
+      "header": {
+        "element": "Au",
+        "pseudo_type": "PAW",
+        "relativistic": "scalar",
+        "has_so": "false",
+        "functional": " SLA  PW   PBX  PBC",
+        "z_valence": "1.100000000000e1",
+        "wfc_cutoff": "4.098945623105e1",
+        "rho_cutoff": "3.636949496594e2",
+        "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+        "date": " 6Sep2018"
+      }
+    }
+  },
+  "license_scope": "QE GPL v2; PSLibrary author states GNU GPL; no UPF or third-party full source redistributed"
+}

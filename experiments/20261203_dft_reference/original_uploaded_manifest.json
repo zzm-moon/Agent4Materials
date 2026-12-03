@@ -1,0 +1,22 @@
+{
+  "prepared_not_executed/Ag_host_far_pbe/pw.in": "e0aa4072d94229045b9de3ff6a63df63a3230b1b3a4d438b63bd9d991aa19348",
+  "prepared_not_executed/Ag_host_far_pbe_d3zero_2body/pw.in": "e6e17d39445feda3f34af283a31b863e4e1e61d961cd75f466f1f83413b385b6",
+  "prepared_not_executed/Ag_host_shell_1_pbe/pw.in": "3886796c51f29589ab130412262d7bc15733843a9aac84639faf622c917a6304",
+  "prepared_not_executed/Ag_host_shell_1_pbe_d3zero_2body/pw.in": "04f13ab942f640e378b1ded08c3787b737acd7a90e2b8d022f9dbabbf6f309f7",
+  "prepared_not_executed/Au_host_far_pbe/pw.in": "51cc118f0eb738df07117ec4330b9770bad748caf12fad8526e6c175ac085518",
+  "prepared_not_executed/Au_host_far_pbe_d3zero_2body/pw.in": "9d376abd6c0041569649bc9ab616a208f2ddb905576f526b511720c33129dd46",
+  "prepared_not_executed/Au_host_shell_1_pbe/pw.in": "10a6a2955dd079ed175a2f4a4e98da3a5acd7107f8fd22a76ce2d9d85bdfed96",
+  "prepared_not_executed/Au_host_shell_1_pbe_d3zero_2body/pw.in": "5c5f385fa490b210a2dd4ff7c5090f2b4381b514d90bd2a4551e5505273aca21",
+  "pseudos/Ag.pbe-n-kjpaw_psl.1.0.0.UPF": "1bf3b9d1ea5c878ed41c5a948ea6da200a6ff61a56263c459cc089c702bb02cb",
+  "pseudos/Au.pbe-n-kjpaw_psl.1.0.0.UPF": "66d989cca647c024b22c317231b68409c86a00568ea7c84ca96e170f6c0f0294",
+  "request.json": "593f48eeae663e3567d0ea8a7b04d84b68233ce6a4642491b427da7bfe04180c",
+  "run.sh": "efd399235dca1a2494ba84d9caaffbb6d02734c7453d380ae2d98580c69a3f8c",
+  "source/qe_reference.py": "58d5d31d820810b67b57d4ec547d20321a1977143c1fcb65513677c89f5ee49c",
+  "source/run_readiness.py": "998e72884170e46337bcc017344e9e7604db4fdd412be204485e7d77008f1021",
+  "tasks/Ag_host_shell_1_init_only/pw.in": "bc16295b415a02b8cb168627d732c0f675aca6741d040a192b2352f952371a69",
+  "tasks/Ag_primitive_pbe/pw.in": "8af6b180db7ebfa0ac7ec2f369e55081264e40eebeae5e1c1b1e4dfed0c0184c",
+  "tasks/Ag_primitive_pbe_d3zero_2body/pw.in": "458229b98e84141f6f51a751f24d31bb05d1b596eb8410cd99a0204b64097afb",
+  "tasks/Au_host_shell_1_init_only/pw.in": "83c273e43f01da8c1c28e2cfecbf7532a643a01deefd8e013a15c789e864ab18",
+  "tasks/Au_primitive_pbe/pw.in": "6f701efeb063127084d23cc95d58a1f0d82f8809e495e393fa0614ff9668ca61",
+  "tasks/Au_primitive_pbe_d3zero_2body/pw.in": "a8cb25d5341ac2ffa4444c1013abd5cc1268e2446dc07bf4884c1566abc553ac"
+}
