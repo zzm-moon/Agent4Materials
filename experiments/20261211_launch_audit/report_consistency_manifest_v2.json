@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "scope": "Frozen D14 launch audit, historical SCF reparse, baseline test receipt, Cu retained failure, and unexecuted MPI plan; selected current report spans only; v2 current 225-test receipt distinct from retained 181-test historical baseline",
+  "sources": [
+    {
+      "id": "failure",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/failure_audit.json"
+    },
+    {
+      "id": "history",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/historical_public_audit.json"
+    },
+    {
+      "id": "tests",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/offline_test_summary.json"
+    },
+    {
+      "id": "plan",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/next_mpi_probe_plan.json"
+    },
+    {
+      "id": "cu",
+      "root": "repository",
+      "path": "cu-mlip/results_20261202/summary.json"
+    },
+    {
+      "id": "current_tests",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/offline_test_summary_v2.json"
+    }
+  ],
+  "facts": [
+    {
+      "id": "new_scf",
+      "source": "failure",
+      "pointer": "/receipt_summary/accepted_scf_record_count",
+      "expected": 0
+    },
+    {
+      "id": "root_cause",
+      "source": "failure",
+      "pointer": "/launch_diagnosis/root_cause",
+      "expected": "NOT_PROVEN"
+    },
+    {
+      "id": "banner",
+      "source": "failure",
+      "pointer": "/launch_diagnosis/qe_banner_observed",
+      "expected": false
+    },
+    {
+      "id": "scientific_status",
+      "source": "failure",
+      "pointer": "/receipt_summary/scientific_status",
+      "expected": "REJECTED_OR_NOT_EXECUTED"
+    },
+    {
+      "id": "k_grid",
+      "source": "failure",
+      "pointer": "/pair_sensitivities_mev/k_grid",
+      "expected": null
+    },
+    {
+      "id": "smearing",
+      "source": "failure",
+      "pointer": "/pair_sensitivities_mev/smearing",
+      "expected": null
+    },
+    {
+      "id": "history_scf",
+      "source": "history",
+      "pointer": "/counts/accepted_scf",
+      "expected": 30
+    },
+    {
+      "id": "history_defect",
+      "source": "history",
+      "pointer": "/counts/accepted_defect_scf",
+      "expected": 6
+    },
+    {
+      "id": "frozen_inputs",
+      "source": "history",
+      "pointer": "/frozen_inputs_checked",
+      "expected": 39
+    },
+    {
+      "id": "accuracy",
+      "source": "history",
+      "pointer": "/scientific_accuracy_accepted",
+      "expected": false
+    },
+    {
+      "id": "converged",
+      "source": "history",
+      "pointer": "/fully_converged_reference",
+      "expected": false
+    },
+    {
+      "id": "reparse",
+      "source": "failure",
+      "pointer": "/historical_scf_reparse/accepted_again",
+      "expected": 30
+    },
+    {
+      "id": "equal_energies",
+      "source": "failure",
+      "pointer": "/historical_scf_reparse/energies_equal",
+      "expected": 30
+    },
+    {
+      "id": "baseline_tests",
+      "source": "tests",
+      "pointer": "/test_count",
+      "expected": 181
+    },
+    {
+      "id": "tests_passed",
+      "source": "tests",
+      "pointer": "/passed",
+      "expected": true
+    },
+    {
+      "id": "plan_status",
+      "source": "plan",
+      "pointer": "/status",
+      "expected": "NOT_AUTHORIZED_NOT_SUBMITTED_NOT_EXECUTED"
+    },
+    {
+      "id": "authorized",
+      "source": "plan",
+      "pointer": "/execution_authorized",
+      "expected": false
+    },
+    {
+      "id": "plan_memory",
+      "source": "plan",
+      "pointer": "/memory_gib",
+      "expected": 4
+    },
+    {
+      "id": "plan_walltime",
+      "source": "plan",
+      "pointer": "/walltime_seconds",
+      "expected": 300
+    },
+    {
+      "id": "plan_retries",
+      "source": "plan",
+      "pointer": "/automatic_retries",
+      "expected": 0
+    },
+    {
+      "id": "cu_strict",
+      "source": "cu",
+      "pointer": "/strict_array_comparison_pass",
+      "expected": false
+    },
+    {
+      "id": "cu_total",
+      "source": "cu",
+      "pointer": "/strict_array_total",
+      "expected": 104
+    },
+    {
+      "id": "current_test_count",
+      "source": "current_tests",
+      "pointer": "/test_count",
+      "expected": 225
+    }
+  ],
+  "documents": [
+    {
+      "id": "repo_latest",
+      "root": "repository",
+      "path": "README.md",
+      "scope": {
+        "start": "## 最新进展：2026-12-11",
+        "end": "## 历史阶段：2026-12-04"
+      },
+      "rules": [
+        {
+          "id": "new_dft_zero",
+          "kind": "integer_matches_fact",
+          "pattern": "新增有效DFT能量(?P<value>[0-9]+)",
+          "fact": "new_scf"
+        },
+        {
+          "id": "baseline_test_count",
+          "kind": "integer_matches_fact",
+          "pattern": "(?P<value>[0-9]+)/181",
+          "fact": "baseline_tests"
+        },
+        {
+          "id": "historical_scf_count",
+          "kind": "integer_matches_fact",
+          "pattern": "(?P<value>[0-9]+)/30历史SCF重解析",
+          "fact": "history_scf"
+        },
+        {
+          "id": "root_unproven",
+          "kind": "required_literal",
+          "text": "根因未确定、未修复"
+        },
+        {
+          "id": "missing_far",
+          "kind": "required_literal",
+          "text": "k点/展宽配对仍缺远邻"
+        },
+        {
+          "id": "authorization",
+          "kind": "required_literal",
+          "text": "另行授权"
+        },
+        {
+          "id": "overclaim_mpi",
+          "kind": "review_literal",
+          "text": "本轮已修复MPI"
+        },
+        {
+          "id": "overclaim_pair",
+          "kind": "review_literal",
+          "text": "已完成远邻配对"
+        },
+        {
+          "id": "current_test_numerator",
+          "kind": "integer_matches_fact",
+          "pattern": "最新离线复核（2026-12-11）：(?P<value>[0-9]+)/[0-9]+项",
+          "fact": "current_test_count"
+        },
+        {
+          "id": "current_test_denominator",
+          "kind": "integer_matches_fact",
+          "pattern": "最新离线复核（2026-12-11）：[0-9]+/(?P<value>[0-9]+)项",
+          "fact": "current_test_count"
+        }
+      ]
+    },
+    {
+      "id": "launch_report",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/README.md",
+      "scope": {
+        "whole_file": true
+      },
+      "rules": [
+        {
+          "id": "new_dft_zero",
+          "kind": "integer_matches_fact",
+          "pattern": "新增有效DFT能量(?P<value>[0-9]+)",
+          "fact": "new_scf"
+        },
+        {
+          "id": "baseline_test_count",
+          "kind": "integer_matches_fact",
+          "pattern": "(?P<value>[0-9]+)/181",
+          "fact": "baseline_tests"
+        },
+        {
+          "id": "historical_scf_count",
+          "kind": "integer_matches_fact",
+          "pattern": "历史SCF重解析\\|(?P<value>[0-9]+)/30接受",
+          "fact": "history_scf"
+        },
+        {
+          "id": "frozen",
+          "kind": "integer_matches_fact",
+          "pattern": "(?P<value>[0-9]+)份冻结输入",
+          "fact": "frozen_inputs"
+        },
+        {
+          "id": "root_unproven",
+          "kind": "required_literal",
+          "text": "确切根因未证实"
+        },
+        {
+          "id": "accuracy_boundary",
+          "kind": "required_literal",
+          "text": "scientific_accuracy_accepted=false"
+        },
+        {
+          "id": "no_compile",
+          "kind": "required_literal",
+          "text": "未编译、未运行"
+        },
+        {
+          "id": "cu_failure",
+          "kind": "required_literal",
+          "text": "103/104"
+        },
+        {
+          "id": "missing_far",
+          "kind": "required_literal",
+          "text": "k点和展宽远邻仍缺"
+        },
+        {
+          "id": "d14_budget",
+          "kind": "required_literal",
+          "text": "64GiB、0GPU、1680秒walltime"
+        },
+        {
+          "id": "overclaim_mpi",
+          "kind": "review_literal",
+          "text": "本轮已修复MPI"
+        },
+        {
+          "id": "overclaim_pair",
+          "kind": "review_literal",
+          "text": "已完成远邻配对"
+        },
+        {
+          "id": "current_test_numerator",
+          "kind": "integer_matches_fact",
+          "pattern": "最新离线复核（2026-12-11）：(?P<value>[0-9]+)/[0-9]+项",
+          "fact": "current_test_count"
+        },
+        {
+          "id": "current_test_denominator",
+          "kind": "integer_matches_fact",
+          "pattern": "最新离线复核（2026-12-11）：[0-9]+/(?P<value>[0-9]+)项",
+          "fact": "current_test_count"
+        }
+      ]
+    },
+    {
+      "id": "dft_latest",
+      "root": "repository",
+      "path": "dft-reference/README.md",
+      "scope": {
+        "start": "## 2026-12-11启动链诊断补充",
+        "end": null
+      },
+      "rules": [
+        {
+          "id": "new_dft_zero",
+          "kind": "integer_matches_fact",
+          "pattern": "新增有效DFT=(?P<value>[0-9]+)",
+          "fact": "new_scf"
+        },
+        {
+          "id": "not_repaired",
+          "kind": "required_literal",
+          "text": "不等于这次启动已修复"
+        },
+        {
+          "id": "no_compile",
+          "kind": "required_literal",
+          "text": "未编译、未运行"
+        },
+        {
+          "id": "overclaim_mpi",
+          "kind": "review_literal",
+          "text": "本轮已修复MPI"
+        },
+        {
+          "id": "overclaim_pair",
+          "kind": "review_literal",
+          "text": "已完成远邻配对"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/next_mpi_probe_plan.md",
+      "scope": {
+        "whole_file": true
+      },
+      "rules": [
+        {
+          "id": "not_authorized",
+          "kind": "required_literal",
+          "text": "未授权、未执行"
+        },
+        {
+          "id": "memory",
+          "kind": "integer_matches_fact",
+          "pattern": "\\|内存 / GPU\\|(?P<value>[0-9]+)GiB",
+          "fact": "plan_memory"
+        },
+        {
+          "id": "walltime",
+          "kind": "integer_matches_fact",
+          "pattern": "\\|作业walltime\\|(?P<value>[0-9]+)秒",
+          "fact": "plan_walltime"
+        },
+        {
+          "id": "no_qe_authority",
+          "kind": "required_literal",
+          "text": "本卡也不授权QE运行"
+        },
+        {
+          "id": "not_submitted",
+          "kind": "required_literal",
+          "text": "本轮没有提交此计划"
+        },
+        {
+          "id": "overclaim_mpi",
+          "kind": "review_literal",
+          "text": "本轮已修复MPI"
+        },
+        {
+          "id": "overclaim_pair",
+          "kind": "review_literal",
+          "text": "已完成远邻配对"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "status": "NOT_AUTHORIZED_NOT_SUBMITTED_NOT_EXECUTED",
+  "purpose": "Isolate MPI launcher / initialization / communication failures before new QE work",
+  "maximum_submissions": 1,
+  "maximum_concurrent_jobs": 1,
+  "mpi_ranks": 8,
+  "logical_cpus_reserved": 16,
+  "memory_gib": 4,
+  "gpus": 0,
+  "walltime_seconds": 300,
+  "automatic_retries": 0,
+  "queue_budget_seconds": 900,
+  "collection_allowance_seconds": 600,
+  "stage_timeouts_seconds": {
+    "environment_and_evidence": 40,
+    "non_mpi_target_probe": 20,
+    "compiler_probe_and_compile": 60,
+    "mpi_smoke": 90
+  },
+  "scope_exclusions": [
+    "QE SCF",
+    "training",
+    "installation",
+    "new materials",
+    "shared library changes",
+    "PMI override",
+    "automatic launcher/node switching"
+  ],
+  "source_status": "PREPARED_NOT_COMPILED_NOT_RUN",
+  "launch_command_status": "Must be extracted and reviewed from frozen D14 launch chain before authorization; no guessed replacement command",
+  "stop_conditions": [
+    "first nonzero exit or timeout",
+    "missing site toolchain",
+    "unexpected MPI rank count",
+    "incomplete per-rank finalize evidence",
+    "resource or time cap exceeded"
+  ],
+  "success_requires": [
+    "scheduler terminal success",
+    "exit codes exactly integer zero",
+    "eight distinct rank records 0..7 after MPI_Finalize",
+    "MPI_Allreduce integer sum 36 on all ranks",
+    "root MPI_SMOKE_PASS marker"
+  ],
+  "success_does_not_prove": [
+    "QE launch or SCF success",
+    "root cause of earlier failure",
+    "model accuracy",
+    "k-grid or smearing convergence"
+  ],
+  "execution_authorized": false
+}

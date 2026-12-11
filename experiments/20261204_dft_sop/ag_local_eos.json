@@ -1,0 +1,99 @@
+{
+  "element": "Ag",
+  "points": [
+    {
+      "task": "Ag_eos_v096",
+      "volume_angstrom3_per_atom": 16.25496090808416,
+      "energy_ev_per_atom": -4834.677750402163,
+      "input_sha256": "2af127548dc3698b154d6bff3a9a18845f775c1003e51c2f86a8f2d435094528",
+      "output_sha256": "e39e08fe6c43baa4fb67e1c93110faad62cbff9add61c53e713fcfab34cd7907"
+    },
+    {
+      "task": "Ag_eos_v098",
+      "volume_angstrom3_per_atom": 16.59360592700256,
+      "energy_ev_per_atom": -4834.686469882715,
+      "input_sha256": "2ba6cbc0a0ac42bb929a6d8da7be1a9dc77f05bb61d13f6822f00508b94cc5fc",
+      "output_sha256": "ee2989415d7e4a0ab025f3a93b01f61abd444b38bf8388d31684103a2f2430a7"
+    },
+    {
+      "task": "Ag_cut80_k16_sigma02",
+      "volume_angstrom3_per_atom": 16.93225094592102,
+      "energy_ev_per_atom": -4834.689874299248,
+      "input_sha256": "a0db5f77d83af412f88120ec0ee628d2fa7c2a1f36803e54aa95788ffe4833fb",
+      "output_sha256": "44400722f825032e9b15501527c03a168f4627747096c5e97b28b55d2f824a5e"
+    },
+    {
+      "task": "Ag_eos_v102",
+      "volume_angstrom3_per_atom": 17.270895964839433,
+      "energy_ev_per_atom": -4834.688668154553,
+      "input_sha256": "6c6f5eb555e1057a41f58a457ca20af38c4a7181b32bb24a17780c281fc4f3f1",
+      "output_sha256": "45c16be67246718d4975c4055bb41fafd30709a9ee0a0fc9acf57015073621a7"
+    },
+    {
+      "task": "Ag_eos_v104",
+      "volume_angstrom3_per_atom": 17.609540983757825,
+      "energy_ev_per_atom": -4834.683484657587,
+      "input_sha256": "f18c4867bb5d9a736e1f5c375295ea71430f7a3e72df70e9012ca3637c80a3e1",
+      "output_sha256": "9a3b0c8a882f4461f2639b353d7f46503839832d283ce4815921565042671b2a"
+    }
+  ],
+  "fit_five_points": {
+    "method": "Local quadratic in atomic volume; no zero-temperature extrapolation",
+    "volume_origin_angstrom3": 16.93225094592102,
+    "energy_origin_ev": -4834.689874299248,
+    "polynomial_coefficients": [
+      0.020190585849053953,
+      -0.004035725294041122,
+      -6.110900020602557e-06
+    ],
+    "polynomial_definition": "E-E_origin = c2*(V-V_origin)^2 + c1*(V-V_origin) + c0; E in eV, V in angstrom^3",
+    "equilibrium_volume_angstrom3_per_atom": 17.032191713470127,
+    "fcc_lattice_angstrom": 4.084229859182497,
+    "local_bulk_modulus_gpa": 110.1944817786152,
+    "max_abs_fit_residual_mev_per_atom": 0.2716162828491362,
+    "pressure_at_volume_origin_gpa": 0.6465944767355465,
+    "physical_accuracy_validated": false,
+    "numerical_convergence_validated": false
+  },
+  "fit_central_three": {
+    "method": "Local quadratic in atomic volume; no zero-temperature extrapolation",
+    "volume_origin_angstrom3": 16.93225094592102,
+    "energy_origin_ev": -4834.689874299248,
+    "polynomial_coefficients": [
+      0.02010177530226212,
+      -0.0032456875419532996,
+      -6.330169495293579e-21
+    ],
+    "polynomial_definition": "E-E_origin = c2*(V-V_origin)^2 + c1*(V-V_origin) + c0; E in eV, V in angstrom^3",
+    "equilibrium_volume_angstrom3_per_atom": 17.012982311513095,
+    "fcc_lattice_angstrom": 4.082693843780863,
+    "local_bulk_modulus_gpa": 109.58604515910046,
+    "max_abs_fit_residual_mev_per_atom": 8.673617379884035e-16,
+    "pressure_at_volume_origin_gpa": 0.5200164740982471,
+    "physical_accuracy_validated": false,
+    "numerical_convergence_validated": false
+  },
+  "fit_window_lattice_difference_angstrom": -0.001536015401634394,
+  "fit_window_bulk_modulus_difference_gpa": -0.6084366195147339,
+  "reference_mlip_lattice_angstrom": 4.076225760125018,
+  "central_analytic_pressure_gpa": 0.31,
+  "three_point_slope_minus_analytic_pressure_gpa": 0.21001647409824714,
+  "centered_stencil_diagnostics": {
+    "volume_step_angstrom3": 0.3386450189184158,
+    "three_point_pressure_gpa": 0.5200164740984269,
+    "five_point_pressure_gpa": 0.46727563966622016,
+    "five_point_curvature_ev_per_angstrom6": 0.040151744452237084,
+    "bulk_modulus_at_reference_volume_gpa": 108.92548658843488,
+    "scope": "Central finite-difference diagnostics at the reference volume, not at the fitted minimum; no confidence interval or numerical convergence claim",
+    "five_point_minus_analytic_pressure_gpa": 0.15727563966622016
+  },
+  "method": "PBE-D3 zero-damping two-body, scalar-relativistic PAW, 80/640 Ry, 16^3 k mesh, MV 0.02 Ry",
+  "limitations": [
+    "Finite numerical smearing free-energy convention",
+    "No EOS-specific k/cutoff convergence",
+    "Local fit-window sensitivity is not a statistical confidence interval",
+    "Finite-volume energy slopes and analytic stress need not agree at the present basis/grid and fit-window resolution; no specific cause is established",
+    "Not original-paper checkpoint validation"
+  ],
+  "script_sha256": "adc1b12d04c1187924dd59e97278c139c623996cf5863730892297a8ec8d9c05"
+}

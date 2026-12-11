@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "scope": "2026-12-11 local evidence release gate for Cu and Ag-Au; no new HPC/DFT/MPI computations; current repository snapshot only",
+  "items": [
+    {
+      "id": "offline_software_tests",
+      "status": "PASS",
+      "required": true,
+      "summary": "232/232 local DFT-reference tests pass; this is a software receipt, not DFT computation.",
+      "evidence": [
+        {
+          "root": "repository",
+          "path": "experiments/20261211_launch_audit/offline_test_summary_v2.json",
+          "sha256": "28add311bbf885f08903e0e8ef1c1004c9c364b071196272f0ad678816b2a62a"
+        }
+      ]
+    },
+    {
+      "id": "report_consistency_audit",
+      "status": "PASS",
+      "required": true,
+      "summary": "Selected public report claims pass the configured consistency audit; this is not independent truth validation.",
+      "evidence": [
+        {
+          "root": "repository",
+          "path": "experiments/20261211_launch_audit/report_consistency/public_audit_v2.json",
+          "sha256": "447560fa6678fdc212d056b27841909eb629626405602556351c22913a702d5f"
+        }
+      ]
+    },
+    {
+      "id": "no_new_computations",
+      "status": "PASS",
+      "required": true,
+      "summary": "Current audit records zero new accepted SCF and zero new computation count.",
+      "evidence": [
+        {
+          "root": "repository",
+          "path": "experiments/20261211_launch_audit/failure_audit.json",
+          "sha256": "101278661f9d6f9687f731bfdc819fd944d44e7128763d745dd6899092181b4f"
+        },
+        {
+          "root": "repository",
+          "path": "experiments/20261211_launch_audit/offline_test_summary_v2.json",
+          "sha256": "28add311bbf885f08903e0e8ef1c1004c9c364b071196272f0ad678816b2a62a"
+        }
+      ]
+    },
+    {
+      "id": "historical_scf_reconciliation",
+      "status": "PASS",
+      "required": true,
+      "summary": "Historical 30 accepted SCF records were reparsed and reconciled; they are not new calculations.",
+      "evidence": [
+        {
+          "root": "repository",
+          "path": "experiments/20261211_launch_audit/historical_public_audit.json",
+          "sha256": "4506c4ba5531a3be2ecab506c82bd035e6cb0dff1483ffc9ab9e2f64620792bf"
+        },
+        {
+          "root": "repository",
+          "path": "experiments/20261211_launch_audit/failure_audit.json",
+          "sha256": "101278661f9d6f9687f731bfdc819fd944d44e7128763d745dd6899092181b4f"
+        }
+      ]
+    },
+    {
+      "id": "cu_strict_array_replay",
+      "status": "PARTIAL",
+      "required": true,
+      "summary": "Cu strict replay has one failed virial array: max absolute difference is about 5.93e-6 against a 1e-6 tolerance.",
+      "evidence": [
+        {
+          "root": "repository",
+          "path": "cu-mlip/reproduction/provenance/replay_array_verification.json",
+          "sha256": "ab7d2873dc6911fec256a5a6384daebf0ae6e406bf67776ffa007a8b73abb8c4"
+        },
+        {
+          "root": "repository",
+          "path": "cu-mlip/results_20261202/summary.json",
+          "sha256": "6424b6c58182d944fcf08be83c2f05a274ea35e967a0805d5173ff532088375f"
+        }
+      ]
+    },
+    {
+      "id": "cu_scientific_accuracy",
+      "status": "BLOCKED",
+      "required": true,
+      "summary": "Cu scientific accuracy is not accepted because the strict virial array check remains failed.",
+      "evidence": [
+        {
+          "root": "repository",
+          "path": "cu-mlip/results_20261202/summary.json",
+          "sha256": "6424b6c58182d944fcf08be83c2f05a274ea35e967a0805d5173ff532088375f"
+        },
+        {
+          "root": "repository",
+          "path": "cu-mlip/reproduction/provenance/replay_array_verification.json",
+          "sha256": "ab7d2873dc6911fec256a5a6384daebf0ae6e406bf67776ffa007a8b73abb8c4"
+        }
+      ]
+    },
+    {
+      "id": "ag_au_reference_completeness",
+      "status": "PARTIAL",
+      "required": true,
+      "summary": "Ag-Au reference evidence remains incomplete: paired far k-point/smearing evidence, independent relaxation, 107-atom target and size-limit evidence are missing.",
+      "evidence": [
+        {
+          "root": "repository",
+          "path": "experiments/20261204_dft_sop/session_findings.json",
+          "sha256": "b074c0a9d5ae2014fc4efc3ff30fff8387859585ea8908b8ed8b0634718dfd81"
+        }
+      ]
+    },
+    {
+      "id": "ag_au_model_identity",
+      "status": "BLOCKED",
+      "required": true,
+      "summary": "The checkpoint method identity is unresolved; metadata inspection does not establish the named paper checkpoint, D3 branch or license.",
+      "evidence": [
+        {
+          "root": "repository",
+          "path": "experiments/20261204_dft_sop/model_identity_audit.json",
+          "sha256": "1622f11474478ec0aedea792bef52b651aecea58e3e9257c22004e280d1efe0e"
+        }
+      ]
+    },
+    {
+      "id": "mpi_failure_root_cause",
+      "status": "BLOCKED",
+      "required": true,
+      "summary": "MPI launch diagnosis remains NOT_PROVEN: no QE banner, Hydra/segmentation evidence present, crashing executable unresolved.",
+      "evidence": [
+        {
+          "root": "repository",
+          "path": "experiments/20261211_launch_audit/failure_audit.json",
+          "sha256": "101278661f9d6f9687f731bfdc819fd944d44e7128763d745dd6899092181b4f"
+        }
+      ]
+    }
+  ]
+}

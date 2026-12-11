@@ -1,0 +1,124 @@
+{
+  "sources": [
+    {
+      "name": "agau_model_card.md",
+      "url": "https://raw.githubusercontent.com/deepmodeling/AIS-Square/7ceb258d3c8dc40ae8eb3b342541b468703caf15/models/AgAu-nanoalloy-model/readme.md",
+      "retrieved_utc": "2026-12-03T17:13:58.693707+00:00",
+      "timeout_seconds": 20,
+      "automatic_retries": 0,
+      "status": "retrieved",
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/deepmodeling/AIS-Square/7ceb258d3c8dc40ae8eb3b342541b468703caf15/models/AgAu-nanoalloy-model/readme.md",
+      "bytes": 2747,
+      "sha256": "b8b6251336e2f71232af268236d6ae49d6a63a918a94af622149415b04bda2b9",
+      "redistributed_in_repository": false
+    },
+    {
+      "name": "agau_data_card.md",
+      "url": "https://raw.githubusercontent.com/deepmodeling/AIS-Square/7ceb258d3c8dc40ae8eb3b342541b468703caf15/datasets/AgAu-nanoalloy/readme.md",
+      "retrieved_utc": "2026-12-03T17:13:59.304086+00:00",
+      "timeout_seconds": 20,
+      "automatic_retries": 0,
+      "status": "retrieved",
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/deepmodeling/AIS-Square/7ceb258d3c8dc40ae8eb3b342541b468703caf15/datasets/AgAu-nanoalloy/readme.md",
+      "bytes": 6959,
+      "sha256": "a60f30bf2f7f1f1fac3e541e9ce7be6201aa7e8c83df7f74208c435d5914b0cf",
+      "redistributed_in_repository": false
+    },
+    {
+      "name": "agau_paper_v1.html",
+      "url": "https://arxiv.org/html/2108.06232v1",
+      "retrieved_utc": "2026-12-03T17:14:00.072247+00:00",
+      "timeout_seconds": 20,
+      "automatic_retries": 0,
+      "status": "retrieved",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/html/2108.06232v1",
+      "bytes": 243480,
+      "sha256": "cb1f4b37ea2283bd4ef7bdeee0b0fdb5eec6a4f86551f6e360d01f5b88f0dcd4",
+      "redistributed_in_repository": false
+    },
+    {
+      "name": "qe731_electrons.f90",
+      "url": "https://raw.githubusercontent.com/QEF/q-e/qe-7.3.1/PW/src/electrons.f90",
+      "retrieved_utc": "2026-12-03T17:58:32.932169+00:00",
+      "timeout_seconds": 20,
+      "automatic_retries": 0,
+      "redistributed_in_repository": false,
+      "status": "retrieved",
+      "bytes": 70461,
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/QEF/q-e/qe-7.3.1/PW/src/electrons.f90",
+      "sha256": "ff93f439f87f782b6202492877a67f43e4de30e1a2a4b76a6a8d7e5005b09670"
+    },
+    {
+      "name": "slurm_job_states.html",
+      "url": "https://slurm.schedmd.com/job_state_codes.html",
+      "retrieved_utc": "2026-12-03T17:58:33.517706+00:00",
+      "timeout_seconds": 20,
+      "automatic_retries": 0,
+      "redistributed_in_repository": false,
+      "status": "retrieved",
+      "bytes": 9839,
+      "http_status": 200,
+      "final_url": "https://slurm.schedmd.com/job_state_codes.html",
+      "sha256": "3878671e172d7c7e8fb0699656479101920a3ce6eda8d2b3ef4f24dfb4811c4f"
+    }
+  ],
+  "inherited_qe_pseudopotential_sources": "../20261203_dft_reference/sources.json",
+  "paper_method": {
+    "code": "VASP",
+    "core_treatment": "PAW",
+    "base_functional": "PBE",
+    "additional_model": "PBE-D3 transfer-learning model also reported",
+    "plane_wave_cutoff_ev": 650,
+    "kpoint_spacing_inverse_angstrom": 0.1,
+    "reported_energy_convergence_ev": 1e-06
+  },
+  "verified_model_card": {
+    "embedding_sizes": [
+      25,
+      50,
+      100
+    ],
+    "fitting_sizes": [
+      240,
+      240,
+      240
+    ],
+    "cutoff_angstrom": 6,
+    "four_seeds_during_training": true
+  },
+  "qe_731_energy_definition": {
+    "source": "qe731_electrons.f90",
+    "d3_geometry_only_call_lines": [
+      583,
+      595
+    ],
+    "d3_addition_to_total_energy_lines": [
+      1113,
+      1115
+    ],
+    "printed_energy_convention_lines": [
+      1784,
+      1801
+    ],
+    "interpretation": "Printed total F includes the smearing correction and the additive geometry-dependent D3 energy. Subtracting D3 is a component decomposition, not a separately executed PBE run."
+  },
+  "scheduler_deadline_definition": {
+    "source": "slurm_job_states.html",
+    "lines": [
+      150,
+      151
+    ],
+    "interpretation": "DEADLINE indicates the latest feasible start was reached; it is scheduling evidence rather than an electronic convergence verdict."
+  },
+  "unresolved": [
+    "Downloaded weight hash to exact PBE/PBE-D3 checkpoint and seed",
+    "Exact original POTCAR identity",
+    "Complete original D3 damping and three-body configuration",
+    "Standalone license for externally hosted model weights"
+  ],
+  "boundary": "Endpoint fingerprints, dataset names, publication claims and repository licenses do not establish weight identity or separate artifact licensing. The present QE method is an independent reference, not an exact reconstruction of the original VASP labeler."
+}

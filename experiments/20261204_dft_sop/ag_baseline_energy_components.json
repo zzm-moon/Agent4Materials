@@ -1,0 +1,44 @@
+{
+  "accepted_decomposition": true,
+  "definition": "Each difference is far minus near at identical fixed input geometries",
+  "members": {
+    "near": {
+      "total_f_ev": -155586.2571607579,
+      "internal_e_ev": -155586.19101776922,
+      "smearing_minus_ts_ev": -0.0661429886619855,
+      "d3_ev": -15.28122974121198,
+      "pbe_component_f_ev": -155570.9759310167,
+      "closure_residual_ev": -2.0273380196833557e-11
+    },
+    "far": {
+      "total_f_ev": -155586.204902243,
+      "internal_e_ev": -155586.13707473347,
+      "smearing_minus_ts_ev": -0.06782750952754338,
+      "d3_ev": -15.280223600205536,
+      "pbe_component_f_ev": -155570.92467864277,
+      "closure_residual_ev": 1.5117046503476672e-11
+    }
+  },
+  "differences_mev": {
+    "total_f": 52.25851491559297,
+    "internal_e": 53.943035745760426,
+    "smearing_minus_ts": -1.684520865557884,
+    "d3": 1.006141006444139,
+    "pbe_component_f": 51.252373930765316,
+    "closure_residual": 3.539042670031023e-08
+  },
+  "direct_d3_fraction_of_reference_minus_mlip": 0.0387035108594508,
+  "new_scf_calls": 0,
+  "separate_pbe_execution": false,
+  "fully_converged_reference": false,
+  "method_checkpoint_match_confirmed": false,
+  "scope": "Algebraic decomposition of printed accepted QE energies, not a new calculation or a zero-smearing extrapolation",
+  "limitations": [
+    "The PBE component is obtained by subtracting the additive geometry-dependent D3 term in QE 7.3.1; no separate PBE execution was performed",
+    "Removing D3 does not relax the geometry or identify which model checkpoint generated it",
+    "Changing smearing, geometry, pseudopotential, SOC or other method settings remains untested by this decomposition",
+    "The fractional D3 contribution is descriptive, not a causal attribution of model error"
+  ],
+  "pair_sha256": "a9ae8e0eca3799df2118e1b2437586bcdf908c8f56b7f1a0281eb06afac031ac",
+  "script_sha256": "198dce974ba159ab0539ea78ca7b83de4d9c46bd9ad56e35e83f8cbb014c5a16"
+}

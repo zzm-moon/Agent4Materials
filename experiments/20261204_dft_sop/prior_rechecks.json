@@ -1,0 +1,40 @@
+{
+  "cu": {
+    "publication_integrity": "PASS",
+    "checksummed_files": 192,
+    "copied_source_records": 182,
+    "python_sources_parsed": 16,
+    "property_checks_passed": 5,
+    "strict_arrays_passed": 103,
+    "strict_arrays_total": 104,
+    "strict_arrays_all_pass": false,
+    "retained_failure": [
+      {
+        "stage": "zero_pressure",
+        "file": "zero_pressure_conventional_n500_arrays.npz",
+        "array": "virial",
+        "max_absolute_difference": 5.933214182805114e-06,
+        "absolute_tolerance": 1e-06
+      }
+    ],
+    "new_model_inference": false
+  },
+  "binary": {
+    "status": "PASS",
+    "passed": 713,
+    "total": 713,
+    "failed_checks": [],
+    "scope": "File integrity and arithmetic only; not independent accuracy"
+  },
+  "cu_contract": {
+    "scope": "Offline software/analytic verification only; zero real Cu evaluations",
+    "passed": 68,
+    "total": 68
+  },
+  "source_sha256": {
+    "cu_public_audit.json": "d96aaecf8a0bbb85d6159c2d0237e566b19c22d16a917dffebc4d801659695c0",
+    "agau_prior_audit.json": "d9559672b1d78df3ae368d759d66fc6a7b8bd9b16a597655ebc78bb608c76cc7",
+    "cu_contract_recheck/verification.json": "05b2b4fb39474ac2a73f127d83dde3c077632bcec14780dbddd1da8bdc81bf17"
+  },
+  "scope": "This session rechecked existing evidence offline; these are not new Cu simulations or independent accuracy labels"
+}

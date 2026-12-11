@@ -1,0 +1,100 @@
+{
+  "bands": 197,
+  "irreducible_kpoints": 8,
+  "fermi_energy_ev": 12.5025,
+  "per_kpoint": [
+    {
+      "irreducible_k_index": 1,
+      "plane_waves": 43867,
+      "highest_computed_energy_ev": 18.983,
+      "highest_band_minus_fermi_ev": 6.480500000000001,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0833
+    },
+    {
+      "irreducible_k_index": 2,
+      "plane_waves": 44148,
+      "highest_computed_energy_ev": 19.2045,
+      "highest_band_minus_fermi_ev": 6.702,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0823
+    },
+    {
+      "irreducible_k_index": 3,
+      "plane_waves": 44193,
+      "highest_computed_energy_ev": 18.2403,
+      "highest_band_minus_fermi_ev": 5.737800000000002,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0
+    },
+    {
+      "irreducible_k_index": 4,
+      "plane_waves": 44155,
+      "highest_computed_energy_ev": 18.5838,
+      "highest_band_minus_fermi_ev": 6.081300000000001,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0007
+    },
+    {
+      "irreducible_k_index": 5,
+      "plane_waves": 44148,
+      "highest_computed_energy_ev": 19.2491,
+      "highest_band_minus_fermi_ev": 6.746599999999999,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0764
+    },
+    {
+      "irreducible_k_index": 6,
+      "plane_waves": 44193,
+      "highest_computed_energy_ev": 18.233,
+      "highest_band_minus_fermi_ev": 5.730500000000001,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0
+    },
+    {
+      "irreducible_k_index": 7,
+      "plane_waves": 44193,
+      "highest_computed_energy_ev": 18.2591,
+      "highest_band_minus_fermi_ev": 5.756600000000001,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0
+    },
+    {
+      "irreducible_k_index": 8,
+      "plane_waves": 44155,
+      "highest_computed_energy_ev": 18.5851,
+      "highest_band_minus_fermi_ev": 6.082600000000001,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0009
+    }
+  ],
+  "minimum_top_band_headroom_ev": 5.730500000000001,
+  "max_absolute_printed_last_three_occupations": 0.0,
+  "all_last_three_occupations_printed_zero": true,
+  "numerical_band_count_convergence_validated": false,
+  "limitations": [
+    "Four-decimal printed occupation zeros are not exact mathematical zeros",
+    "Marzari-Vanderbilt values here are numerical occupation outputs, not Fermi-Dirac thermal populations",
+    "Headroom is a diagnostic only; no independent nbnd refinement was run"
+  ],
+  "task": "Ag_small_near_c80_k3",
+  "input_sha256": "46abb8c006c8dbb54253fac0b81af69b77ef87ce791acc0a6183dcf94c61db8a",
+  "output_sha256": "a183e69f994c71f0152f0a5785eb366cb423c3d094662094c02710dafe813c2a",
+  "script_sha256": "7cc5325b7a6d1a420fe5b99dcd5a823e54dfeae95a296e9443a05f960b63a3db"
+}

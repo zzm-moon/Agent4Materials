@@ -1,0 +1,106 @@
+{
+  "audit_utc": "2026-12-11T09:57:46.774980+00:00",
+  "new_submissions_during_diagnosis": 0,
+  "scheduler_state": "FAILED",
+  "elapsed_seconds": 2,
+  "process_exit": 255,
+  "job_exit": "2:0",
+  "step_signal": 11,
+  "archive_verification": {
+    "expected_files": 21,
+    "verified_files": 21,
+    "mismatches": []
+  },
+  "successful_comparator_verification": {
+    "expected_files": 20,
+    "verified_files": 20,
+    "mismatches": []
+  },
+  "launch_diagnosis": {
+    "phase": "MPI_LAUNCH_FAILURE_NO_QE_BANNER_OBSERVED",
+    "returncode": 255,
+    "qe_banner_observed": false,
+    "scf_energy_observed": false,
+    "hydra_error_observed": true,
+    "segfault_observed": true,
+    "root_cause": "NOT_PROVEN",
+    "crashing_executable": null,
+    "scientific_success_inferred": false
+  },
+  "receipt_summary": {
+    "original_runner_status": "COMPLETE",
+    "expected_tasks": 2,
+    "recorded_tasks": 2,
+    "accepted_scf_record_count": 0,
+    "accepted_initialization_record_count": 0,
+    "scientific_status": "REJECTED_OR_NOT_EXECUTED",
+    "convergence_limit_proven": false,
+    "independent_model_accuracy_proven": false
+  },
+  "pair_sensitivities_mev": {
+    "k_grid": null,
+    "smearing": null
+  },
+  "exact_root_cause": "unresolved",
+  "read_only_probe_correction": "v1 assumed nonexistent module init; v2 used frozen verified init. Not the D14 failure.",
+  "input_comparisons": {
+    "Ag_small_far_c60_k4": {
+      "D14_sha256": "e7697a45d15b3e0144a7b987d77296a3799163479872ae3dfd38d17dcc00b6fa",
+      "D13_sha256": "e7697a45d15b3e0144a7b987d77296a3799163479872ae3dfd38d17dcc00b6fa",
+      "equal": true,
+      "new_energy_ev": null
+    },
+    "Ag_small_far_c60_k3_sigma01": {
+      "D14_sha256": "116636a5ff01f262a778d197603e1a4da2f4d78533a6646ea378588144b930db",
+      "D13_sha256": "116636a5ff01f262a778d197603e1a4da2f4d78533a6646ea378588144b930db",
+      "equal": true,
+      "new_energy_ev": null
+    }
+  },
+  "launcher_comparisons": {
+    "run.sh": {
+      "D12_sha256": "2df6b2b806713686afa988a076415543fb5640dce6159de58e79a72e6cfec0b3",
+      "D14_sha256": "2df6b2b806713686afa988a076415543fb5640dce6159de58e79a72e6cfec0b3",
+      "equal": true
+    },
+    "environment.sh": {
+      "D12_sha256": "c4fea5f6a256625b81f647e7c7e2fdeb2eb2792e09e54f8f2f0f74543bef8347",
+      "D14_sha256": "c4fea5f6a256625b81f647e7c7e2fdeb2eb2792e09e54f8f2f0f74543bef8347",
+      "equal": true
+    },
+    "source/run_bounded.py": {
+      "D12_sha256": "36fe8aaf32fbdcc275ebab6128917e257f27eacb672f5597a54eacb2c0d99cad",
+      "D14_sha256": "36fe8aaf32fbdcc275ebab6128917e257f27eacb672f5597a54eacb2c0d99cad",
+      "equal": true
+    },
+    "source/qe_reference.py": {
+      "D12_sha256": "1ba9fb7b57aa865458a787031a86aa1ac6d33c2662c50b90aa6ed7bc6d43dcc5",
+      "D14_sha256": "1ba9fb7b57aa865458a787031a86aa1ac6d33c2662c50b90aa6ed7bc6d43dcc5",
+      "equal": true
+    }
+  },
+  "historical_count_correction": {
+    "initial_audit_count": 26,
+    "omitted_run": "D02",
+    "omitted_records": 4,
+    "cause": "Initial audit filtered old runner status instead of frozen corrected scientific labels.",
+    "raw_evidence_modified": false,
+    "new_scientific_calculations": 0
+  },
+  "validation_status": "PASS_OFFLINE_EVIDENCE_AUDIT",
+  "checks": {
+    "D14_archive_hashes": true,
+    "D12_archive_hashes": true,
+    "D13_D14_inputs_equal": true,
+    "D12_D14_launch_sources_equal": true,
+    "historical_count": true,
+    "all_historical_reparses": true
+  },
+  "historical_scf_reparse": {
+    "count": 30,
+    "expected_count": 30,
+    "accepted_again": 30,
+    "energies_equal": 30,
+    "old_status_corrected_scf_count": 4
+  }
+}

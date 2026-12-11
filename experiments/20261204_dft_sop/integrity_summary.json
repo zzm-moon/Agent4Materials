@@ -1,0 +1,89 @@
+{
+  "private_archive_recheck": {
+    "observed_utc": "2026-12-03T18:40:36.219285+00:00",
+    "passed": true,
+    "archive_files": 289,
+    "archive_bytes": 3488993,
+    "accepted_scf_checked": 30,
+    "method": "Verify all private collected file hashes; independently extract final raw energy and the first contiguous total-force block with Decimal unit conversion, without importing the production QE parser",
+    "scope": "Confirms local archive/label agreement and arithmetic; does not independently authenticate the remote run or establish scientific accuracy",
+    "script_sha256": "7587176224995e53db4e0057a663aac77344a32db0126ad6bbea29f10b64e5da",
+    "new_scientific_calculations": 0,
+    "archive_batches": 12,
+    "source_receipt_sha256": "aed231e6fff62c3e7a1c531c86eea4ecb65dd36dc13b08eb06ea0f99eb2b75ec"
+  },
+  "clean_snapshot_1": {
+    "observed_utc": "2026-12-03T18:32:03.541893+00:00",
+    "passed": true,
+    "file_count": 665,
+    "bytes": 13057586,
+    "copied_hashes_verified": true,
+    "command_timeout_seconds": 120,
+    "automatic_retries": 0,
+    "source_unchanged": true,
+    "scope": "Clean local copy without Git metadata, model weights, UPF or private logs; same installed Python packages, not a new-machine or container reproducibility test",
+    "new_dft_or_mlip_evaluations": 0,
+    "source_receipt_sha256": "c20bf1a5afb6b2d247b79567fc1f1cd0e3ea6fbbb2df2c71c498221498299c2a",
+    "successful_commands": 9,
+    "commands": [
+      {
+        "name": "dft_tests",
+        "returncode": 0,
+        "elapsed_seconds": 4.367386199999601,
+        "output_sha256": "a2be6ec401464825e3f45fe626c2fa7e356e6b03863d44c14bccd40e9c990c59"
+      },
+      {
+        "name": "binary_tests",
+        "returncode": 0,
+        "elapsed_seconds": 0.5466560999921057,
+        "output_sha256": "43b76c6185e5f3d5400af5bd83fd4fa64a07bf75c3e24680b8731e0ccdf35ce5"
+      },
+      {
+        "name": "dft_audit",
+        "returncode": 0,
+        "elapsed_seconds": 0.40906199999153614,
+        "output_sha256": "4506c4ba5531a3be2ecab506c82bd035e6cb0dff1483ffc9ab9e2f64620792bf"
+      },
+      {
+        "name": "binary_evidence",
+        "returncode": 0,
+        "elapsed_seconds": 0.4854428000107873,
+        "output_sha256": "d9559672b1d78df3ae368d759d66fc6a7b8bd9b16a597655ebc78bb608c76cc7"
+      },
+      {
+        "name": "cu_publication",
+        "returncode": 0,
+        "elapsed_seconds": 0.4867333000001963,
+        "output_sha256": "d96aaecf8a0bbb85d6159c2d0237e566b19c22d16a917dffebc4d801659695c0"
+      },
+      {
+        "name": "cu_contract",
+        "returncode": 0,
+        "elapsed_seconds": 1.851178799988702,
+        "output_sha256": "98344e364230fdf383c55778901ef11cb6416e8af695f0dfd8dc0b8010112943"
+      },
+      {
+        "name": "session_figures",
+        "returncode": 0,
+        "elapsed_seconds": 1.3441476000007242,
+        "output_sha256": "009de2e65ad8dcc7f9ca996314bbf31ea77d7f9ff2001277ea42c1817e5b8916"
+      },
+      {
+        "name": "validation_figures",
+        "returncode": 0,
+        "elapsed_seconds": 2.616157199983718,
+        "output_sha256": "009de2e65ad8dcc7f9ca996314bbf31ea77d7f9ff2001277ea42c1817e5b8916"
+      },
+      {
+        "name": "report_rebuild",
+        "returncode": 0,
+        "elapsed_seconds": 0.5878105000010692,
+        "output_sha256": "8c2a80269c77cfbde21550ef6e9459f69907c9fc1c1382142194303d2e5bf360"
+      }
+    ],
+    "unexpected_changes": 0,
+    "historical_scope": "Snapshot taken before the subsequent model metadata audit and final document changes; it does not cover those later files"
+  },
+  "exporter_sha256": "3bda0c1bbd28211b64de23e1b0c3d0368742d3b177020ee0cd42e27d32ccd9eb",
+  "publication_scope": "Whitelisted counts and hashes only; private raw logs, system paths and full receipts are not redistributed"
+}

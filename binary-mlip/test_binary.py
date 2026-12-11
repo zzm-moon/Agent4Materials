@@ -69,6 +69,29 @@ class GeometryTests(unittest.TestCase):
     def test_binding_sign(self):
         self.assertAlmostEqual(binding_energy(-400, -399, -395, -394.2), .2)
 
+    def test_small_periodic_probe_has_distinct_near_far(self):
+        positions, cell = fcc(4.1, 2)
+        sites = solute_sites(positions, cell)
+        self.assertEqual(len(positions), 32)
+        self.assertEqual(len(positions[1:]), 31)
+        self.assertNotEqual(sites[0]['site_index'], sites[-1]['site_index'])
+        self.assertAlmostEqual(sites[0]['distance_angstrom'], 4.1 / np.sqrt(2), places=7)
+        self.assertGreater(sites[-1]['distance_angstrom'], sites[0]['distance_angstrom'])
+
+    def test_small_pair_composition_matches(self):
+        positions, cell = fcc(4.1, 2)
+        sites = solute_sites(positions, cell)
+        for host_index in (0, 1):
+            compositions = []
+            for site in (sites[0], sites[-1]):
+                types = np.full(len(positions), host_index, dtype=int)
+                types[site['site_index']] = 1 - host_index
+                validate_structure(positions[1:], cell, types[1:])
+                compositions.append(np.bincount(types[1:], minlength=2))
+            np.testing.assert_array_equal(compositions[0], compositions[1])
+            self.assertEqual(compositions[0][host_index], 30)
+            self.assertEqual(compositions[0][1 - host_index], 1)
+
     def test_binding_elemental_reference_cancels(self):
         host_offset, solute_offset, atoms = -6.3, 2.7, 108
         original = binding_energy(-400, -399, -395, -394.2)

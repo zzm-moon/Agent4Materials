@@ -1,0 +1,55 @@
+     Program PWSCF v.7.3.1 starts
+     number of atoms/cell = 1
+!    total energy              =    -355.33990162 Ry
+     total all-electron energy =    -10632.305955 Ry
+     estimated scf accuracy    <          1.3E-09 Ry
+     smearing contrib. (-TS)   =       0.00021053 Ry
+     internal energy E=F+TS    =    -355.34011215 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =       1.79933633 Ry
+     hartree contribution      =      14.59501197 Ry
+     xc contribution           =     -22.35883749 Ry
+     ewald contribution        =     -72.02023754 Ry
+     DFT-D3 Dispersion         =      -0.03703405 Ry
+     one-center paw contrib.   =    -277.31835136 Ry
+      -> PAW hartree energy AE =      68.86329299 Ry
+      -> PAW hartree energy PS =     -70.20998422 Ry
+      -> PAW xc energy AE      =    -297.99946517 Ry
+      -> PAW xc energy PS      =      22.02780504 Ry
+      -> total E_H with PAW    =      13.24832074 Ry
+      -> total E_XC with PAW   =    -298.33049762 Ry
+
+     convergence has been achieved in   6 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     The local contribution  to forces
+     atom    1 type  1   force =    -0.00000000    0.00000000   -0.00000000
+     The core correction contribution to forces
+     atom    1 type  1   force =     0.00000000    0.00000000   -0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  1   force =    -0.00000000   -0.00000000   -0.00000000
+
+     DFT-D3 dispersion contribution to forces:
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+
+     Total force =     0.000000     Total SCF correction =     0.000000
+
+     DFT-D3 dispersion Force =     0.000000
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -0.40
+  -0.00000273   0.00000000  -0.00000000           -0.40        0.00       -0.00
+   0.00000000  -0.00000273   0.00000000            0.00       -0.40        0.00
+  -0.00000000   0.00000000  -0.00000273           -0.00        0.00       -0.40
+JOB DONE.

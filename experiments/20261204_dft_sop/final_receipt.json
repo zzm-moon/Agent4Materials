@@ -1,0 +1,93 @@
+{
+  "observed_beijing": "2026-12-04T03:04:22+08:00",
+  "started_beijing": "2026-12-04T00:04:00+08:00",
+  "elapsed_work_window_seconds": 10822.08782,
+  "finalized": true,
+  "public_files_checked": 668,
+  "public_bytes": 13078671,
+  "provenance_links_checked": 58,
+  "privacy_marker_scan": "PASS; limited pattern scan, not a universal secret detector",
+  "dft_tests_passed": 162,
+  "binary_tests_passed": 25,
+  "cu_contract_passed": 68,
+  "cu_strict_array_result": "103/104; original virial mismatch retained",
+  "scientific_audit": {
+    "audit_passed": true,
+    "counts": {
+      "accepted_scf": 30,
+      "accepted_defect_scf": 6,
+      "accepted_initialization": 3,
+      "rejected": 2,
+      "not_executed": 4
+    },
+    "frozen_inputs_checked": 39,
+    "pairs_checked": 2,
+    "refinements": [
+      {
+        "file": "ag_cutoff_sensitivity.json",
+        "comparison_valid": true,
+        "within_tolerance": true
+      }
+    ],
+    "eos_checked": [
+      "ag_local_eos.json",
+      "au_local_eos.json"
+    ],
+    "force_diagnostics_checked": [
+      "force_transfer_far.json",
+      "force_transfer_near.json"
+    ],
+    "energy_decompositions_checked": [
+      "ag_baseline_energy_components.json"
+    ],
+    "stress_diagnostics_checked": [
+      "ag_stress_diagnostics.json",
+      "au_stress_diagnostics.json"
+    ],
+    "resource_accounting_checked": {
+      "submissions_checked": 12,
+      "reserved_logical_cpu_hours": 47.53333333333334,
+      "allocated_elapsed_logical_cpu_hours": 18.26222222222222,
+      "scope": "Arithmetic and published request/accounting consistency, not live scheduler authentication or CPU utilization"
+    },
+    "scope": "Offline consistency of selected public inputs, parsed labels and derived results; not a fresh DFT execution or authentication of private source logs",
+    "scientific_accuracy_accepted": false,
+    "fully_converged_reference": false,
+    "limitations": [
+      "Raw outputs are archived privately and identified here by hashes, not independently authenticated by this command",
+      "Public source-order geometry/force witnesses permit atom-row mapping checks; the extraction provenance still relies on private archives",
+      "A passed audit preserves any failed convergence thresholds; it does not promote them to success"
+    ]
+  },
+  "raw_archive_audit_sha256": "aed231e6fff62c3e7a1c531c86eea4ecb65dd36dc13b08eb06ea0f99eb2b75ec",
+  "final_snapshot_receipt_sha256": "1e57331174c1949b19821e8463aabf86ea38c6dc533ba1d83bd6cebd87c9983b",
+  "browser_receipt_sha256": "61d57d3ee86d13dd0c5ddeb5898a77344e0d94c72d18e3cfa203bf19688a3310",
+  "browser_report_sha256": "5a58ae285f93e1c8fe79fc99982d87da3c415802d79eb04832662514d46e55f7",
+  "browser_images_checked": 6,
+  "snapshot_scope": "Clean local copy without Git metadata, model weights, UPF or private logs; same installed Python packages, not a new-machine or container reproducibility test",
+  "all_session_jobs_terminal": true,
+  "new_submissions_after_budget_exhaustion": 0,
+  "new_dft_or_mlip_evaluations_in_final_audit": 0,
+  "unsubmitted_next_round_input_hashes_checked": 2,
+  "model_conversion_receipt_sha256": "b624f44a05e28a1340b21eb3f1536866b95f1111b04be5a167af9fd8a67460d2",
+  "retained_finalization_failure": "Initial finalizer incorrectly required original and converted model hashes to be equal; failed before writing receipts. Corrected to validate both ends against the existing E03 conversion receipt, without changing weights or scientific thresholds.",
+  "automatic_retries": 0,
+  "committed_or_pushed_in_this_session": false,
+  "file_manifest_scope": "Public tracked and untracked nonignored files before final receipt creation; final receipt excluded to avoid a self-hash cycle",
+  "limitations": [
+    "No full convergence or independent physical accuracy acceptance",
+    "Snapshot uses the same installed Python environment",
+    "Private original receipts are not publicly authenticated by hashes alone"
+  ],
+  "final_live_scheduler_receipt_sha256": "305b4c8dfe298c02705733b046559155fcc6ebb897b3f1e4fb0405776ffc9137",
+  "final_live_scheduler_checked_utc": "2026-12-03T19:03:15.235296+00:00",
+  "retained_live_check_failure": "First read-only invocation used Windows text-mode stdin, converting LF to CRLF and causing shell/field parsing errors; failed script/output retained. Corrected to UTF-8 bytes with LF and made one manual read-only check; no compute task rerun.",
+  "public_archive": {
+    "archive_name": "Agent4Materials_20261204_public_snapshot.zip",
+    "archive_sha256": "3bd4446255fbdadb62f1bc659b46efd3b129aa54aad4229c1dec563956ea610e",
+    "archive_bytes": 7336051,
+    "public_files": 668,
+    "scope": "Final audited public source snapshot plus its manifest; excludes Git metadata, model weights, UPF, private logs and the subsequently created final receipt"
+  },
+  "public_file_manifest_sha256": "90479851b5e0b642dae6cdadba71e706ebe3d76af0e66c1f8ddee583b5b25cc8"
+}

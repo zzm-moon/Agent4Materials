@@ -1,0 +1,10 @@
+{
+  "script_sha256": "43791a044f6dcff084ecce7a544b64b4cb7cb897d5e5c2468f423e5fa6912dc0",
+  "data_sha256": {
+    "scf_summary.csv": "42ae5c0761de31ada7cc151656567ba27dad1bb01cafcb4662e432c21d3fc1de",
+    "small_cell_candidates/manifest.json": "8fffa843e55b3af9d297243c57a5e0e3c35db3d92055025c094bc1238a0888f6",
+    "original_candidate_manifest": "662ce0a4af7727a4d7a7eb5752c3055bb1f69a3baa220522722f71e1e27d9b93"
+  },
+  "conditions": "A-C: fixed one-atom primitive cells, PBE+D3 zero damping two-body, MV 0.02 Ry, explicit basis/k changes. D: single audited MLIP, fixed host-equilibrium cells, relaxed geometries.",
+  "interpretation": "Sensitivity is not a defect error bound; panel D contains no DFT labels."
+}

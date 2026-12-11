@@ -1,0 +1,91 @@
+{
+  "run": "D06",
+  "task": "Ag_cut60_k16_sigma02",
+  "original_status": "ACCEPTED_SCF",
+  "elapsed_seconds": 10.171032298356295,
+  "binary_sha256": "1c84b196905ec77ff804fd83ddc83bdbd5ee5a59a9c0f47b2c1a947bb458f400",
+  "input_sha256": "ee119e5944b747193ef4ec47f7c60674b38ed6c09cea6a4ddd9083b670f61697",
+  "source_output_sha256": "1c1d224ea0a91d2ace4a7f4993e52b1d313901e8cde45ec9024cd36207397a74",
+  "pseudopotentials": {
+    "Ag": {
+      "file": "Ag.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "sha256": "1bf3b9d1ea5c878ed41c5a948ea6da200a6ff61a56263c459cc089c702bb02cb",
+      "header": {
+        "element": "Ag",
+        "pseudo_type": "PAW",
+        "relativistic": "scalar",
+        "has_so": "false",
+        "functional": " SLA  PW   PBX  PBC",
+        "z_valence": "1.100000000000e1",
+        "wfc_cutoff": "4.513392746417e1",
+        "rho_cutoff": "1.805357098567e2",
+        "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.2.2",
+        "date": " 2May2018"
+      }
+    },
+    "Au": {
+      "file": "Au.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "sha256": "66d989cca647c024b22c317231b68409c86a00568ea7c84ca96e170f6c0f0294",
+      "header": {
+        "element": "Au",
+        "pseudo_type": "PAW",
+        "relativistic": "scalar",
+        "has_so": "false",
+        "functional": " SLA  PW   PBX  PBC",
+        "z_valence": "1.100000000000e1",
+        "wfc_cutoff": "4.098945623105e1",
+        "rho_cutoff": "3.636949496594e2",
+        "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+        "date": " 6Sep2018"
+      }
+    }
+  },
+  "parser_sha256": "1ba9fb7b57aa865458a787031a86aa1ac6d33c2662c50b90aa6ed7bc6d43dcc5",
+  "parsed": {
+    "program_versions": [
+      "7.3.1"
+    ],
+    "expected_atoms": 1,
+    "process_returncode": 0,
+    "calculation_kind": "scf_single_point",
+    "energy_ev": -4834.679015731624,
+    "energy_convention": "QE total energy F=E-TS at the specified smearing",
+    "forces_ev_per_angstrom": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "scf_accuracy_ev": 1.3605693122994e-08,
+    "memory_estimates_per_process": [
+      {
+        "value": 26.45,
+        "unit": "MB"
+      }
+    ],
+    "numerically_converged_reference": false,
+    "independent_defect_validation": false,
+    "scf_iterations": 6,
+    "max_force_ev_per_angstrom": 0.0,
+    "rms_atomic_force_ev_per_angstrom": 0.0,
+    "net_force_ev_per_angstrom": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "diagnostics": {
+      "smearing_correction_ev": 0.0027283496419539866,
+      "internal_energy_ev": -4834.681744081266,
+      "d3_energy_ev": -0.503873919401616,
+      "pressure_kbar": -5.25,
+      "irreducible_kpoints": 145.0,
+      "kohn_sham_states": 12.0,
+      "electrons": 11.0,
+      "total_energy_convention_printed": true,
+      "smearing_note": "Numerical Marzari-Vanderbilt smearing is not a measurement of physical ionic temperature. Do not mix F and internal E."
+    },
+    "accepted": true,
+    "rejection_reasons": []
+  }
+}

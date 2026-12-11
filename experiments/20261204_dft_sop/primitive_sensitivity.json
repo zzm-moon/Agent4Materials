@@ -1,0 +1,126 @@
+{
+  "scope": "Single-atom primitive cells at fixed geometry; sensitivity, not a defect error bound",
+  "contrasts": [
+    {
+      "element": "Ag",
+      "contrast": "k8_to_k12_cut60_sigma02",
+      "kind": "k-grid refinement",
+      "before_task": "Ag_primitive_pbe_d3zero_2body",
+      "after_task": "Ag_cut60_k12_sigma02",
+      "delta_F_mev_per_atom": -26.881720301389578,
+      "delta_pressure_gpa": -0.365,
+      "defect_delta_convergence_test": false
+    },
+    {
+      "element": "Ag",
+      "contrast": "k12_to_k16_cut60_sigma02",
+      "kind": "k-grid refinement",
+      "before_task": "Ag_cut60_k12_sigma02",
+      "after_task": "Ag_cut60_k16_sigma02",
+      "delta_F_mev_per_atom": -6.478214723756537,
+      "delta_pressure_gpa": -0.12000000000000002,
+      "defect_delta_convergence_test": false
+    },
+    {
+      "element": "Ag",
+      "contrast": "k12_to_k16_cut80_sigma02",
+      "kind": "k-grid refinement",
+      "before_task": "Ag_cut80_k12_sigma02",
+      "after_task": "Ag_cut80_k16_sigma02",
+      "delta_F_mev_per_atom": -6.50733090697031,
+      "delta_pressure_gpa": -0.119,
+      "defect_delta_convergence_test": false
+    },
+    {
+      "element": "Ag",
+      "contrast": "cut60_to_cut80_k16_sigma02",
+      "kind": "joint wavefunction/density cutoff refinement",
+      "before_task": "Ag_cut60_k16_sigma02",
+      "after_task": "Ag_cut80_k16_sigma02",
+      "delta_F_mev_per_atom": -10.858567624381976,
+      "delta_pressure_gpa": 0.835,
+      "defect_delta_convergence_test": false
+    },
+    {
+      "element": "Ag",
+      "contrast": "sigma02_to_sigma01_cut60_k16",
+      "kind": "smearing sensitivity",
+      "before_task": "Ag_cut60_k16_sigma02",
+      "after_task": "Ag_cut60_k16_sigma01",
+      "delta_F_mev_per_atom": -1.0219236100965645,
+      "delta_pressure_gpa": -0.028000000000000025,
+      "defect_delta_convergence_test": false
+    },
+    {
+      "element": "Ag",
+      "contrast": "sigma02_to_sigma01_cut80_k16",
+      "kind": "smearing sensitivity",
+      "before_task": "Ag_cut80_k16_sigma02",
+      "after_task": "Ag_cut80_k16_sigma01",
+      "delta_F_mev_per_atom": -1.0219236110060592,
+      "delta_pressure_gpa": -0.027000000000000003,
+      "defect_delta_convergence_test": false
+    },
+    {
+      "element": "Au",
+      "contrast": "k8_to_k12_cut60_sigma02",
+      "kind": "k-grid refinement",
+      "before_task": "Au_primitive_pbe_d3zero_2body",
+      "after_task": "Au_cut60_k12_sigma02",
+      "delta_F_mev_per_atom": -28.3916801236046,
+      "delta_pressure_gpa": -0.774,
+      "defect_delta_convergence_test": false
+    },
+    {
+      "element": "Au",
+      "contrast": "k12_to_k16_cut60_sigma02",
+      "kind": "k-grid refinement",
+      "before_task": "Au_cut60_k12_sigma02",
+      "after_task": "Au_cut60_k16_sigma02",
+      "delta_F_mev_per_atom": -8.89635456223914,
+      "delta_pressure_gpa": -0.10100000000000002,
+      "defect_delta_convergence_test": false
+    },
+    {
+      "element": "Au",
+      "contrast": "k12_to_k16_cut80_sigma02",
+      "kind": "k-grid refinement",
+      "before_task": "Au_cut80_k12_sigma02",
+      "after_task": "Au_cut80_k16_sigma02",
+      "delta_F_mev_per_atom": -8.895402163034305,
+      "delta_pressure_gpa": -0.199,
+      "defect_delta_convergence_test": false
+    },
+    {
+      "element": "Au",
+      "contrast": "cut60_to_cut80_k16_sigma02",
+      "kind": "joint wavefunction/density cutoff refinement",
+      "before_task": "Au_cut60_k16_sigma02",
+      "after_task": "Au_cut80_k16_sigma02",
+      "delta_F_mev_per_atom": -0.9039622509590117,
+      "delta_pressure_gpa": -0.044,
+      "defect_delta_convergence_test": false
+    },
+    {
+      "element": "Au",
+      "contrast": "sigma02_to_sigma01_cut60_k16",
+      "kind": "smearing sensitivity",
+      "before_task": "Au_cut60_k16_sigma02",
+      "after_task": "Au_cut60_k16_sigma01",
+      "delta_F_mev_per_atom": -0.9971612489607651,
+      "delta_pressure_gpa": 0.06400000000000002,
+      "defect_delta_convergence_test": false
+    },
+    {
+      "element": "Au",
+      "contrast": "sigma02_to_sigma01_cut80_k16",
+      "kind": "smearing sensitivity",
+      "before_task": "Au_cut80_k16_sigma02",
+      "after_task": "Au_cut80_k16_sigma01",
+      "delta_F_mev_per_atom": -0.9977054760383908,
+      "delta_pressure_gpa": 0.128,
+      "defect_delta_convergence_test": false
+    }
+  ],
+  "caveat": "Do not multiply these per-atom changes by the defect atom count and call that a near/far error bar; cancellation and local electronic changes are unmeasured."
+}

@@ -115,14 +115,17 @@ def parse_output(text, returncode, expected_atoms, dry_run=False):
     if len(atoms) != 1 or int(atoms[0]) != expected_atoms:
         errors.append("atom_count_mismatch")
     versions = re.findall(r"Program PWSCF\s+v\.(\S+)", text)
+    if len(versions) != 1:
+        errors.append("missing_or_ambiguous_program_banner")
     energy = re.findall(r"^\s*!\s+total energy\s*=\s*(" + FLOAT + r")\s+Ry", text, re.M)
     accuracy = re.findall(r"estimated scf accuracy\s*<\s*(" + FLOAT + r")\s+Ry", text)
     convergence = re.findall(r"convergence has been achieved in\s+(\d+) iterations", text)
-    force_matches = re.findall(r"atom\s+(\d+)\s+type\s+\d+\s+force\s*=\s*(" + FLOAT + r")\s+(" + FLOAT + r")\s+(" + FLOAT + r")", text)
+    force_sections = re.findall(r"Forces acting on atoms \(cartesian axes, Ry/au\):[ \t]*\n\s*\n((?:[ \t]*atom[^\n]*\n)+)", text)
+    force_matches = re.findall(r"atom\s+(\d+)\s+type\s+\d+\s+force\s*=\s*(" + FLOAT + r")\s+(" + FLOAT + r")\s+(" + FLOAT + r")", force_sections[0]) if len(force_sections) == 1 else []
     memory = re.findall(r"Estimated max dynamical RAM per process\s*>\s*(" + FLOAT + r")\s*(\S+)", text)
     result = {"program_versions": versions, "expected_atoms": expected_atoms, "process_returncode": returncode,
               "calculation_kind": "initialization_only" if dry_run else "scf_single_point",
-              "energy_ev": None, "forces_ev_per_angstrom": None, "scf_accuracy_ev": None,
+              "energy_ev": None, "energy_convention": "QE total energy F=E-TS at the specified smearing", "forces_ev_per_angstrom": None, "scf_accuracy_ev": None,
               "memory_estimates_per_process": [{"value": number(value), "unit": unit} for value, unit in memory],
               "numerically_converged_reference": False, "independent_defect_validation": False}
     if dry_run:
@@ -133,7 +136,7 @@ def parse_output(text, returncode, expected_atoms, dry_run=False):
     else:
         if len(energy) != 1 or len(convergence) != 1 or not accuracy:
             errors.append("missing_or_ambiguous_scf_result")
-        if len(force_matches) != expected_atoms or [int(row[0]) for row in force_matches] != list(range(1, expected_atoms + 1)):
+        if text.count("Forces acting on atoms (cartesian axes, Ry/au):") != 1 or len(force_matches) != expected_atoms or [int(row[0]) for row in force_matches] != list(range(1, expected_atoms + 1)):
             errors.append("missing_or_ambiguous_forces")
         if accuracy and number(accuracy[-1]) > 1.0e-8:
             errors.append("scf_accuracy_above_requested_threshold")
@@ -142,8 +145,32 @@ def parse_output(text, returncode, expected_atoms, dry_run=False):
                           forces_ev_per_angstrom=[[number(value) * RY_TO_EV / BOHR_TO_ANGSTROM for value in row[1:]] for row in force_matches],
                           scf_accuracy_ev=number(accuracy[-1]) * RY_TO_EV,
                           scf_iterations=int(convergence[0]))
+            norms = [math.sqrt(sum(value * value for value in row)) for row in result["forces_ev_per_angstrom"]]
+            result.update(max_force_ev_per_angstrom=max(norms),
+                          rms_atomic_force_ev_per_angstrom=math.sqrt(sum(value * value for value in norms) / expected_atoms),
+                          net_force_ev_per_angstrom=[sum(row[axis] for row in result["forces_ev_per_angstrom"]) for axis in range(3)])
+    result["diagnostics"] = parse_diagnostics(text)
     result.update(accepted=not errors, rejection_reasons=errors)
     return result
+
+
+def parse_diagnostics(text):
+    diagnostics = {}
+    patterns = {
+        "smearing_correction_ev": (r"smearing contrib\. \(-TS\)\s*=\s*(" + FLOAT + r")\s+Ry", RY_TO_EV),
+        "internal_energy_ev": (r"internal energy E=F\+TS\s*=\s*(" + FLOAT + r")\s+Ry", RY_TO_EV),
+        "d3_energy_ev": (r"DFT-D3 Dispersion\s*=\s*(" + FLOAT + r")\s+Ry", RY_TO_EV),
+        "pressure_kbar": (r"total\s+stress[^\n]*P=\s*(" + FLOAT + r")", 1.0),
+        "irreducible_kpoints": (r"number of k points\s*=\s*(\d+)", 1.0),
+        "kohn_sham_states": (r"number of Kohn-Sham states\s*=\s*(\d+)", 1.0),
+        "electrons": (r"number of electrons\s*=\s*(" + FLOAT + r")", 1.0),
+    }
+    for key, (pattern, scale) in patterns.items():
+        matches = re.findall(pattern, text)
+        diagnostics[key] = number(matches[0]) * scale if len(matches) == 1 else None
+    diagnostics["total_energy_convention_printed"] = "The total energy is F=E-TS" in text
+    diagnostics["smearing_note"] = "Numerical Marzari-Vanderbilt smearing is not a measurement of physical ionic temperature. Do not mix F and internal E."
+    return diagnostics
 
 
 def prepare(repository, pseudo_dir, destination):

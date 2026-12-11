@@ -1,0 +1,253 @@
+{
+  "records": [
+    {
+      "atoms": 31,
+      "perfect_sites": 32,
+      "cell_lengths_angstrom": [
+        8.152451520250033,
+        8.152451520250033,
+        8.152451520250033
+      ],
+      "solute": "Au",
+      "host": "Ag",
+      "vacancy_site_fraction": 0.03125,
+      "solute_occupied_atom_fraction": 0.03225806451612903,
+      "solute_reference_vacancy_distance_angstrom": 2.8380910268764863,
+      "nearest_atom_distance_angstrom": 2.836195235634476,
+      "model_cutoff_angstrom": 6.0,
+      "shortest_cell_length_over_twice_cutoff": 0.6793709600208361,
+      "vacancy_images_within_solute_cutoff": 1,
+      "vacancy_image_distances_angstrom": [
+        2.8380910268764863
+      ],
+      "reference_vacancy_position_angstrom": [
+        0,
+        0,
+        0
+      ],
+      "distance_scope": "Distance from relaxed solute to the removed ideal lattice site, not a relaxed vacancy center",
+      "interpretation": "Geometric periodicity diagnostic only. A finite cutoff does not bound elastic relaxation or many-atom mediated interactions.",
+      "name": "Ag_small_shell_1",
+      "file": "experiments/20261204_dft_sop/small_cell_candidates/Ag_small_shell_1.vasp",
+      "sha256": "cabc82f1ca78fd813f7d3e6a9c72f94e548377849c0716228c45a8824d19710c",
+      "arrangement": "near"
+    },
+    {
+      "atoms": 31,
+      "perfect_sites": 32,
+      "cell_lengths_angstrom": [
+        8.152451520250033,
+        8.152451520250033,
+        8.152451520250033
+      ],
+      "solute": "Au",
+      "host": "Ag",
+      "vacancy_site_fraction": 0.03125,
+      "solute_occupied_atom_fraction": 0.03225806451612903,
+      "solute_reference_vacancy_distance_angstrom": 7.060230119657596,
+      "nearest_atom_distance_angstrom": 2.8426431653217437,
+      "model_cutoff_angstrom": 6.0,
+      "shortest_cell_length_over_twice_cutoff": 0.6793709600208361,
+      "vacancy_images_within_solute_cutoff": 0,
+      "vacancy_image_distances_angstrom": [],
+      "reference_vacancy_position_angstrom": [
+        0,
+        0,
+        0
+      ],
+      "distance_scope": "Distance from relaxed solute to the removed ideal lattice site, not a relaxed vacancy center",
+      "interpretation": "Geometric periodicity diagnostic only. A finite cutoff does not bound elastic relaxation or many-atom mediated interactions.",
+      "name": "Ag_small_far",
+      "file": "experiments/20261204_dft_sop/small_cell_candidates/Ag_small_far.vasp",
+      "sha256": "f7b951a182ac15e2ac41cf6c7fb152b0b7cf51c2c68fa0a2dda958b67c3c94cd",
+      "arrangement": "far"
+    },
+    {
+      "atoms": 31,
+      "perfect_sites": 32,
+      "cell_lengths_angstrom": [
+        8.216601507692042,
+        8.216601507692042,
+        8.216601507692042
+      ],
+      "solute": "Ag",
+      "host": "Au",
+      "vacancy_site_fraction": 0.03125,
+      "solute_occupied_atom_fraction": 0.03225806451612903,
+      "solute_reference_vacancy_distance_angstrom": 2.8898559873531613,
+      "nearest_atom_distance_angstrom": 2.8008628197260785,
+      "model_cutoff_angstrom": 6.0,
+      "shortest_cell_length_over_twice_cutoff": 0.6847167923076701,
+      "vacancy_images_within_solute_cutoff": 1,
+      "vacancy_image_distances_angstrom": [
+        2.8898559873531613
+      ],
+      "reference_vacancy_position_angstrom": [
+        0,
+        0,
+        0
+      ],
+      "distance_scope": "Distance from relaxed solute to the removed ideal lattice site, not a relaxed vacancy center",
+      "interpretation": "Geometric periodicity diagnostic only. A finite cutoff does not bound elastic relaxation or many-atom mediated interactions.",
+      "name": "Au_small_shell_1",
+      "file": "experiments/20261204_dft_sop/small_cell_candidates/Au_small_shell_1.vasp",
+      "sha256": "68650e1cff1464c73104f07d802c6e7ce2f82d3f353e1a72eae4bb4bc26f3317",
+      "arrangement": "near"
+    },
+    {
+      "atoms": 31,
+      "perfect_sites": 32,
+      "cell_lengths_angstrom": [
+        8.216601507692042,
+        8.216601507692042,
+        8.216601507692042
+      ],
+      "solute": "Ag",
+      "host": "Au",
+      "vacancy_site_fraction": 0.03125,
+      "solute_occupied_atom_fraction": 0.03225806451612903,
+      "solute_reference_vacancy_distance_angstrom": 7.115785638434828,
+      "nearest_atom_distance_angstrom": 2.833437941067387,
+      "model_cutoff_angstrom": 6.0,
+      "shortest_cell_length_over_twice_cutoff": 0.6847167923076701,
+      "vacancy_images_within_solute_cutoff": 0,
+      "vacancy_image_distances_angstrom": [],
+      "reference_vacancy_position_angstrom": [
+        0,
+        0,
+        0
+      ],
+      "distance_scope": "Distance from relaxed solute to the removed ideal lattice site, not a relaxed vacancy center",
+      "interpretation": "Geometric periodicity diagnostic only. A finite cutoff does not bound elastic relaxation or many-atom mediated interactions.",
+      "name": "Au_small_far",
+      "file": "experiments/20261204_dft_sop/small_cell_candidates/Au_small_far.vasp",
+      "sha256": "0556e87fa126d66db9ab484cd142dc6693f280da4e8b1e1138498b142aa1f409",
+      "arrangement": "far"
+    },
+    {
+      "atoms": 107,
+      "perfect_sites": 108,
+      "cell_lengths_angstrom": [
+        12.22867728037505,
+        12.22867728037505,
+        12.22867728037505
+      ],
+      "solute": "Au",
+      "host": "Ag",
+      "vacancy_site_fraction": 0.009259259259259259,
+      "solute_occupied_atom_fraction": 0.009345794392523364,
+      "solute_reference_vacancy_distance_angstrom": 2.8383577364939825,
+      "nearest_atom_distance_angstrom": 2.8315088998216598,
+      "model_cutoff_angstrom": 6.0,
+      "shortest_cell_length_over_twice_cutoff": 1.0190564400312543,
+      "vacancy_images_within_solute_cutoff": 1,
+      "vacancy_image_distances_angstrom": [
+        2.8383577364939825
+      ],
+      "reference_vacancy_position_angstrom": [
+        0,
+        0,
+        0
+      ],
+      "distance_scope": "Distance from relaxed solute to the removed ideal lattice site, not a relaxed vacancy center",
+      "interpretation": "Geometric periodicity diagnostic only. A finite cutoff does not bound elastic relaxation or many-atom mediated interactions.",
+      "name": "Ag_host_shell_1",
+      "file": "experiments/20261203/reference_candidates/Ag_host_shell_1.vasp",
+      "sha256": "da477a4348ad06a845f6ecce904ee87d19763ebeff9ec53d28d42d2be60b653b",
+      "arrangement": "near"
+    },
+    {
+      "atoms": 107,
+      "perfect_sites": 108,
+      "cell_lengths_angstrom": [
+        12.22867728037505,
+        12.22867728037505,
+        12.22867728037505
+      ],
+      "solute": "Au",
+      "host": "Ag",
+      "vacancy_site_fraction": 0.009259259259259259,
+      "solute_occupied_atom_fraction": 0.009345794392523364,
+      "solute_reference_vacancy_distance_angstrom": 9.559058677602392,
+      "nearest_atom_distance_angstrom": 2.8362753616833194,
+      "model_cutoff_angstrom": 6.0,
+      "shortest_cell_length_over_twice_cutoff": 1.0190564400312543,
+      "vacancy_images_within_solute_cutoff": 0,
+      "vacancy_image_distances_angstrom": [],
+      "reference_vacancy_position_angstrom": [
+        0,
+        0,
+        0
+      ],
+      "distance_scope": "Distance from relaxed solute to the removed ideal lattice site, not a relaxed vacancy center",
+      "interpretation": "Geometric periodicity diagnostic only. A finite cutoff does not bound elastic relaxation or many-atom mediated interactions.",
+      "name": "Ag_host_far",
+      "file": "experiments/20261203/reference_candidates/Ag_host_far.vasp",
+      "sha256": "7063b89ffd9bab84c57e7c686666effa16ce1d2a7928369463351d391834bdd5",
+      "arrangement": "far"
+    },
+    {
+      "atoms": 107,
+      "perfect_sites": 108,
+      "cell_lengths_angstrom": [
+        12.32490226153806,
+        12.32490226153806,
+        12.32490226153806
+      ],
+      "solute": "Ag",
+      "host": "Au",
+      "vacancy_site_fraction": 0.009259259259259259,
+      "solute_occupied_atom_fraction": 0.009345794392523364,
+      "solute_reference_vacancy_distance_angstrom": 2.8843921649982946,
+      "nearest_atom_distance_angstrom": 2.7884975162210974,
+      "model_cutoff_angstrom": 6.0,
+      "shortest_cell_length_over_twice_cutoff": 1.027075188461505,
+      "vacancy_images_within_solute_cutoff": 1,
+      "vacancy_image_distances_angstrom": [
+        2.8843921649982946
+      ],
+      "reference_vacancy_position_angstrom": [
+        0,
+        0,
+        0
+      ],
+      "distance_scope": "Distance from relaxed solute to the removed ideal lattice site, not a relaxed vacancy center",
+      "interpretation": "Geometric periodicity diagnostic only. A finite cutoff does not bound elastic relaxation or many-atom mediated interactions.",
+      "name": "Au_host_shell_1",
+      "file": "experiments/20261203/reference_candidates/Au_host_shell_1.vasp",
+      "sha256": "e65d5b048171dc6e368cc904bf7d5ba30b10b5052b5965bbb50815669be4dbdd",
+      "arrangement": "near"
+    },
+    {
+      "atoms": 107,
+      "perfect_sites": 108,
+      "cell_lengths_angstrom": [
+        12.32490226153806,
+        12.32490226153806,
+        12.32490226153806
+      ],
+      "solute": "Ag",
+      "host": "Au",
+      "vacancy_site_fraction": 0.009259259259259259,
+      "solute_occupied_atom_fraction": 0.009345794392523364,
+      "solute_reference_vacancy_distance_angstrom": 9.633871908493466,
+      "nearest_atom_distance_angstrom": 2.820553773154963,
+      "model_cutoff_angstrom": 6.0,
+      "shortest_cell_length_over_twice_cutoff": 1.027075188461505,
+      "vacancy_images_within_solute_cutoff": 0,
+      "vacancy_image_distances_angstrom": [],
+      "reference_vacancy_position_angstrom": [
+        0,
+        0,
+        0
+      ],
+      "distance_scope": "Distance from relaxed solute to the removed ideal lattice site, not a relaxed vacancy center",
+      "interpretation": "Geometric periodicity diagnostic only. A finite cutoff does not bound elastic relaxation or many-atom mediated interactions.",
+      "name": "Au_host_far",
+      "file": "experiments/20261203/reference_candidates/Au_host_far.vasp",
+      "sha256": "661bbfd56824c5a245861caf4de652c623e3b16491eaf2a8ea86d40970641661",
+      "arrangement": "far"
+    }
+  ],
+  "script_sha256": "c642ed43f26a5d39716ca290dea5ae7f1bc2e345d349aa8184147d835af6ea38"
+}

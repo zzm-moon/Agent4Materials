@@ -1,0 +1,91 @@
+{
+  "observed_utc": "2026-12-03T18:38:18.654514+00:00",
+  "model_sha256": "c836cb3ddaffe5c3500f716d189c1c287b219b6d94fe00c1c7ec8dc6a69ded8a",
+  "model_bytes": 6854727,
+  "nodes": 1112,
+  "constant_string_tensors": [
+    {
+      "node": "model_attr/tmap",
+      "values": [
+        {
+          "bytes": 5,
+          "sha256": "baf9c3650c00c74a426cf94b17071229d469da3b4b13053cf9d3afbcc0920be4",
+          "known_public_value": "Ag Au"
+        }
+      ]
+    },
+    {
+      "node": "model_attr/model_type",
+      "values": [
+        {
+          "bytes": 4,
+          "sha256": "33951586364159d31f90ddccf8fec1aebb9b0d000bfab0291be98a4ec9c3c264",
+          "known_public_value": "ener"
+        }
+      ]
+    }
+  ],
+  "named_training_metadata_nodes": [],
+  "method": "Read-only partial protobuf schema decode; no TensorFlow import, graph execution, potential evaluation, installation or weight modification",
+  "limitations": [
+    "Matching node count and type-map with the earlier TensorFlow audit checks this metadata decoder, not the scientific model",
+    "Only GraphDef node names and Const TensorProto string_val fields are inspected; this is not a full semantic graph audit",
+    "No verified mapping from this exact weight hash to a named paper checkpoint, training seed, D3 branch or independent weight license"
+  ],
+  "checkpoint_identity_resolved": false,
+  "new_model_evaluations": 0,
+  "recovery": {
+    "first_probe": "Failed before graph decoding: HTTPS SSLEOFError fetching attr_value.proto; first two source files retained",
+    "manual_alternative": "Read the two remaining version-pinned schema files with the GitHub connector; then decode locally without further network access",
+    "automatic_retries": 0
+  },
+  "sources": [
+    {
+      "name": "graph.proto",
+      "url": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.13.0/tensorflow/core/framework/graph.proto",
+      "bytes": 2354,
+      "sha256": "5eee41ef463c791abe33c57c7c47203b678d9ffef41279f4b83f07abc3d99c67",
+      "retrieval_time": "not captured; bytes retained from interrupted first probe",
+      "timeout_seconds": 20,
+      "automatic_retries": 0,
+      "schema_fields_verified": [
+        "repeated\\s+NodeDef\\s+node\\s*=\\s*1"
+      ]
+    },
+    {
+      "name": "node_def.proto",
+      "url": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.13.0/tensorflow/core/framework/node_def.proto",
+      "bytes": 4242,
+      "sha256": "62c73ec024fac20d000ed441d91efeacd9b717797970f6e58722ab83efe5ef50",
+      "retrieval_time": "not captured; bytes retained from interrupted first probe",
+      "timeout_seconds": 20,
+      "automatic_retries": 0,
+      "schema_fields_verified": [
+        "string\\s+name\\s*=\\s*1",
+        "string\\s+op\\s*=\\s*2",
+        "map<string,\\s*AttrValue>\\s+attr\\s*=\\s*5"
+      ]
+    },
+    {
+      "name": "attr_value.proto",
+      "url": "https://github.com/tensorflow/tensorflow/blob/v2.13.0/tensorflow/core/framework/attr_value.proto",
+      "github_blob_sha": "2bd5b552a3614ae0cc8cb316dfc4ae8482c5e3e1",
+      "verified_declarations": [
+        "TensorProto tensor = 8;"
+      ],
+      "method": "GitHub connector fetch_file, version v2.13.0; inspected full returned source; only required declaration retained locally",
+      "full_source_redistributed": false
+    },
+    {
+      "name": "tensor.proto",
+      "url": "https://github.com/tensorflow/tensorflow/blob/v2.13.0/tensorflow/core/framework/tensor.proto",
+      "github_blob_sha": "86012a1045d30545cf620286b39dd769d8d38f76",
+      "verified_declarations": [
+        "repeated bytes string_val = 8;"
+      ],
+      "method": "GitHub connector fetch_file, version v2.13.0; inspected full returned source; only required declaration retained locally",
+      "full_source_redistributed": false
+    }
+  ],
+  "probe_sha256": "9859425fcdf9890bc209c1a66deabd6313d021f93f9c06843facc7851a5a5b4e"
+}

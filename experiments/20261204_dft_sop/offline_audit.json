@@ -1,0 +1,49 @@
+{
+  "audit_passed": true,
+  "counts": {
+    "accepted_scf": 30,
+    "accepted_defect_scf": 6,
+    "accepted_initialization": 3,
+    "rejected": 2,
+    "not_executed": 4
+  },
+  "frozen_inputs_checked": 39,
+  "pairs_checked": 2,
+  "refinements": [
+    {
+      "file": "ag_cutoff_sensitivity.json",
+      "comparison_valid": true,
+      "within_tolerance": true
+    }
+  ],
+  "eos_checked": [
+    "ag_local_eos.json",
+    "au_local_eos.json"
+  ],
+  "force_diagnostics_checked": [
+    "force_transfer_far.json",
+    "force_transfer_near.json"
+  ],
+  "energy_decompositions_checked": [
+    "ag_baseline_energy_components.json"
+  ],
+  "stress_diagnostics_checked": [
+    "ag_stress_diagnostics.json",
+    "au_stress_diagnostics.json"
+  ],
+  "resource_accounting_checked": {
+    "submissions_checked": 12,
+    "reserved_logical_cpu_hours": 47.53333333333334,
+    "allocated_elapsed_logical_cpu_hours": 18.26222222222222,
+    "scope": "Arithmetic and published request/accounting consistency, not live scheduler authentication or CPU utilization"
+  },
+  "scope": "Offline consistency of selected public inputs, parsed labels and derived results; not a fresh DFT execution or authentication of private source logs",
+  "scientific_accuracy_accepted": false,
+  "fully_converged_reference": false,
+  "limitations": [
+    "Raw outputs are archived privately and identified here by hashes, not independently authenticated by this command",
+    "Public source-order geometry/force witnesses permit atom-row mapping checks; the extraction provenance still relies on private archives",
+    "A passed audit preserves any failed convergence thresholds; it does not promote them to success"
+  ],
+  "audit_script_sha256": "d4b0720c7728c924aea46e645d9cef4c7c50294548044d1f13485646d676f333"
+}

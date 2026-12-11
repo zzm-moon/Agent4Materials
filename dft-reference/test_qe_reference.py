@@ -10,6 +10,8 @@ number of atoms/cell = 1
 ! total energy = -20.00000000 Ry
 estimated scf accuracy < 2.0E-10 Ry
 convergence has been achieved in 12 iterations
+Forces acting on atoms (cartesian axes, Ry/au):
+
 atom 1 type 1 force = 0.00000000 0.00000000 0.00000000
 JOB DONE.
 """
@@ -49,6 +51,24 @@ class ParserTests(unittest.TestCase):
     def test_reject_duplicate_run(self):
         self.assertFalse(parse_output(VALID + VALID, 0, 1)["accepted"])
 
+    def test_verbose_contributions_are_not_total_forces(self):
+        text = VALID.replace("JOB DONE.", "The ionic contribution to forces\natom 1 type 1 force = 99.0 22.0 11.0\nJOB DONE.")
+        result = parse_output(text, 0, 1)
+        self.assertTrue(result["accepted"])
+        self.assertEqual(result["forces_ev_per_angstrom"], [[0.0, 0.0, 0.0]])
+
+    def test_reject_force_without_total_section(self):
+        text = VALID.replace("Forces acting on atoms (cartesian axes, Ry/au):", "The ionic contribution to forces")
+        self.assertFalse(parse_output(text, 0, 1)["accepted"])
+
+    def test_reject_duplicate_total_force_sections(self):
+        section = "Forces acting on atoms (cartesian axes, Ry/au):\n\natom 1 type 1 force = 0.0 0.0 0.0\n"
+        self.assertFalse(parse_output(VALID + section, 0, 1)["accepted"])
+
+    def test_reject_missing_total_force_with_contribution_available(self):
+        text = VALID.replace("atom 1 type 1 force", "The ionic contribution to forces\natom 1 type 1 force")
+        self.assertFalse(parse_output(text, 0, 1)["accepted"])
+
     def test_dryrun_no_energy(self):
         result = parse_output("Program PWSCF v.7.3.1 starts\nnumber of atoms/cell = 107\nEstimated max dynamical RAM per process > 1.50 GB\nJOB DONE.", 0, 107, True)
         self.assertTrue(result["accepted"])
@@ -56,6 +76,32 @@ class ParserTests(unittest.TestCase):
 
     def test_dryrun_not_scf(self):
         self.assertFalse(parse_output(VALID, 0, 1, True)["accepted"])
+
+    def test_program_banner_required(self):
+        self.assertFalse(parse_output(VALID.replace("Program PWSCF", "Program OTHER"), 0, 1)["accepted"])
+
+    def test_second_incomplete_force_block_rejected(self):
+        text = VALID + "\nForces acting on atoms (cartesian axes, Ry/au):\n\n"
+        self.assertFalse(parse_output(text, 0, 1)["accepted"])
+
+    def test_force_diagnostics(self):
+        result = parse_output(VALID, 0, 1)
+        self.assertEqual(result["max_force_ev_per_angstrom"], 0.0)
+        self.assertEqual(result["net_force_ev_per_angstrom"], [0.0, 0.0, 0.0])
+
+    def test_energy_conventions_remain_separate(self):
+        text = VALID + "\nsmearing contrib. (-TS) = 0.1 Ry\ninternal energy E=F+TS = -10.1 Ry\nDFT-D3 Dispersion = -0.2 Ry\n"
+        result = parse_output(text, 0, 1)
+        self.assertAlmostEqual(result["diagnostics"]["smearing_correction_ev"], 0.1 * RY_TO_EV)
+        self.assertAlmostEqual(result["diagnostics"]["d3_energy_ev"], -0.2 * RY_TO_EV)
+
+    def test_real_qe_verbose_excerpt(self):
+        path = pathlib.Path(__file__).with_name("fixtures") / "qe731_ag_pbe_d3_excerpt.out"
+        result = parse_output(path.read_text(encoding="utf-8"), 0, 1)
+        self.assertTrue(result["accepted"], result["rejection_reasons"])
+        self.assertAlmostEqual(result["energy_ev"], -355.33990162 * RY_TO_EV)
+        self.assertEqual(result["diagnostics"]["pressure_kbar"], -0.4)
+        self.assertEqual(result["max_force_ev_per_angstrom"], 0.0)
 
 
 class InputTests(unittest.TestCase):

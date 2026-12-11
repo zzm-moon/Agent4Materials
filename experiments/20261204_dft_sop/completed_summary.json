@@ -1,0 +1,591 @@
+{
+  "updated_utc": "2026-12-03T17:54:50.405194+00:00",
+  "runs": [
+    {
+      "run": "D02",
+      "cpus": 4,
+      "memory_gib": 16,
+      "walltime_seconds": 900,
+      "automatic_retries": 0,
+      "archive_verified_files": 35,
+      "runtime_seconds": 22.960359460674226,
+      "source_results_sha256": "bf0577c654d0eb04c128f17e02b9a881df21b918fbb37aef90c6660ed9ee6d5a",
+      "tasks": [
+        {
+          "name": "Ag_primitive_pbe",
+          "original_status": "FAILED_NO_RETRY",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D02_Ag_primitive_pbe.json"
+        },
+        {
+          "name": "Ag_primitive_pbe_d3zero_2body",
+          "original_status": "FAILED_NO_RETRY",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D02_Ag_primitive_pbe_d3zero_2body.json"
+        },
+        {
+          "name": "Au_primitive_pbe",
+          "original_status": "FAILED_NO_RETRY",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D02_Au_primitive_pbe.json"
+        },
+        {
+          "name": "Au_primitive_pbe_d3zero_2body",
+          "original_status": "FAILED_NO_RETRY",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D02_Au_primitive_pbe_d3zero_2body.json"
+        },
+        {
+          "name": "Ag_host_shell_1_init_only",
+          "original_status": "NOT_EXECUTED_GATE",
+          "current_status": "NOT_EXECUTED"
+        },
+        {
+          "name": "Au_host_shell_1_init_only",
+          "original_status": "NOT_EXECUTED_GATE",
+          "current_status": "NOT_EXECUTED"
+        }
+      ]
+    },
+    {
+      "run": "D03",
+      "cpus": 4,
+      "memory_gib": 16,
+      "walltime_seconds": 900,
+      "automatic_retries": 0,
+      "archive_verified_files": 20,
+      "runtime_seconds": 1.732351896353066,
+      "source_results_sha256": "c9fef1e9015919dc1c8600bf8fdd70d97025e8ea8393849a04232906d6326b20",
+      "tasks": [
+        {
+          "name": "Ag_host_init",
+          "original_status": "ACCEPTED_INITIALIZATION",
+          "current_status": "ACCEPTED_INITIALIZATION",
+          "label": "labels/D03_Ag_host_init.json"
+        },
+        {
+          "name": "Au_host_init",
+          "original_status": "ACCEPTED_INITIALIZATION",
+          "current_status": "ACCEPTED_INITIALIZATION",
+          "label": "labels/D03_Au_host_init.json"
+        }
+      ]
+    },
+    {
+      "run": "D04",
+      "cpus": 8,
+      "memory_gib": 64,
+      "walltime_seconds": 1800,
+      "automatic_retries": 0,
+      "archive_verified_files": 15,
+      "runtime_seconds": 0.008781928569078445,
+      "source_results_sha256": "f7e50fc32ee2b23e26c3fbeec3a14aa9f9567093c72a8e54d2549fae6ade8b83",
+      "tasks": [
+        {
+          "name": "Ag_host_near_pbe_d3_cost_pilot",
+          "original_status": "FAILED_NO_RETRY",
+          "current_status": "REJECTED",
+          "label": "labels/D04_Ag_host_near_pbe_d3_cost_pilot.json"
+        }
+      ]
+    },
+    {
+      "run": "D05",
+      "cpus": 8,
+      "memory_gib": 64,
+      "walltime_seconds": 1800,
+      "automatic_retries": 0,
+      "archive_verified_files": 16,
+      "runtime_seconds": 1700.0221059247851,
+      "source_results_sha256": "456dccbfaea04aaa7f2b3349dbef9bf911579ee1e7be9a913d3375ac02ea6c7a",
+      "tasks": [
+        {
+          "name": "Ag_host_near_pbe_d3_cost_pilot",
+          "original_status": "FAILED_NO_RETRY",
+          "current_status": "REJECTED",
+          "label": "labels/D05_Ag_host_near_pbe_d3_cost_pilot.json"
+        }
+      ]
+    },
+    {
+      "run": "D06",
+      "cpus": 4,
+      "memory_gib": 16,
+      "walltime_seconds": 1800,
+      "automatic_retries": 0,
+      "archive_verified_files": 48,
+      "runtime_seconds": 136.537105740048,
+      "source_results_sha256": "6aa158ac282708b46e1c0bb24eaad2a1931d0437efa880dd24374940b644492b",
+      "tasks": [
+        {
+          "name": "Ag_cut60_k12_sigma02",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Ag_cut60_k12_sigma02.json"
+        },
+        {
+          "name": "Ag_cut60_k16_sigma02",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Ag_cut60_k16_sigma02.json"
+        },
+        {
+          "name": "Ag_cut80_k12_sigma02",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Ag_cut80_k12_sigma02.json"
+        },
+        {
+          "name": "Ag_cut80_k16_sigma02",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Ag_cut80_k16_sigma02.json"
+        },
+        {
+          "name": "Ag_cut60_k16_sigma01",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Ag_cut60_k16_sigma01.json"
+        },
+        {
+          "name": "Ag_cut80_k16_sigma01",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Ag_cut80_k16_sigma01.json"
+        },
+        {
+          "name": "Au_cut60_k12_sigma02",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Au_cut60_k12_sigma02.json"
+        },
+        {
+          "name": "Au_cut60_k16_sigma02",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Au_cut60_k16_sigma02.json"
+        },
+        {
+          "name": "Au_cut80_k12_sigma02",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Au_cut80_k12_sigma02.json"
+        },
+        {
+          "name": "Au_cut80_k16_sigma02",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Au_cut80_k16_sigma02.json"
+        },
+        {
+          "name": "Au_cut60_k16_sigma01",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Au_cut60_k16_sigma01.json"
+        },
+        {
+          "name": "Au_cut80_k16_sigma01",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D06_Au_cut80_k16_sigma01.json"
+        }
+      ]
+    },
+    {
+      "run": "D08",
+      "cpus": 8,
+      "memory_gib": 64,
+      "walltime_seconds": 1800,
+      "automatic_retries": 0,
+      "archive_verified_files": 20,
+      "runtime_seconds": 576.8445195192471,
+      "source_results_sha256": "4fb28c57e726ff8e9c8b3e45bae775df16d07a2428a2a1f055a9c76f2c4b2da1",
+      "tasks": [
+        {
+          "name": "Ag_small_near_init",
+          "original_status": "ACCEPTED_INITIALIZATION",
+          "current_status": "ACCEPTED_INITIALIZATION",
+          "label": "labels/D08_Ag_small_near_init.json"
+        },
+        {
+          "name": "Ag_small_near_scf",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D08_Ag_small_near_scf.json"
+        }
+      ]
+    },
+    {
+      "run": "D09",
+      "cpus": 8,
+      "memory_gib": 64,
+      "walltime_seconds": 900,
+      "automatic_retries": 0,
+      "archive_verified_files": 16,
+      "runtime_seconds": 207.195500084199,
+      "source_results_sha256": "9dd84ceecbbd7ef34911a1486862e05b75a83727f9e5fa41101766b6be9bc5cf",
+      "tasks": [
+        {
+          "name": "Ag_small_far_c60_k3",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D09_Ag_small_far_c60_k3.json"
+        }
+      ]
+    },
+    {
+      "run": "D10",
+      "cpus": 8,
+      "memory_gib": 64,
+      "walltime_seconds": 1140,
+      "automatic_retries": 0,
+      "archive_verified_files": 32,
+      "runtime_seconds": 650.9105893615633,
+      "source_results_sha256": "46924fa3c711530f0c657b86257e7c8a7b7fc6d49eacc3056ebc97016af36f14",
+      "tasks": [
+        {
+          "name": "Ag_small_near_c80_k3",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D10_Ag_small_near_c80_k3.json"
+        },
+        {
+          "name": "Ag_eos_v096",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D10_Ag_eos_v096.json"
+        },
+        {
+          "name": "Ag_eos_v098",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D10_Ag_eos_v098.json"
+        },
+        {
+          "name": "Ag_eos_v102",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D10_Ag_eos_v102.json"
+        },
+        {
+          "name": "Ag_eos_v104",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D10_Ag_eos_v104.json"
+        }
+      ]
+    },
+    {
+      "run": "D11",
+      "cpus": 8,
+      "memory_gib": 64,
+      "walltime_seconds": 720,
+      "automatic_retries": 0,
+      "archive_verified_files": 32,
+      "runtime_seconds": 345.8099170709029,
+      "source_results_sha256": "a9d1757515779deb3dc27e293a7cdab405593f1cb808dbdb1f0179eaf7f5ff50",
+      "tasks": [
+        {
+          "name": "Ag_small_far_c80_k3",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D11_Ag_small_far_c80_k3.json"
+        },
+        {
+          "name": "Au_eos_v096",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D11_Au_eos_v096.json"
+        },
+        {
+          "name": "Au_eos_v098",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D11_Au_eos_v098.json"
+        },
+        {
+          "name": "Au_eos_v102",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D11_Au_eos_v102.json"
+        },
+        {
+          "name": "Au_eos_v104",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D11_Au_eos_v104.json"
+        }
+      ]
+    },
+    {
+      "run": "D12",
+      "cpus": 8,
+      "memory_gib": 64,
+      "walltime_seconds": 1680,
+      "automatic_retries": 0,
+      "archive_verified_files": 20,
+      "runtime_seconds": 1418.143009944819,
+      "source_results_sha256": "6dedac1afa5c514bebfe071e33f4c5a6b627083897b1f3d69923a40e599d0084",
+      "tasks": [
+        {
+          "name": "Ag_small_near_c60_k4",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D12_Ag_small_near_c60_k4.json"
+        },
+        {
+          "name": "Ag_small_near_c60_k3_sigma01",
+          "original_status": "ACCEPTED_SCF",
+          "current_status": "ACCEPTED_SCF",
+          "label": "labels/D12_Ag_small_near_c60_k3_sigma01.json"
+        }
+      ]
+    },
+    {
+      "run": "D13",
+      "cpus": 8,
+      "memory_gib": 64,
+      "walltime_seconds": 1680,
+      "automatic_retries": 0,
+      "archive_verified_files": 10,
+      "runtime_seconds": null,
+      "source_results_sha256": null,
+      "scheduler_terminal": {
+        "state": "DEADLINE",
+        "exit_code": "1:0",
+        "elapsed_seconds": 0,
+        "allocated_cpus": 8,
+        "not_in_live_queue": true,
+        "scientific_success": false,
+        "scope": "Terminal scheduling evidence only; inspect each scientific output separately"
+      },
+      "tasks": [
+        {
+          "name": "Ag_small_far_c60_k4",
+          "original_status": null,
+          "current_status": "NOT_EXECUTED",
+          "reason": "No worker results; scheduler terminal state DEADLINE"
+        },
+        {
+          "name": "Ag_small_far_c60_k3_sigma01",
+          "original_status": null,
+          "current_status": "NOT_EXECUTED",
+          "reason": "No worker results; scheduler terminal state DEADLINE"
+        }
+      ]
+    }
+  ],
+  "submission_count": 12,
+  "requested_core_hours": 29.933333333333334,
+  "accepted_scf_count": 30,
+  "accepted_defect_scf_count": 6,
+  "scientific_scope": "Completed single-point calculations only; convergence of a material property requires separate paired refinements.",
+  "reserved_core_hours": 47.53333333333333,
+  "allocated_elapsed_core_hours": 18.26222222222222,
+  "resource_accounting": [
+    {
+      "run": "D02",
+      "requested_ranks": 4,
+      "reserved_cpus": 4,
+      "walltime_seconds": 900,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:42.761308+00:00",
+        "state": "FAILED",
+        "exit_code": "2:0",
+        "elapsed_seconds": 24,
+        "allocated_cpus": 4,
+        "allocated_cpu_seconds": 96,
+        "total_cpu_reported": "01:03.075",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 1.0
+    },
+    {
+      "run": "D03",
+      "requested_ranks": 4,
+      "reserved_cpus": 4,
+      "walltime_seconds": 900,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:43.234200+00:00",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed_seconds": 2,
+        "allocated_cpus": 4,
+        "allocated_cpu_seconds": 8,
+        "total_cpu_reported": "00:04.740",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 1.0
+    },
+    {
+      "run": "D04",
+      "requested_ranks": 8,
+      "reserved_cpus": 8,
+      "walltime_seconds": 1800,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:43.777304+00:00",
+        "state": "FAILED",
+        "exit_code": "2:0",
+        "elapsed_seconds": 1,
+        "allocated_cpus": 8,
+        "allocated_cpu_seconds": 8,
+        "total_cpu_reported": "00:00.409",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 4.0
+    },
+    {
+      "run": "D05",
+      "requested_ranks": 8,
+      "reserved_cpus": 8,
+      "walltime_seconds": 1800,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:44.276671+00:00",
+        "state": "FAILED",
+        "exit_code": "2:0",
+        "elapsed_seconds": 1702,
+        "allocated_cpus": 8,
+        "allocated_cpu_seconds": 13616,
+        "total_cpu_reported": "03:45:51",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 4.0
+    },
+    {
+      "run": "D06",
+      "requested_ranks": 4,
+      "reserved_cpus": 4,
+      "walltime_seconds": 1800,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:44.758068+00:00",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed_seconds": 137,
+        "allocated_cpus": 4,
+        "allocated_cpu_seconds": 548,
+        "total_cpu_reported": "08:47.775",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 2.0
+    },
+    {
+      "run": "D07",
+      "requested_ranks": 2,
+      "reserved_cpus": 2,
+      "walltime_seconds": 600,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:45.301407+00:00",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed_seconds": 126,
+        "allocated_cpus": 2,
+        "allocated_cpu_seconds": 252,
+        "total_cpu_reported": "00:12.114",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 0.3333333333333333
+    },
+    {
+      "run": "D08",
+      "requested_ranks": 8,
+      "reserved_cpus": 16,
+      "walltime_seconds": 1800,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:46.873207+00:00",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed_seconds": 577,
+        "allocated_cpus": 16,
+        "allocated_cpu_seconds": 9232,
+        "total_cpu_reported": "01:16:35",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 8.0
+    },
+    {
+      "run": "D09",
+      "requested_ranks": 8,
+      "reserved_cpus": 16,
+      "walltime_seconds": 900,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:47.358712+00:00",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed_seconds": 208,
+        "allocated_cpus": 16,
+        "allocated_cpu_seconds": 3328,
+        "total_cpu_reported": "27:29.943",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 4.0
+    },
+    {
+      "run": "D10",
+      "requested_ranks": 8,
+      "reserved_cpus": 16,
+      "walltime_seconds": 1140,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:47.893556+00:00",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed_seconds": 651,
+        "allocated_cpus": 16,
+        "allocated_cpu_seconds": 10416,
+        "total_cpu_reported": "01:25:56",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 5.066666666666666
+    },
+    {
+      "run": "D11",
+      "requested_ranks": 8,
+      "reserved_cpus": 16,
+      "walltime_seconds": 720,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:48.369494+00:00",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed_seconds": 346,
+        "allocated_cpus": 16,
+        "allocated_cpu_seconds": 5536,
+        "total_cpu_reported": "45:42.966",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 3.2
+    },
+    {
+      "run": "D12",
+      "requested_ranks": 8,
+      "reserved_cpus": 16,
+      "walltime_seconds": 1680,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:48.875401+00:00",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed_seconds": 1419,
+        "allocated_cpus": 16,
+        "allocated_cpu_seconds": 22704,
+        "total_cpu_reported": "03:07:46",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 7.466666666666667
+    },
+    {
+      "run": "D13",
+      "requested_ranks": 8,
+      "reserved_cpus": 16,
+      "walltime_seconds": 1680,
+      "scheduler": {
+        "observed_utc": "2026-12-03T17:54:49.432653+00:00",
+        "state": "DEADLINE",
+        "exit_code": "1:0",
+        "elapsed_seconds": 0,
+        "allocated_cpus": 8,
+        "allocated_cpu_seconds": 0,
+        "total_cpu_reported": "00:00:00",
+        "memory_scope": "MaxRSS is step/task scoped and is not a simultaneous whole-job aggregate"
+      },
+      "reserved_core_hours": 7.466666666666667
+    }
+  ]
+}

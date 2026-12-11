@@ -1,0 +1,60 @@
+{
+  "bands": 197,
+  "irreducible_kpoints": 4,
+  "fermi_energy_ev": 12.5194,
+  "per_kpoint": [
+    {
+      "irreducible_k_index": 1,
+      "plane_waves": 43867,
+      "highest_computed_energy_ev": 18.8965,
+      "highest_band_minus_fermi_ev": 6.3771,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0831
+    },
+    {
+      "irreducible_k_index": 2,
+      "plane_waves": 44148,
+      "highest_computed_energy_ev": 19.2496,
+      "highest_band_minus_fermi_ev": 6.730200000000002,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0822
+    },
+    {
+      "irreducible_k_index": 3,
+      "plane_waves": 44193,
+      "highest_computed_energy_ev": 18.2799,
+      "highest_band_minus_fermi_ev": 5.760500000000002,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0
+    },
+    {
+      "irreducible_k_index": 4,
+      "plane_waves": 44155,
+      "highest_computed_energy_ev": 18.5022,
+      "highest_band_minus_fermi_ev": 5.982799999999999,
+      "last_band_printed_occupation": 0.0,
+      "max_absolute_last_three_printed_occupations": 0.0,
+      "min_printed_occupation": 0.0,
+      "max_printed_occupation": 1.0001
+    }
+  ],
+  "minimum_top_band_headroom_ev": 5.760500000000002,
+  "max_absolute_printed_last_three_occupations": 0.0,
+  "all_last_three_occupations_printed_zero": true,
+  "numerical_band_count_convergence_validated": false,
+  "limitations": [
+    "Four-decimal printed occupation zeros are not exact mathematical zeros",
+    "Marzari-Vanderbilt values here are numerical occupation outputs, not Fermi-Dirac thermal populations",
+    "Headroom is a diagnostic only; no independent nbnd refinement was run"
+  ],
+  "task": "Ag_small_far_c80_k3",
+  "input_sha256": "7f18ed991396eecfe4cf60bc12e80639cfc4eecbdf5551449f44bade9951e585",
+  "output_sha256": "b6e365e124e3667efb043cc9aeac94301a62a7e2364775d9f099ac16230baf99",
+  "script_sha256": "7cc5325b7a6d1a420fe5b99dcd5a823e54dfeae95a296e9443a05f960b63a3db"
+}

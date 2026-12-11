@@ -1,0 +1,53 @@
+{
+  "scope": "Reparse eight archived QE outputs; parser acceptance is not numerical convergence certification",
+  "checks": [
+    {
+      "task": "P14_far",
+      "accepted": true,
+      "energy_difference_ev": 0.0,
+      "max_force_difference_ev_A": 0.0
+    },
+    {
+      "task": "P14_near",
+      "accepted": true,
+      "energy_difference_ev": 0.0,
+      "max_force_difference_ev_A": 0.0
+    },
+    {
+      "task": "P15_far",
+      "accepted": true,
+      "energy_difference_ev": 0.0,
+      "max_force_difference_ev_A": 0.0
+    },
+    {
+      "task": "P15_near",
+      "accepted": true,
+      "energy_difference_ev": 0.0,
+      "max_force_difference_ev_A": 0.0
+    },
+    {
+      "task": "P16_far",
+      "accepted": true,
+      "energy_difference_ev": 0.0,
+      "max_force_difference_ev_A": 0.0
+    },
+    {
+      "task": "P16_near",
+      "accepted": true,
+      "energy_difference_ev": 0.0,
+      "max_force_difference_ev_A": 0.0
+    },
+    {
+      "task": "P17_far",
+      "accepted": true,
+      "energy_difference_ev": 0.0,
+      "max_force_difference_ev_A": 0.0
+    },
+    {
+      "task": "P17_near",
+      "accepted": true,
+      "energy_difference_ev": 0.0,
+      "max_force_difference_ev_A": 0.0
+    }
+  ]
+}

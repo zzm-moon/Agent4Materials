@@ -1,0 +1,124 @@
+{
+  "study": "20261204_dft_sop",
+  "counts": {
+    "accepted_scf": 30,
+    "accepted_defect_scf": 6,
+    "accepted_initialization": 3,
+    "rejected": 2,
+    "not_executed": 4
+  },
+  "inputs": 39,
+  "distinct_accepted_defect_geometries": 2,
+  "distinct_defect_geometry_method_combinations": 6,
+  "offline_consistency_passed": true,
+  "primary_result": {
+    "atoms": 31,
+    "host": "Ag",
+    "solute": "Au",
+    "definition": "Delta = far minus near",
+    "mlip_delta_mev": 26.2623976615828,
+    "reference_delta_mev": 52.25851491559297,
+    "reference_minus_mlip_mev": 25.99611725401017,
+    "same_order": true,
+    "maximum_reference_force_ev_per_angstrom": 0.06119610948913671
+  },
+  "refinements": [
+    {
+      "kind": "cutoff",
+      "status": "WITHIN_LOCAL_TOLERANCE",
+      "near_task": "Ag_small_near_c80_k3",
+      "far_task": "Ag_small_far_c80_k3",
+      "near_status": "ACCEPTED_SCF",
+      "far_status": "ACCEPTED_SCF",
+      "far_scheduler_state": null,
+      "paired_change_mev": -0.11809743591584265,
+      "near_only_total_energy_change_mev": -324.81660321354866,
+      "near_only_change_is_pair_error_bound": false,
+      "tolerance_mev": 2.0
+    },
+    {
+      "kind": "kmesh",
+      "status": "INCOMPLETE_PAIR",
+      "near_task": "Ag_small_near_c60_k4",
+      "far_task": "Ag_small_far_c60_k4",
+      "near_status": "ACCEPTED_SCF",
+      "far_status": "NOT_EXECUTED",
+      "far_scheduler_state": "DEADLINE",
+      "paired_change_mev": null,
+      "near_only_total_energy_change_mev": -117.4352272064425,
+      "near_only_change_is_pair_error_bound": false,
+      "tolerance_mev": 2.0
+    },
+    {
+      "kind": "smearing",
+      "status": "INCOMPLETE_PAIR",
+      "near_task": "Ag_small_near_c60_k3_sigma01",
+      "far_task": "Ag_small_far_c60_k3_sigma01",
+      "near_status": "ACCEPTED_SCF",
+      "far_status": "NOT_EXECUTED",
+      "far_scheduler_state": "DEADLINE",
+      "paired_change_mev": null,
+      "near_only_total_energy_change_mev": 33.015438908478245,
+      "near_only_change_is_pair_error_bound": false,
+      "tolerance_mev": 2.0
+    }
+  ],
+  "resources": {
+    "submissions": 12,
+    "submission_limit": 12,
+    "reserved_logical_cpu_hours": 47.53333333333333,
+    "reservation_limit_cpu_hours": 48,
+    "allocated_elapsed_logical_cpu_hours": 18.26222222222222,
+    "all_jobs_terminal": true,
+    "automatic_retries": 0,
+    "scope": "Allocated logical CPUs times scheduler elapsed, not effective CPU utilization; queued-only jobs can have zero allocated runtime"
+  },
+  "scientific_status": "Independent fixed-geometry paired reference obtained; full numerical and physical validation remain open",
+  "fully_converged_reference": false,
+  "dft_relaxed_binding_energy": false,
+  "original_107_atom_target_validated": false,
+  "checkpoint_method_matched": false,
+  "new_material_or_dynamics_automatically_authorized": false,
+  "evidence_sha256": {
+    "ag_cutoff_sensitivity.json": "5cd9c42e30c2b3e5de37ff3289d68cba7ba568eb7d6cc417a0f72a03526bcfc8",
+    "ag_pair_c60_k3.json": "a9ae8e0eca3799df2118e1b2437586bcdf908c8f56b7f1a0281eb06afac031ac",
+    "ag_pair_c80_k3.json": "31b406477a393bcf98d69d56613b5978ba8e05530c9897f4e1ce2587c3f68200",
+    "completed_summary.json": "08e9b94b69ec87b82b87aca6baad963311ccd4da13ea6db279502b180463ef0e",
+    "input_manifest.json": "1d28d0b57e20f169e9e732a5832b06490f55a7addcc56c88071405c977fbb304",
+    "protocol.json": "9db649b9e2f6ac19fbfe8dca767838ffb5417c6e0186e9221c970d0e0e12f962",
+    "source_audit.json": "0580c0a95d5de16e457887c2d8f686517b561527f76ff161c9cab627173b7731"
+  },
+  "next_minimal_work": [
+    {
+      "priority": 1,
+      "action": "Obtain the two missing far-side single points from the unchanged frozen D13 inputs",
+      "max_submissions": 1,
+      "mpi_ranks": 8,
+      "conservative_logical_cpus": 16,
+      "memory_gib": 64,
+      "walltime_seconds": 1680,
+      "per_call_outer_seconds": [
+        900,
+        700
+      ],
+      "automatic_retries": 0,
+      "reserved_core_hours": 7.466666666666667,
+      "status": "PROPOSED_NOT_SUBMITTED",
+      "prerequisite": "A new explicit resource budget and a freshly checked queue/time window; verify input hashes before reuse",
+      "stop_rule": "No result or failed threshold remains a failure; do not extend this budget or relax thresholds automatically"
+    },
+    {
+      "priority": 2,
+      "action": "Recompute paired k-mesh and smearing sensitivity offline; do not substitute one-sided absolute energy shifts",
+      "new_dft_calls": 0,
+      "condition": "Both matching far-side outputs pass the strict parser and identity checks"
+    },
+    {
+      "priority": 3,
+      "action": "Only after reference-method and numerical review, design bounded DFT geometry relaxation or another numerical refinement",
+      "status": "NOT_BUDGETED_NOT_AUTHORIZED",
+      "condition": "Choose based on actual paired results and residual forces, not desired sign"
+    }
+  ],
+  "script_sha256": "47c282ec5bfcc704acc308a356bf433c31993dbf348128b2c19acd76f036a83a"
+}

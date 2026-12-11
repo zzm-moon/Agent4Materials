@@ -1,0 +1,86 @@
+{
+  "scope": "Selected numerical export from locally verified original QE outputs. Complete original outputs and scheduler receipts remain in private local archives. Public data replay does not independently validate those private originals.",
+  "input_files": {
+    "inputs/P14/near/pw.in": "bd2a9483968905012aa77bd34a64638f5a7e975690c13a123f39920a0671fae0",
+    "inputs/P14/far/pw.in": "fa44e29b8a924839a880e038da368295af1e5616dd7733d3e5f4784782e307da",
+    "inputs/P15/near/pw.in": "9dbc40cda993af2fb41b3130b4d38bd59e6487d0bb269c8e429c351e8e2e2d63",
+    "inputs/P15/far/pw.in": "233acbc9ee03d3ee6d2eca3ca831df37351ed625a2404d109747e44bd69a793b",
+    "inputs/P16/near/pw.in": "11832ed513171807425389b922f8e0969ef78ac2f5647bbd6f777449fb7965db",
+    "inputs/P16/far/pw.in": "a846f3efab937e66c1338171acc37b44e2c9db815bc92c6652fcb9c6de18d447",
+    "inputs/P17/near/pw.in": "95c48385ada67db611735de98b43fbd90aad39bfe325a78cf024ca5761958d32",
+    "inputs/P17/far/pw.in": "82e4c984f96809879c0ce7fa0db890ab40eb594e7cff4123e1ead16da5002732"
+  },
+  "output_sha256": {
+    "P14_near": "265a6fddaa49bb366c5774d9422e2957c6e2bdc74ddad2f3baae081d751d3de0",
+    "P14_far": "6dbd428715c2532db34b500d8683dd8a2f88660e8baecdfdf85a76ecde5d8a9e",
+    "P15_near": "39f8a041848e9d3d7b55f462bb65d65bae6fd12c2c19ca1a924ae7b364d52924",
+    "P15_far": "165a78a5b0252e9eee8b308621b720e243867901d838ed594af119238e4720ee",
+    "P16_near": "a245375f4d07ab6dd080eb4f4a7b0c3461d628ecef748d93d9e85c44ae7a5d33",
+    "P16_far": "8e4944782a5950efa7b5392f317512b1b4cb9cdad7bc594cd409cc0f33f3c99c",
+    "P17_near": "d3bc13531cbd92dc8c4d6153de9c6eb88b75e515910d5c16d719eb5aaa362451",
+    "P17_far": "8ca1e92e701dc58b61dd0cad5a7987a57a5db0c411cf68fec4bee870a78d2d5c"
+  },
+  "archives": {
+    "P14": {
+      "file_count": 20,
+      "bytes": 4411961,
+      "all_hashes_match": true,
+      "archive_sha256": "05ad45d28186b22d6f9f10d6d24397b2d59625a11255fc20f24a5f40e92022a3"
+    },
+    "P15": {
+      "file_count": 21,
+      "bytes": 4488257,
+      "all_hashes_match": true,
+      "archive_sha256": "4eb567b7aa0961a62ae285140486e9c9a193faf6b90f0c746a205d2d0551b2b8"
+    },
+    "P16": {
+      "file_count": 21,
+      "bytes": 4412367,
+      "all_hashes_match": true,
+      "archive_sha256": "63fbd0b06d7dd1ce87778485993dffa11dc2a35a18462fb885f6b5359bd66aad"
+    },
+    "P17": {
+      "file_count": 21,
+      "bytes": 4488257,
+      "all_hashes_match": true,
+      "archive_sha256": "3a67dff062e0feeabd32b5b172a10c6a3f182af5c38ecde747f0945639b493d2"
+    }
+  },
+  "pseudopotentials": {
+    "Ag": {
+      "file": "Ag.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "sha256": "1bf3b9d1ea5c878ed41c5a948ea6da200a6ff61a56263c459cc089c702bb02cb",
+      "header": {
+        "element": "Ag",
+        "pseudo_type": "PAW",
+        "relativistic": "scalar",
+        "has_so": "false",
+        "functional": " SLA  PW   PBX  PBC",
+        "z_valence": "1.100000000000e1",
+        "wfc_cutoff": "4.513392746417e1",
+        "rho_cutoff": "1.805357098567e2",
+        "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.2.2",
+        "date": " 2May2018"
+      }
+    },
+    "Au": {
+      "file": "Au.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "sha256": "66d989cca647c024b22c317231b68409c86a00568ea7c84ca96e170f6c0f0294",
+      "header": {
+        "element": "Au",
+        "pseudo_type": "PAW",
+        "relativistic": "scalar",
+        "has_so": "false",
+        "functional": " SLA  PW   PBX  PBC",
+        "z_valence": "1.100000000000e1",
+        "wfc_cutoff": "4.098945623105e1",
+        "rho_cutoff": "3.636949496594e2",
+        "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+        "date": " 6Sep2018"
+      }
+    }
+  },
+  "qe_binary_sha256": "1c84b196905ec77ff804fd83ddc83bdbd5ee5a59a9c0f47b2c1a947bb458f400",
+  "local_analysis_script_sha256": "bf6b6d151007749218b25561e6c46476abfa17c189a02718d0b9f04eb5c954c6",
+  "parser_sha256": "1ba9fb7b57aa865458a787031a86aa1ac6d33c2662c50b90aa6ed7bc6d43dcc5"
+}

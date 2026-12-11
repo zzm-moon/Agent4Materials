@@ -1,0 +1,729 @@
+{
+  "schema_version": 1,
+  "status": "PASS_SELECTED_CLAIMS",
+  "scope": "Frozen D14 launch audit, historical SCF reparse, baseline test receipt, Cu retained failure, and unexecuted MPI plan; selected current report spans only; v2 current 225-test receipt distinct from retained 181-test historical baseline",
+  "check_count": 79,
+  "failed_count": 0,
+  "checks": [
+    {
+      "id": "source:failure",
+      "passed": true
+    },
+    {
+      "id": "source:history",
+      "passed": true
+    },
+    {
+      "id": "source:tests",
+      "passed": true
+    },
+    {
+      "id": "source:plan",
+      "passed": true
+    },
+    {
+      "id": "source:cu",
+      "passed": true
+    },
+    {
+      "id": "source:current_tests",
+      "passed": true
+    },
+    {
+      "id": "fact:new_scf",
+      "passed": true,
+      "source": "failure",
+      "pointer": "/receipt_summary/accepted_scf_record_count",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "id": "fact:root_cause",
+      "passed": true,
+      "source": "failure",
+      "pointer": "/launch_diagnosis/root_cause",
+      "actual": "NOT_PROVEN",
+      "expected": "NOT_PROVEN"
+    },
+    {
+      "id": "fact:banner",
+      "passed": true,
+      "source": "failure",
+      "pointer": "/launch_diagnosis/qe_banner_observed",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "id": "fact:scientific_status",
+      "passed": true,
+      "source": "failure",
+      "pointer": "/receipt_summary/scientific_status",
+      "actual": "REJECTED_OR_NOT_EXECUTED",
+      "expected": "REJECTED_OR_NOT_EXECUTED"
+    },
+    {
+      "id": "fact:k_grid",
+      "passed": true,
+      "source": "failure",
+      "pointer": "/pair_sensitivities_mev/k_grid",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "id": "fact:smearing",
+      "passed": true,
+      "source": "failure",
+      "pointer": "/pair_sensitivities_mev/smearing",
+      "actual": null,
+      "expected": null
+    },
+    {
+      "id": "fact:history_scf",
+      "passed": true,
+      "source": "history",
+      "pointer": "/counts/accepted_scf",
+      "actual": 30,
+      "expected": 30
+    },
+    {
+      "id": "fact:history_defect",
+      "passed": true,
+      "source": "history",
+      "pointer": "/counts/accepted_defect_scf",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "id": "fact:frozen_inputs",
+      "passed": true,
+      "source": "history",
+      "pointer": "/frozen_inputs_checked",
+      "actual": 39,
+      "expected": 39
+    },
+    {
+      "id": "fact:accuracy",
+      "passed": true,
+      "source": "history",
+      "pointer": "/scientific_accuracy_accepted",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "id": "fact:converged",
+      "passed": true,
+      "source": "history",
+      "pointer": "/fully_converged_reference",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "id": "fact:reparse",
+      "passed": true,
+      "source": "failure",
+      "pointer": "/historical_scf_reparse/accepted_again",
+      "actual": 30,
+      "expected": 30
+    },
+    {
+      "id": "fact:equal_energies",
+      "passed": true,
+      "source": "failure",
+      "pointer": "/historical_scf_reparse/energies_equal",
+      "actual": 30,
+      "expected": 30
+    },
+    {
+      "id": "fact:baseline_tests",
+      "passed": true,
+      "source": "tests",
+      "pointer": "/test_count",
+      "actual": 181,
+      "expected": 181
+    },
+    {
+      "id": "fact:tests_passed",
+      "passed": true,
+      "source": "tests",
+      "pointer": "/passed",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "id": "fact:plan_status",
+      "passed": true,
+      "source": "plan",
+      "pointer": "/status",
+      "actual": "NOT_AUTHORIZED_NOT_SUBMITTED_NOT_EXECUTED",
+      "expected": "NOT_AUTHORIZED_NOT_SUBMITTED_NOT_EXECUTED"
+    },
+    {
+      "id": "fact:authorized",
+      "passed": true,
+      "source": "plan",
+      "pointer": "/execution_authorized",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "id": "fact:plan_memory",
+      "passed": true,
+      "source": "plan",
+      "pointer": "/memory_gib",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "id": "fact:plan_walltime",
+      "passed": true,
+      "source": "plan",
+      "pointer": "/walltime_seconds",
+      "actual": 300,
+      "expected": 300
+    },
+    {
+      "id": "fact:plan_retries",
+      "passed": true,
+      "source": "plan",
+      "pointer": "/automatic_retries",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "id": "fact:cu_strict",
+      "passed": true,
+      "source": "cu",
+      "pointer": "/strict_array_comparison_pass",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "id": "fact:cu_total",
+      "passed": true,
+      "source": "cu",
+      "pointer": "/strict_array_total",
+      "actual": 104,
+      "expected": 104
+    },
+    {
+      "id": "fact:current_test_count",
+      "passed": true,
+      "source": "current_tests",
+      "pointer": "/test_count",
+      "actual": 225,
+      "expected": 225
+    },
+    {
+      "id": "scope:repo_latest",
+      "passed": true,
+      "start_line": 5,
+      "end_line": 14
+    },
+    {
+      "id": "text:repo_latest:new_dft_zero",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "new_scf",
+      "expected": 0,
+      "observed": [
+        "0"
+      ],
+      "lines": [
+        7
+      ]
+    },
+    {
+      "id": "text:repo_latest:baseline_test_count",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "baseline_tests",
+      "expected": 181,
+      "observed": [
+        "181"
+      ],
+      "lines": [
+        7
+      ]
+    },
+    {
+      "id": "text:repo_latest:historical_scf_count",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "history_scf",
+      "expected": 30,
+      "observed": [
+        "30"
+      ],
+      "lines": [
+        7
+      ]
+    },
+    {
+      "id": "text:repo_latest:root_unproven",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        7
+      ]
+    },
+    {
+      "id": "text:repo_latest:missing_far",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        7
+      ]
+    },
+    {
+      "id": "text:repo_latest:authorization",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        7
+      ]
+    },
+    {
+      "id": "text:repo_latest:overclaim_mpi",
+      "passed": true,
+      "kind": "review_literal",
+      "review_required": false,
+      "lines": []
+    },
+    {
+      "id": "text:repo_latest:overclaim_pair",
+      "passed": true,
+      "kind": "review_literal",
+      "review_required": false,
+      "lines": []
+    },
+    {
+      "id": "text:repo_latest:current_test_numerator",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "current_test_count",
+      "expected": 225,
+      "observed": [
+        "225"
+      ],
+      "lines": [
+        10
+      ]
+    },
+    {
+      "id": "text:repo_latest:current_test_denominator",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "current_test_count",
+      "expected": 225,
+      "observed": [
+        "225"
+      ],
+      "lines": [
+        10
+      ]
+    },
+    {
+      "id": "scope:launch_report",
+      "passed": true,
+      "start_line": 1,
+      "end_line": 45
+    },
+    {
+      "id": "text:launch_report:new_dft_zero",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "new_scf",
+      "expected": 0,
+      "observed": [
+        "0"
+      ],
+      "lines": [
+        3
+      ]
+    },
+    {
+      "id": "text:launch_report:baseline_test_count",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "baseline_tests",
+      "expected": 181,
+      "observed": [
+        "181"
+      ],
+      "lines": [
+        19
+      ]
+    },
+    {
+      "id": "text:launch_report:historical_scf_count",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "history_scf",
+      "expected": 30,
+      "observed": [
+        "30"
+      ],
+      "lines": [
+        18
+      ]
+    },
+    {
+      "id": "text:launch_report:frozen",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "frozen_inputs",
+      "expected": 39,
+      "observed": [
+        "39"
+      ],
+      "lines": [
+        20
+      ]
+    },
+    {
+      "id": "text:launch_report:root_unproven",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        3
+      ]
+    },
+    {
+      "id": "text:launch_report:accuracy_boundary",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        20
+      ]
+    },
+    {
+      "id": "text:launch_report:no_compile",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        32
+      ]
+    },
+    {
+      "id": "text:launch_report:cu_failure",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        28
+      ]
+    },
+    {
+      "id": "text:launch_report:missing_far",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        28
+      ]
+    },
+    {
+      "id": "text:launch_report:d14_budget",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        9
+      ]
+    },
+    {
+      "id": "text:launch_report:overclaim_mpi",
+      "passed": true,
+      "kind": "review_literal",
+      "review_required": false,
+      "lines": []
+    },
+    {
+      "id": "text:launch_report:overclaim_pair",
+      "passed": true,
+      "kind": "review_literal",
+      "review_required": false,
+      "lines": []
+    },
+    {
+      "id": "text:launch_report:current_test_numerator",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "current_test_count",
+      "expected": 225,
+      "observed": [
+        "225"
+      ],
+      "lines": [
+        44
+      ]
+    },
+    {
+      "id": "text:launch_report:current_test_denominator",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "current_test_count",
+      "expected": 225,
+      "observed": [
+        "225"
+      ],
+      "lines": [
+        44
+      ]
+    },
+    {
+      "id": "scope:dft_latest",
+      "passed": true,
+      "start_line": 76,
+      "end_line": 81
+    },
+    {
+      "id": "text:dft_latest:new_dft_zero",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "new_scf",
+      "expected": 0,
+      "observed": [
+        "0"
+      ],
+      "lines": [
+        78
+      ]
+    },
+    {
+      "id": "text:dft_latest:not_repaired",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        78
+      ]
+    },
+    {
+      "id": "text:dft_latest:no_compile",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        80
+      ]
+    },
+    {
+      "id": "text:dft_latest:overclaim_mpi",
+      "passed": true,
+      "kind": "review_literal",
+      "review_required": false,
+      "lines": []
+    },
+    {
+      "id": "text:dft_latest:overclaim_pair",
+      "passed": true,
+      "kind": "review_literal",
+      "review_required": false,
+      "lines": []
+    },
+    {
+      "id": "scope:plan",
+      "passed": true,
+      "start_line": 1,
+      "end_line": 25
+    },
+    {
+      "id": "text:plan:not_authorized",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "id": "text:plan:memory",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "plan_memory",
+      "expected": 4,
+      "observed": [
+        "4"
+      ],
+      "lines": [
+        9
+      ]
+    },
+    {
+      "id": "text:plan:walltime",
+      "passed": true,
+      "kind": "integer_matches_fact",
+      "fact": "plan_walltime",
+      "expected": 300,
+      "observed": [
+        "300"
+      ],
+      "lines": [
+        10
+      ]
+    },
+    {
+      "id": "text:plan:no_qe_authority",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        24
+      ]
+    },
+    {
+      "id": "text:plan:not_submitted",
+      "passed": true,
+      "kind": "required_literal",
+      "review_required": false,
+      "lines": [
+        14
+      ]
+    },
+    {
+      "id": "text:plan:overclaim_mpi",
+      "passed": true,
+      "kind": "review_literal",
+      "review_required": false,
+      "lines": []
+    },
+    {
+      "id": "text:plan:overclaim_pair",
+      "passed": true,
+      "kind": "review_literal",
+      "review_required": false,
+      "lines": []
+    },
+    {
+      "id": "snapshot_stable:repository:experiments/20261211_launch_audit/failure_audit.json",
+      "passed": true
+    },
+    {
+      "id": "snapshot_stable:repository:experiments/20261211_launch_audit/historical_public_audit.json",
+      "passed": true
+    },
+    {
+      "id": "snapshot_stable:repository:experiments/20261211_launch_audit/offline_test_summary.json",
+      "passed": true
+    },
+    {
+      "id": "snapshot_stable:repository:experiments/20261211_launch_audit/next_mpi_probe_plan.json",
+      "passed": true
+    },
+    {
+      "id": "snapshot_stable:repository:cu-mlip/results_20261202/summary.json",
+      "passed": true
+    },
+    {
+      "id": "snapshot_stable:repository:experiments/20261211_launch_audit/offline_test_summary_v2.json",
+      "passed": true
+    },
+    {
+      "id": "snapshot_stable:repository:README.md",
+      "passed": true
+    },
+    {
+      "id": "snapshot_stable:repository:experiments/20261211_launch_audit/README.md",
+      "passed": true
+    },
+    {
+      "id": "snapshot_stable:repository:dft-reference/README.md",
+      "passed": true
+    },
+    {
+      "id": "snapshot_stable:repository:experiments/20261211_launch_audit/next_mpi_probe_plan.md",
+      "passed": true
+    }
+  ],
+  "files": [
+    {
+      "id": "failure",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/failure_audit.json",
+      "bytes": 3723,
+      "sha256": "101278661f9d6f9687f731bfdc819fd944d44e7128763d745dd6899092181b4f"
+    },
+    {
+      "id": "history",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/historical_public_audit.json",
+      "bytes": 1818,
+      "sha256": "4506c4ba5531a3be2ecab506c82bd035e6cb0dff1483ffc9ab9e2f64620792bf"
+    },
+    {
+      "id": "tests",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/offline_test_summary.json",
+      "bytes": 544,
+      "sha256": "233da6c15ac2e287ebf34963c386299b2a67f56077e1765c32864f11e87b0cb1"
+    },
+    {
+      "id": "plan",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/next_mpi_probe_plan.json",
+      "bytes": 1616,
+      "sha256": "5d11e7fbd0bac36c06e60b18a765524805a6a63bee2576b92f61ec90367df56f"
+    },
+    {
+      "id": "cu",
+      "root": "repository",
+      "path": "cu-mlip/results_20261202/summary.json",
+      "bytes": 4204,
+      "sha256": "6424b6c58182d944fcf08be83c2f05a274ea35e967a0805d5173ff532088375f"
+    },
+    {
+      "id": "current_tests",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/offline_test_summary_v2.json",
+      "bytes": 655,
+      "sha256": "28add311bbf885f08903e0e8ef1c1004c9c364b071196272f0ad678816b2a62a"
+    },
+    {
+      "id": "repo_latest",
+      "root": "repository",
+      "path": "README.md",
+      "bytes": 6248,
+      "sha256": "29e85759d7edc74a13c71ef77fc214ce1e367c0564d2992234b529382ef26830"
+    },
+    {
+      "id": "launch_report",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/README.md",
+      "bytes": 3302,
+      "sha256": "222d2c26d794c957be64811aaaa34b31002fd469d4f8c64124f2be581812db6f"
+    },
+    {
+      "id": "dft_latest",
+      "root": "repository",
+      "path": "dft-reference/README.md",
+      "bytes": 7497,
+      "sha256": "3f15f35d5c455ffa881737f93e345141b84cdf4dcce861948de6fa11ed34da3c"
+    },
+    {
+      "id": "plan",
+      "root": "repository",
+      "path": "experiments/20261211_launch_audit/next_mpi_probe_plan.md",
+      "bytes": 2069,
+      "sha256": "7f5b256ccac04b32b41a879eeb083bb7e37c0a8ac5830680fe3cae9e2bbd40a0"
+    }
+  ],
+  "manifest_sha256": "66aa240d46f092ab7dcd617032ae3c63c5c00385d64e2d2f4f365dac6a64d760",
+  "scientific_accuracy_accepted": false,
+  "new_computations": 0,
+  "limitations": [
+    "Only configured facts and text spans are checked; arbitrary prose may escape rules.",
+    "Review phrases are conservative flags, not semantic judgments; quotes can be flagged.",
+    "Historical reports outside selected spans are not silently promoted to current evidence.",
+    "Hashes identify this local snapshot, not independent provenance authentication.",
+    "Passing software checks cannot repair MPI or validate model accuracy."
+  ],
+  "audit_script_sha256": "7dd020a2a16e19438df546e4a4d11015478640ec29aee3e1ab2fa7143c5297d5",
+  "manifest_file_sha256": "f7e3822ab7d3cc7e4709e9fae9b7bd4f4c9315f57e0dd2972773f8537d1a9c66"
+}

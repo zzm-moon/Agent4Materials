@@ -1,0 +1,25 @@
+{
+  "test_count": 225,
+  "passed": true,
+  "baseline_test_count": 181,
+  "added_report_consistency_test_count": 44,
+  "test_runner_elapsed_seconds": 1.535,
+  "timeout_seconds": 180,
+  "automatic_retries": 0,
+  "verified_utc": "2026-12-11T11:20:21.056283+00:00",
+  "log_sha256": "51b8a893a51506904f444bdc1ccbd6bdc687e2d1360bfd6a8e0b7e320468fea7",
+  "command": [
+    "python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "dft-reference",
+    "-p",
+    "test_*.py"
+  ],
+  "scope": "Local offline software tests only; no new DFT, MPI execution or accuracy acceptance.",
+  "new_computations": 0,
+  "scientific_accuracy_accepted": false
+}

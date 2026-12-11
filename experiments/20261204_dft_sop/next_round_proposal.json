@@ -1,0 +1,56 @@
+{
+  "status": "PROPOSAL_NOT_SUBMITTED_REQUIRES_NEW_BUDGET",
+  "purpose": "Complete only the two missing far members so the existing near k-mesh and smearing single points can form matched contrasts",
+  "authorization": "This proposal is not permission to exceed the exhausted current-session submission budget",
+  "prerequisites": [
+    "Fresh authorization for one submission and the stated logical-CPU reservation",
+    "Read-only queue and site allocation check; freeze an achievable completion window in an explicit timezone",
+    "Verify source input, code, binary and pseudopotential hashes; use a new isolated request/output directory",
+    "Do not overwrite D13 or reinterpret its DEADLINE state as completed"
+  ],
+  "budget": {
+    "maximum_submissions": 1,
+    "mpi_ranks": 8,
+    "logical_cpus_reserved": 16,
+    "memory_gib": 64,
+    "gpus": 0,
+    "slurm_walltime_seconds": 1680,
+    "maximum_external_call_seconds": [900, 700],
+    "in_job_startup_and_cleanup_allowance_seconds": 80,
+    "reserved_logical_cpu_hours": 7.466666666666667,
+    "automatic_retries": 0,
+    "queue_budget_seconds": null,
+    "completion_deadline": null,
+    "collection_allowance_seconds": null,
+    "unset_fields_are_blocking": true
+  },
+  "tasks": [
+    {
+      "frozen_task": "Ag_small_far_c60_k4",
+      "input": "reference_inputs/D13/Ag_small_far_c60_k4/pw.in",
+      "sha256": "e7697a45d15b3e0144a7b987d77296a3799163479872ae3dfd38d17dcc00b6fa",
+      "external_timeout_seconds": 900,
+      "matching_near_task": "Ag_small_near_c60_k4"
+    },
+    {
+      "frozen_task": "Ag_small_far_c60_k3_sigma01",
+      "input": "reference_inputs/D13/Ag_small_far_c60_k3_sigma01/pw.in",
+      "sha256": "116636a5ff01f262a778d197603e1a4da2f4d78533a6646ea378588144b930db",
+      "external_timeout_seconds": 700,
+      "matching_near_task": "Ag_small_near_c60_k3_sigma01"
+    }
+  ],
+  "stop_conditions": [
+    "No allocation inside the frozen queue/completion window: record NOT_EXECUTED, do not resubmit",
+    "Any required hash or scientific input mismatch: stop before evaluation",
+    "Any invalid or timed-out first SCF: do not execute a dependent follow-up",
+    "No relaxation of SCF or property thresholds to force a pass",
+    "Finish with complete evidence or an explicit missing pair; do not fill absent energies with zero"
+  ],
+  "after_execution": "Compare both complete contrasts under the frozen protocol; only then decide whether additional numerical checks or independent ionic relaxation are justified",
+  "limitations": [
+    "Runtime is a bounded trial, not a completion guarantee",
+    "More k points and reduced smearing can couple; two separate sensitivities do not establish a joint zero-smearing limit",
+    "A passed numerical comparison does not resolve checkpoint identity, geometry, finite-size or method error"
+  ]
+}

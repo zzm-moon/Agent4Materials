@@ -1,0 +1,44 @@
+{
+  "frozen_before_large_cell_results_beijing": "2026-12-04T00:26:00+08:00",
+  "question": "Does the single public MLIP near/far solute-vacancy energy ordering agree with an independent explicitly defined reference on the same exported geometries?",
+  "observable": "Delta E = E_far - E_near, positive means lower near energy for this finite periodic pair",
+  "energy_comparison": "Compare within-method differences; never subtract absolute MLIP and pseudopotential DFT energies",
+  "baseline": {
+    "code": "Quantum ESPRESSO 7.3.1",
+    "xc": "PBE",
+    "dispersion": "D3 zero damping, version 3, two-body only",
+    "pseudopotentials": "PSlibrary 1.0.0 PAW, scalar relativistic, 11 valence electrons per Ag/Au atom",
+    "spin": "nspin=1, no SOC",
+    "ecutwfc_ry": 60,
+    "ecutrho_ry": 480,
+    "defect_k_mesh": [2, 2, 2, 0, 0, 0],
+    "smearing": "Marzari-Vanderbilt",
+    "degauss_ry": 0.02,
+    "conv_thr_ry": 1e-8,
+    "geometry": "107 atoms in a fixed MLIP-relaxed defective 108-site parent supercell"
+  },
+  "acceptance": {
+    "scf": "Exit 0, one PWSCF banner, JOB DONE, expected atom count, one final energy, one convergence statement, one complete ordered total-force block, final SCF accuracy <= 1e-8 Ry",
+    "pair": "Both SCFs accepted, matched binary/pseudopotentials, composition, cell, full k grid and offsets, method, basis, smearing, spin and energy convention; distinct geometries",
+    "numerical_property_target_mev": 2.0,
+    "numerical_property_rule": "Near/far difference must be stable within 2 meV under both cutoff and k-mesh refinement; smearing must be tested separately. A single SCF or primitive-cell sensitivity study does not meet this target.",
+    "force_diagnostic_ev_per_angstrom": 0.05,
+    "force_diagnostic_rule": "Report max force at the MLIP geometry. Above 0.05 eV/angstrom is a relaxation-transfer warning, not grounds to erase an otherwise valid single point or claim a DFT-relaxed result.",
+    "method_identity": "Independent reference only. Original MLIP checkpoint and original VASP/POTCAR/D3 pairing are not established."
+  },
+  "budgets": {
+    "minimum_hours": 3,
+    "maximum_hours": 5,
+    "max_submissions": 12,
+    "max_concurrent": 2,
+    "max_cpus_each": 16,
+    "max_memory_gib_each": 64,
+    "max_walltime_seconds_each": 1800,
+    "max_requested_core_hours": 48,
+    "automatic_retries": 0,
+    "gpus": 0
+  },
+  "promotion": "Use pilot elapsed time, SCF residual trend, estimated RAM and remaining session budget to decide whether to attempt a matching partner; do not change cutoffs or meshes just to get the preferred sign.",
+  "retained_failures": ["D01 batch environment startup", "D02 verbose component-force parsing false negative", "D04 optional external timer unavailable on allocated node"],
+  "excluded_claims": ["Full DP-GEN reproduction", "DFT-relaxed binding energy", "Infinite-separation binding energy", "Experimental validation", "Model retraining", "Autonomous material-stage promotion"]
+}

@@ -1,0 +1,147 @@
+{
+  "status": "COMPLETE_2X2_LOCAL_SENSITIVITY",
+  "edges": [
+    {
+      "from": "P14",
+      "to": "P15",
+      "label": "k mesh at sigma=0.02 Ry",
+      "energy_change_ev": {
+        "deltaF_ev": 0.0005715751904062927,
+        "deltaE_ev": 0.01197681954363361,
+        "delta_minus_TS_ev": -0.011405108317280942
+      },
+      "forces": {
+        "near": {
+          "max_abs_component_ev_A": 0.012850631772671222,
+          "rms_component_ev_A": 0.0048292320631637626,
+          "max_vector_norm_ev_A": 0.015851894744497417,
+          "largest_change_atom_1based": 6,
+          "largest_change_component": "x",
+          "below_005_reference": false
+        },
+        "far": {
+          "max_abs_component_ev_A": 0.006505919977104752,
+          "rms_component_ev_A": 0.0033219341484086707,
+          "max_vector_norm_ev_A": 0.009200760267335595,
+          "largest_change_atom_1based": 7,
+          "largest_change_component": "x",
+          "below_005_reference": false
+        }
+      },
+      "below_2meV_reference": true
+    },
+    {
+      "from": "P16",
+      "to": "P17",
+      "label": "k mesh at sigma=0.01 Ry",
+      "energy_change_ev": {
+        "deltaF_ev": 0.005022677680244669,
+        "deltaE_ev": 0.008652948716189712,
+        "delta_minus_TS_ev": -0.003630407096008495
+      },
+      "forces": {
+        "near": {
+          "max_abs_component_ev_A": 0.018518886270586624,
+          "rms_component_ev_A": 0.007599601060468796,
+          "max_vector_norm_ev_A": 0.01901196405063486,
+          "largest_change_atom_1based": 6,
+          "largest_change_component": "x",
+          "below_005_reference": false
+        },
+        "far": {
+          "max_abs_component_ev_A": 0.013395448577582894,
+          "rms_component_ev_A": 0.0068880546822864385,
+          "max_vector_norm_ev_A": 0.018944025052489114,
+          "largest_change_atom_1based": 1,
+          "largest_change_component": "y",
+          "below_005_reference": false
+        }
+      },
+      "below_2meV_reference": false
+    },
+    {
+      "from": "P14",
+      "to": "P16",
+      "label": "smearing at k=3",
+      "energy_change_ev": {
+        "deltaF_ev": -0.0004899410123471171,
+        "deltaE_ev": -0.0074318377883173525,
+        "delta_minus_TS_ev": 0.0069418967452140115
+      },
+      "forces": {
+        "near": {
+          "max_abs_component_ev_A": 0.013978317712427047,
+          "rms_component_ev_A": 0.0055770196084392555,
+          "max_vector_norm_ev_A": 0.01486217833090041,
+          "largest_change_atom_1based": 5,
+          "largest_change_component": "z",
+          "below_005_reference": false
+        },
+        "far": {
+          "max_abs_component_ev_A": 0.010201881076965675,
+          "rms_component_ev_A": 0.005512847842658592,
+          "max_vector_norm_ev_A": 0.014427638580762294,
+          "largest_change_atom_1based": 1,
+          "largest_change_component": "y",
+          "below_005_reference": false
+        }
+      },
+      "below_2meV_reference": true
+    },
+    {
+      "from": "P15",
+      "to": "P17",
+      "label": "smearing at k=4",
+      "energy_change_ev": {
+        "deltaF_ev": 0.00396116147749126,
+        "deltaE_ev": -0.01075570861576125,
+        "delta_minus_TS_ev": 0.014716597966486458
+      },
+      "forces": {
+        "near": {
+          "max_abs_component_ev_A": 0.009216891374456653,
+          "rms_component_ev_A": 0.0033555796639327595,
+          "max_vector_norm_ev_A": 0.011900556544009904,
+          "largest_change_atom_1based": 20,
+          "largest_change_component": "y",
+          "below_005_reference": false
+        },
+        "far": {
+          "max_abs_component_ev_A": 0.008105146275618487,
+          "rms_component_ev_A": 0.004314005941007805,
+          "max_vector_norm_ev_A": 0.011462407787997444,
+          "largest_change_atom_1based": 7,
+          "largest_change_component": "x",
+          "below_005_reference": false
+        }
+      },
+      "below_2meV_reference": false
+    }
+  ],
+  "interaction_definition": "P17-P16-P15+P14; algebraic interaction, not a statistical significance test",
+  "interaction_ev": {
+    "deltaF_ev": 0.004451102489838377,
+    "deltaE_ev": -0.0033238708274438977,
+    "delta_minus_TS_ev": 0.007774701221272447
+  },
+  "force_interaction": {
+    "near": {
+      "max_abs_component_ev_A": 0.015437675987405175,
+      "rms_component_ev_A": 0.0060806180739358656
+    },
+    "far": {
+      "max_abs_component_ev_A": 0.012736217672536396,
+      "rms_component_ev_A": 0.006846108571651271
+    }
+  },
+  "all_edges_below_energy_reference": false,
+  "all_edges_below_force_reference": false,
+  "threshold_scope": "P15/P16/P17 baseline comparisons retain their original predeclared targets. Additional factorial edges use those same values as descriptive references, not new retrospectively declared acceptance tests.",
+  "limitations": [
+    "Two meshes and two widths do not establish a converged limit.",
+    "Two fixed geometries, not eight independent material samples.",
+    "MPI ranks differ between k3 and k4; numerical attribution is not uniquely isolated.",
+    "No geometry reoptimization at changed mesh or smearing.",
+    "Finite periodic cell, fixed functional and pseudopotentials; no global MLIP accuracy certification."
+  ]
+}

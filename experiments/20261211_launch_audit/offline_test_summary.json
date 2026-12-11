@@ -1,0 +1,22 @@
+{
+  "test_count": 181,
+  "passed": true,
+  "test_runner_elapsed_seconds": 1.395,
+  "timeout_seconds": 180,
+  "automatic_retries": 0,
+  "verified_utc": "2026-12-11T09:57:47.012560+00:00",
+  "log_sha256": "9aadb3a20c2c84cd3c0bbd3e8be913b349f62c7e2d7ddade6d5c800bc29d6fa0",
+  "command": [
+    "python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "dft-reference",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "scope": "Local offline DFT tool suite; not MPI execution or scientific accuracy acceptance."
+}

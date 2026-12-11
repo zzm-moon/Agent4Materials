@@ -1,0 +1,76 @@
+{
+  "symbol": "Au",
+  "central_task": "Au_cut80_k16_sigma02",
+  "central_output_sha256": "b7509b33ab9bccab46d039b8c0607e557a4fc05cdceba09dcac5887b3683bb21",
+  "eos_sha256": "ed04e8a65c63f21c5b612c0aa951f11e96431c9681710c609ecb55156e9953ca",
+  "dispersion_energies_ev": [
+    -0.6960673962293042,
+    -0.6803985358011395,
+    -0.6658958193305464,
+    -0.652511762948526,
+    -0.6402021481524284
+  ],
+  "stress_witness": {
+    "total_stress_kbar": [
+      [
+        -2.27,
+        -0.0,
+        -0.0
+      ],
+      [
+        -0.0,
+        -2.27,
+        -0.0
+      ],
+      [
+        -0.0,
+        -0.0,
+        -2.27
+      ]
+    ],
+    "d3_stress_kbar": [
+      [
+        -64.38,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -64.38,
+        -0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        -64.38
+      ]
+    ],
+    "total_pressure_gpa": -0.227,
+    "d3_pressure_gpa": -6.438,
+    "source_excerpt": "          total   stress  (Ry/bohr**3)                   (kbar)     P=       -2.27\n  -0.00001541  -0.00000000  -0.00000000           -2.27       -0.00       -0.00\n  -0.00000000  -0.00001541  -0.00000000           -0.00       -2.27       -0.00\n  -0.00000000  -0.00000000  -0.00001541           -0.00       -0.00       -2.27\n\n     DFT-D   stress (kbar)    -64.38      0.00      0.00\n                                0.00    -64.38     -0.00\n                                0.00     -0.00    -64.38",
+    "source_lines_one_based": [
+      [
+        2533,
+        2536
+      ],
+      [
+        2570,
+        2572
+      ]
+    ],
+    "stress_print_resolution_kbar": 0.01,
+    "scope": "Version-specific printed total and DFT-D component stress; D3 interpretation requires the explicitly checked input method"
+  },
+  "comparison": {
+    "total_three_point_pressure_gpa": -0.10257970612877036,
+    "total_five_point_pressure_gpa": -0.17893551658789275,
+    "d3_five_point_pressure_gpa": -6.439970515298991,
+    "total_five_point_minus_printed_gpa": 0.048064483412107256,
+    "d3_five_point_minus_printed_gpa": -0.00197051529899106,
+    "non_d3_remainder_pressure_difference_gpa": 0.050034998711098316,
+    "new_scf_calls": 0,
+    "numerical_convergence_validated": false,
+    "interpretation": "Diagnostic separation only. A five-point stencil reduces leading finite-step effects for a smooth curve but does not prove convergence. The residual non-D3 difference is not uniquely attributable to basis, grid, smearing or any other cause."
+  },
+  "script_sha256": "d8682c8c6be0bbdb3c18e0a9f98270c51e894122f8074e166c21f8ac460c3679"
+}

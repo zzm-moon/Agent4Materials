@@ -1,0 +1,36 @@
+{
+  "comparison_valid": true,
+  "rejection_reasons": [],
+  "kind": "cutoff",
+  "parameters": [
+    {
+      "member": "near",
+      "before": [
+        60.0,
+        480.0
+      ],
+      "after": [
+        80.0,
+        640.0
+      ]
+    },
+    {
+      "member": "far",
+      "before": [
+        60.0,
+        480.0
+      ],
+      "after": [
+        80.0,
+        640.0
+      ]
+    }
+  ],
+  "tolerance_mev": 2.0,
+  "observed_change_mev": -0.11809743591584265,
+  "within_tolerance": true,
+  "fully_converged_reference": false,
+  "scope": "Sensitivity between two tested settings at identical geometries, not an error bound or a confidence interval",
+  "baseline_sha256": "a9ae8e0eca3799df2118e1b2437586bcdf908c8f56b7f1a0281eb06afac031ac",
+  "refined_sha256": "31b406477a393bcf98d69d56613b5978ba8e05530c9897f4e1ce2587c3f68200"
+}

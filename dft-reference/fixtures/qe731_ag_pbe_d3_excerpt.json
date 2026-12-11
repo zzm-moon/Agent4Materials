@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ec10475c0aebaf84b4e54e2e4db560415b64fa4aa8bfe6c0416f82f77d337124",
+  "excerpt_sha256": "f4d7ca078cac286e0204103647187efafeca3972a942037193d769dc71ef7b37",
+  "selection": "Real D02 energy-to-stress output block; generic banner and atom-count header, completion marker retained. Paths, dates, account and node information omitted.",
+  "scope": "Parser regression fixture, not a complete independent evidence archive. Full source is retained privately with a collection receipt."
+}

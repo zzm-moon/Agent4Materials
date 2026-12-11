@@ -1,0 +1,41 @@
+{
+  "scope": "Ag-Au fixed-geometry numerical sensitivity experiment",
+  "material_result": {
+    "valid_qe_scf_count": 8,
+    "independent_geometries": 2,
+    "corners": ["P14", "P15", "P16", "P17"],
+    "deltaF_meV": {
+      "P14": 50.726242,
+      "P15": 51.297817,
+      "P16": 50.236301,
+      "P17": 55.258978
+    },
+    "factorial_interaction_deltaF_meV": 4.451102,
+    "numerically_converged_reference": false,
+    "scientific_accuracy_accepted": false
+  },
+  "p17_scheduler_receipt": {
+    "job_id": "4076001",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "walltime": "00:15:42",
+    "archive_file_count": 21,
+    "archive_bytes": 4488257,
+    "archive_sha256": "3a67dff062e0feeabd32b5b172a10c6a3f182af5c38ecde747f0945639b493d2"
+  },
+  "offline_checks": {
+    "factorial_analysis_tests": 6,
+    "dft_reference_tests": 277,
+    "all_passed": true,
+    "tests_are_not_dft_calculations": true,
+    "privacy_scan_matches": 0
+  },
+  "limitations": [
+    "Only two fixed periodic geometries were compared.",
+    "Two k meshes and two smearing widths do not establish a convergence limit.",
+    "k=3 and k=4 used different MPI ranks, so attribution is not uniquely isolated.",
+    "The same-geometry MLIP difference is not a global benchmark or a training reproduction.",
+    "Cu historical strict array check remains 103/104 with one virial-related failure."
+  ],
+  "next_minimal_calculation": "Hold MPI rank count fixed, then test a third k-mesh while keeping all other inputs unchanged; record walltime, submission cap, and automatic-retry cap before launch."
+}
