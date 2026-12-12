@@ -1,0 +1,15 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "records": [
+    {
+      "kind": "near",
+      "parent_sha256": "95c48385ada67db611735de98b43fbd90aad39bfe325a78cf024ca5761958d32",
+      "child_sha256": "d7785edf9c076a677a3d6da72236b37ed3bdf3a755a33fda8fe3b17ef61f7830"
+    },
+    {
+      "kind": "far",
+      "parent_sha256": "82e4c984f96809879c0ce7fa0db890ab40eb594e7cff4123e1ead16da5002732",
+      "child_sha256": "d95d8ec10494be24f55918bc39355d6f339a778cbe356fdb3688fbddf94cd953"
+    }
+  ]
+}

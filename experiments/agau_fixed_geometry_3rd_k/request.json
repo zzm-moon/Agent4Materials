@@ -1,0 +1,8 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "parent_experiment": "experiments/agau_fixed_geometry_2x2/inputs/P17",
+  "scientific_change": "Only K_POINTS automatic line changed from 4 4 4 0 0 0 to 5 5 5 0 0 0",
+  "fixed_execution": {"mpi_ranks": 16, "memory_gib": 64, "gpu": 0, "walltime_seconds": 2400, "automatic_retries": 0, "max_submissions": 1},
+  "tasks": ["near", "far"],
+  "outputs_present": false
+}
