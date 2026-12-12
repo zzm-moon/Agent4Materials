@@ -1,8 +1,24 @@
 {
   "status": "PREPARED_NOT_EXECUTED",
-  "parent_experiment": "experiments/agau_fixed_geometry_2x2/inputs/P17",
-  "scientific_change": "Only K_POINTS automatic line changed from 4 4 4 0 0 0 to 5 5 5 0 0 0",
-  "fixed_execution": {"mpi_ranks": 16, "memory_gib": 64, "gpu": 0, "walltime_seconds": 2400, "automatic_retries": 0, "max_submissions": 1},
-  "tasks": ["near", "far"],
-  "outputs_present": false
+  "session": "20261212_QE_P18_k5_sigma001",
+  "cpus": 16,
+  "memory_gib": 64,
+  "gpus": 0,
+  "slurm_walltime_seconds": 1800,
+  "automatic_retries": 0,
+  "max_submissions": 1,
+  "binary_sha256": "1c84b196905ec77ff804fd83ddc83bdbd5ee5a59a9c0f47b2c1a947bb458f400",
+  "pseudopotentials": {
+    "Ag": {"file": "Ag.pbe-n-kjpaw_psl.1.0.0.UPF", "sha256": "1bf3b9d1ea5c878ed41c5a948ea6da200a6ff61a56263c459cc089c702bb02cb"},
+    "Au": {"file": "Au.pbe-n-kjpaw_psl.1.0.0.UPF", "sha256": "66d989cca647c024b22c317231b68409c86a00568ea7c84ca96e170f6c0f0294"}
+  },
+  "tasks": [
+    {"name": "Ag_near_k5_sigma001_scf", "atoms": 31, "method": "pbe_d3zero_2body", "dry_run": false, "timeout_seconds": 840, "input_sha256": "d7785edf9c076a677a3d6da72236b37ed3bdf3a755a33fda8fe3b17ef61f7830", "parent_input_sha256": "95c48385ada67db611735de98b43fbd90aad39bfe325a78cf024ca5761958d32"},
+    {"name": "Ag_far_k5_sigma001_scf", "atoms": 31, "method": "pbe_d3zero_2body", "dry_run": false, "timeout_seconds": 840, "input_sha256": "d95d8ec10494be24f55918bc39355d6f339a778cbe356fdb3688fbddf94cd953", "parent_input_sha256": "82e4c984f96809879c0ce7fa0db890ab40eb594e7cff4123e1ead16da5002732"}
+  ],
+  "scope": "Fixed P14 near/far geometries. Only physical change from P17 is the 5x5x5 k grid; MPI ranks remain 16. No relaxation, training, model editing or extrapolation.",
+  "predeclared_comparison": {"deltaF_change_ev_target": 0.002, "max_force_component_change_ev_A_target": 0.005, "interpretation": "Local sensitivity target, not accuracy certification. Retain failures."},
+  "kpoint_grid": [5, 5, 5, 0, 0, 0],
+  "smearing_width_ry": 0.01,
+  "comparison_to": "20261212_QE_P17_k4_sigma001"
 }
