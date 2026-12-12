@@ -1,0 +1,25 @@
+{
+  "observed_at": "2026-12-12T10:51:47.9461986+08:00",
+  "probes": [
+    {
+      "host_alias": "Tianhe-HPC4",
+      "target": "192.168.4.10:22",
+      "result": "TIMEOUT",
+      "probe": "ssh -T -o BatchMode=yes -o ConnectTimeout=12 Tianhe-HPC4 hostname; whoami"
+    },
+    {
+      "host_alias": "Tianhe-HPC6",
+      "target": "192.168.7.10:22",
+      "result": "TIMEOUT",
+      "probe": "ssh -T -o BatchMode=yes -o ConnectTimeout=8 Tianhe-HPC6 hostname; whoami"
+    },
+    {
+      "host_alias": "local",
+      "target": "pw.x/mpirun/mpicc",
+      "result": "NOT_INSTALLED_IN_PATH",
+      "probe": "Get-Command pw.x,mpirun,mpicc"
+    }
+  ],
+  "scientific_result_generated": false,
+  "interpretation": "Execution access blocker; not evidence of QE failure or a material-property result."
+}
