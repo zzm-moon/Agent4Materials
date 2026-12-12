@@ -1,0 +1,43 @@
+{
+  "status": "VERIFIED_ROOT_CAUSE_NOT_MISSING_VIRIAL_NODE",
+  "question": "Why did the strict Cu array comparison retain 103/104 rather than 104/104?",
+  "model_outputs": {
+    "total_virial": {
+      "tensor": "load/o_virial:0",
+      "dtype": "float64",
+      "available": true
+    },
+    "atomic_virial": {
+      "tensor": "load/o_atom_virial:0",
+      "dtype": "float64",
+      "available": true
+    },
+    "descriptor": {
+      "tensor": "load/o_descriptor:0",
+      "available": false,
+      "optional": true
+    }
+  },
+  "direct_evidence": {
+    "publication_check": "cu-mlip/reproduction/verify_publication.py",
+    "publication_result": "property_checks_passed=5; strict_arrays=103/104",
+    "retained_array": "zero_pressure_conventional_n500_arrays.npz:virial",
+    "max_absolute_difference_ev": 5.933214182805114E-06,
+    "uniform_tolerance_ev": 1E-06,
+    "same_geometry_re_evaluation": "cu-mlip/data/20261201_C08_replay_diagnostic/output/result.json",
+    "same_geometry_repeat_virial_match": true,
+    "cross_snapshot_difference_reproduced": true,
+    "final_coordinate_difference_angstrom": 1.0975849296102069E-07,
+    "final_cell_difference_angstrom": 6.544087938209486E-09
+  },
+  "interpretation": "The failed strict comparison is explained by two slightly different converged relaxation endpoints, not by a missing o_virial node or inconsistent evaluation at identical coordinates.",
+  "safe_actions": [
+    "Do not add a zero/constant tensor as a fake virial or descriptor output.",
+    "Do not relax the 1e-6 gate merely to obtain 104/104.",
+    "If exact array identity is required, reproduce the optimizer, reduction order, stopping criteria, and saved endpoint; otherwise report physical checks and strict replay separately."
+  ],
+  "not_proven": [
+    "A specific internal floating-point reduction mechanism was not isolated.",
+    "This does not prove independent DFT accuracy or global MLIP accuracy."
+  ]
+}
