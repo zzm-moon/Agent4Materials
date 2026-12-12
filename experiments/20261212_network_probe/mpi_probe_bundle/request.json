@@ -1,0 +1,24 @@
+{
+  "purpose": "MPI launch-chain diagnosis before any new QE calculation",
+  "max_submissions": 1,
+  "automatic_retries": 0,
+  "slurm_ntasks": 8,
+  "memory_gib": 4,
+  "gpus": 0,
+  "walltime_seconds": 300,
+  "queue_budget_seconds": 900,
+  "internal_phase_limits_seconds": {
+    "environment_and_evidence": 40,
+    "non_mpi_probe": 20,
+    "compile": 60,
+    "mpi_program": 90
+  },
+  "scientific_result": false,
+  "stop_conditions": [
+    "any phase fails",
+    "any timeout",
+    "missing rank 0-7 finalize lines",
+    "nonzero scheduler or process exit"
+  ],
+  "next_after_pass": "Submit a separate fixed-MPI Ag-Au k-point QE task; this bundle does not run QE."
+}
