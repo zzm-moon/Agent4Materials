@@ -1,0 +1,78 @@
+[
+  {
+    "suite": "dft-reference",
+    "command": [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "dft-reference",
+      "-p",
+      "test*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "tests_run": 277,
+    "seconds": 12.274,
+    "interpretation": "Software tests only, not new materials results."
+  },
+  {
+    "suite": "binary-mlip",
+    "command": [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "binary-mlip",
+      "-p",
+      "test*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "tests_run": 25,
+    "seconds": 1.952,
+    "interpretation": "Software tests only, not new materials results."
+  },
+  {
+    "suite": "experiments/agau_fixed_geometry_2x2",
+    "command": [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "experiments/agau_fixed_geometry_2x2",
+      "-p",
+      "test*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "tests_run": 6,
+    "seconds": 1.0,
+    "interpretation": "Software tests only, not new materials results."
+  },
+  {
+    "suite": "experiments/agau_fixed_geometry_3rd_k",
+    "command": [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "experiments/agau_fixed_geometry_3rd_k",
+      "-p",
+      "test*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "tests_run": 11,
+    "seconds": 0.564,
+    "interpretation": "Software tests only, not new materials results."
+  }
+]

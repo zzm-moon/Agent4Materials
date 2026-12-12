@@ -1,0 +1,514 @@
+{
+  "status": "P18_INCOMPLETE_NO_PAIR_ENERGY",
+  "actual_execution_date_beijing": "2026-12-13",
+  "job_id": "4085934",
+  "scheduler": "4085934|FAILED|2:0|00:13:29|16||2026-12-13T00:28:43|2026-12-13T00:42:12\n4085934.batch|FAILED|2:0|00:13:29|16|42592K|2026-12-13T00:28:43|2026-12-13T00:42:12\n4085934.extern|COMPLETED|0:0|00:13:29|16|1624K|2026-12-13T00:28:43|2026-12-13T00:42:12\n4085934.0|COMPLETED|0:0|00:13:26|16|9320240K|2026-12-13T00:28:46|2026-12-13T00:42:12\n",
+  "input_request_sha256": "350a03bb7f11806086d43abccb5dbe3a691c34e0cabb8700d8917528690d3aeb",
+  "rows": {
+    "near": {
+      "task_name": "Ag_near_k5_sigma001_scf",
+      "runner_status": "FAILED_NO_RETRY",
+      "accepted": false,
+      "input_sha256": "d7785edf9c076a677a3d6da72236b37ed3bdf3a755a33fda8fe3b17ef61f7830",
+      "output_sha256": "89b82f0726738a0306f714a81abb4ba281a54c6dbaa3a68ee87fb694418de791",
+      "F_ev": null,
+      "E_internal_ev": null,
+      "minus_TS_ev": null,
+      "forces_ev_A": null,
+      "process_returncode": 0,
+      "rejection_reasons": [
+        "missing_or_ambiguous_scf_result",
+        "missing_or_ambiguous_forces"
+      ],
+      "elapsed_seconds": 806.8316283654422,
+      "diagnostics": {
+        "smearing_correction_ev": null,
+        "internal_energy_ev": null,
+        "d3_energy_ev": null,
+        "pressure_kbar": null,
+        "irreducible_kpoints": 27.0,
+        "kohn_sham_states": 197.0,
+        "electrons": 341.0,
+        "total_energy_convention_printed": false,
+        "smearing_note": "Numerical Marzari-Vanderbilt smearing is not a measurement of physical ionic temperature. Do not mix F and internal E."
+      },
+      "last_estimated_scf_accuracy_ry": 4e-10,
+      "iteration_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        15
+      ],
+      "scf_trace": [
+        {
+          "iteration": 1,
+          "estimated_accuracy_ry": 0.40925291,
+          "qe_printed_cumulative_seconds": 147.9
+        },
+        {
+          "iteration": 2,
+          "estimated_accuracy_ry": 0.15813602,
+          "qe_printed_cumulative_seconds": 190.5
+        },
+        {
+          "iteration": 3,
+          "estimated_accuracy_ry": 0.01642643,
+          "qe_printed_cumulative_seconds": 228.9
+        },
+        {
+          "iteration": 4,
+          "estimated_accuracy_ry": 0.00424401,
+          "qe_printed_cumulative_seconds": 280.1
+        },
+        {
+          "iteration": 5,
+          "estimated_accuracy_ry": 0.00141276,
+          "qe_printed_cumulative_seconds": 323.2
+        },
+        {
+          "iteration": 6,
+          "estimated_accuracy_ry": 0.00021545,
+          "qe_printed_cumulative_seconds": 362.3
+        },
+        {
+          "iteration": 7,
+          "estimated_accuracy_ry": 8.324e-05,
+          "qe_printed_cumulative_seconds": 416.7
+        },
+        {
+          "iteration": 8,
+          "estimated_accuracy_ry": 1.651e-05,
+          "qe_printed_cumulative_seconds": 454.8
+        },
+        {
+          "iteration": 9,
+          "estimated_accuracy_ry": 8e-06,
+          "qe_printed_cumulative_seconds": 514.5
+        },
+        {
+          "iteration": 10,
+          "estimated_accuracy_ry": 4.4e-07,
+          "qe_printed_cumulative_seconds": 552.7
+        },
+        {
+          "iteration": 11,
+          "estimated_accuracy_ry": 2.3e-07,
+          "qe_printed_cumulative_seconds": 612.4
+        },
+        {
+          "iteration": 12,
+          "estimated_accuracy_ry": 4e-08,
+          "qe_printed_cumulative_seconds": 650.2
+        },
+        {
+          "iteration": 13,
+          "estimated_accuracy_ry": 2e-08,
+          "qe_printed_cumulative_seconds": 700.2
+        },
+        {
+          "iteration": 14,
+          "estimated_accuracy_ry": 1.1e-09,
+          "qe_printed_cumulative_seconds": 740.1
+        },
+        {
+          "iteration": 15,
+          "estimated_accuracy_ry": 4e-10,
+          "qe_printed_cumulative_seconds": 798.1
+        }
+      ],
+      "max_seconds_reached": true,
+      "job_done_present": true,
+      "c_bands_warnings": 14,
+      "strict_1e_minus_10_ry": false
+    },
+    "far": {
+      "task_name": "Ag_far_k5_sigma001_scf",
+      "runner_status": "NOT_EXECUTED_GATE",
+      "accepted": false,
+      "input_sha256": "d95d8ec10494be24f55918bc39355d6f339a778cbe356fdb3688fbddf94cd953",
+      "output_sha256": null,
+      "F_ev": null,
+      "E_internal_ev": null,
+      "minus_TS_ev": null,
+      "forces_ev_A": null
+    }
+  },
+  "parent": {
+    "run": "P17",
+    "elapsed": "00:15:42",
+    "cpus": 16,
+    "k_grid": 4,
+    "degauss_ry": 0.01,
+    "deltaF_ev": 0.055258978391066194,
+    "deltaE_ev": 0.05204857903299853,
+    "delta_minus_TS_ev": 0.0032102632923704313,
+    "predeclared_targets": {
+      "deltaF_change_ev_target": 0.002,
+      "max_force_component_change_ev_A_target": 0.005,
+      "interpretation": "Local sensitivity target, not accuracy certification. Retain failures. This cross-point diagnoses k-point/smearing coupling."
+    },
+    "rows": {
+      "near": {
+        "F_ev": -155586.40117334606,
+        "E_internal_ev": -155586.43268848513,
+        "minus_TS_ev": 0.03151527515158469,
+        "forces_ev_A": [
+          [
+            0.002080279739754764,
+            -0.002005203521239328,
+            -0.0025297086094978522
+          ],
+          [
+            0.002080279739754764,
+            -0.0025297086094978522,
+            -0.002005203521239328
+          ],
+          [
+            0.0,
+            -0.005104411528037489,
+            0.006081430810087681
+          ],
+          [
+            0.0,
+            -0.0035447802214805253,
+            0.002402181882156564
+          ],
+          [
+            -0.003733756319456023,
+            -0.002022687024181279,
+            0.0008422934652622179
+          ],
+          [
+            0.009084736661042495,
+            -0.0012084185856936582,
+            -0.0017162115020223764
+          ],
+          [
+            0.0,
+            0.006081430810087681,
+            -0.005104411528037489
+          ],
+          [
+            0.0,
+            0.002402181882156564,
+            -0.0035447802214805253
+          ],
+          [
+            0.009084736661042495,
+            -0.0017162115020223764,
+            -0.0012084185856936582
+          ],
+          [
+            -0.003733756319456023,
+            0.0008422934652622179,
+            -0.002022687024181279
+          ],
+          [
+            0.0,
+            0.005305728922207305,
+            0.005305728922207305
+          ],
+          [
+            0.0,
+            0.0012937792177043592,
+            0.0012937792177043592
+          ],
+          [
+            -0.0023276198843158913,
+            -0.0003766666442640871,
+            0.0034311374523578447
+          ],
+          [
+            -0.0023276198843158913,
+            0.0034311374523578447,
+            -0.0003766666442640871
+          ],
+          [
+            0.0,
+            -0.001226673419647754,
+            -0.001226673419647754
+          ],
+          [
+            0.0,
+            0.007748791348007548,
+            0.007748791348007548
+          ],
+          [
+            -0.002080279739754764,
+            -0.002005203521239328,
+            -0.0025297086094978522
+          ],
+          [
+            -0.002080279739754764,
+            -0.0025297086094978522,
+            -0.002005203521239328
+          ],
+          [
+            0.0,
+            0.007596839138615004,
+            0.0004401728975973496
+          ],
+          [
+            0.0,
+            -0.0026680339710091687,
+            -0.007279822092623455
+          ],
+          [
+            0.003733756319456023,
+            -0.002022687024181279,
+            0.0008422934652622179
+          ],
+          [
+            -0.009084736661042495,
+            -0.0012084185856936582,
+            -0.0017162115020223764
+          ],
+          [
+            0.0,
+            0.0004401728975973496,
+            0.007596839138615004
+          ],
+          [
+            0.0,
+            -0.007279822092623455,
+            -0.0026680339710091687
+          ],
+          [
+            -0.009084736661042495,
+            -0.0017162115020223764,
+            -0.0012084185856936582
+          ],
+          [
+            0.003733756319456023,
+            0.0008422934652622179,
+            -0.002022687024181279
+          ],
+          [
+            0.0,
+            -0.0066766412411261526,
+            -0.0066766412411261526
+          ],
+          [
+            0.0,
+            0.0005160204471249302,
+            0.0005160204471249302
+          ],
+          [
+            0.0023276198843158913,
+            -0.0003766666442640871,
+            0.0034311374523578447
+          ],
+          [
+            0.0023276198843158913,
+            0.0034311374523578447,
+            -0.0003766666442640871
+          ],
+          [
+            0.0,
+            0.00628660485931822,
+            0.00628660485931822
+          ]
+        ],
+        "fmax_norm_ev_A": 0.010958445816351572,
+        "fmax_component_ev_A": 0.009084736661042495,
+        "scf_accuracy_ry": 4.899999999999999e-11,
+        "scf_iterations": 16,
+        "input_sha256": "95c48385ada67db611735de98b43fbd90aad39bfe325a78cf024ca5761958d32",
+        "output_sha256": "d3bc13531cbd92dc8c4d6153de9c6eb88b75e515910d5c16d719eb5aaa362451"
+      },
+      "far": {
+        "F_ev": -155586.34591436767,
+        "E_internal_ev": -155586.3806399061,
+        "minus_TS_ev": 0.03472553844395512,
+        "forces_ev_A": [
+          [
+            0.0,
+            0.0038831374254747492,
+            0.0038831374254747492
+          ],
+          [
+            0.0038831374254747492,
+            -0.0,
+            0.0038831374254747492
+          ],
+          [
+            0.0038831374254747492,
+            0.0038831374254747492,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0038831374254747492,
+            -0.0038831374254747492
+          ],
+          [
+            0.0038831374254747492,
+            0.0,
+            -0.0038831374254747492
+          ],
+          [
+            -0.004198354699104627,
+            -0.004198354699104627,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0038831374254747492,
+            0.0038831374254747492
+          ],
+          [
+            -0.004198354699104627,
+            0.0,
+            -0.004198354699104627
+          ],
+          [
+            0.0038831374254747492,
+            -0.0038831374254747492,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0038831374254747492,
+            -0.0038831374254747492
+          ],
+          [
+            -0.004198354699104627,
+            0.0,
+            0.004198354699104627
+          ],
+          [
+            -0.004198354699104627,
+            0.004198354699104627,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.004198354699104627,
+            -0.004198354699104627
+          ],
+          [
+            -0.0038831374254747492,
+            0.0,
+            0.0038831374254747492
+          ],
+          [
+            -0.0038831374254747492,
+            0.0038831374254747492,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.004198354699104627,
+            0.004198354699104627
+          ],
+          [
+            -0.0038831374254747492,
+            -0.0,
+            -0.0038831374254747492
+          ],
+          [
+            0.004198354699104627,
+            -0.004198354699104627,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.004198354699104627,
+            -0.004198354699104627
+          ],
+          [
+            0.004198354699104627,
+            0.0,
+            -0.004198354699104627
+          ],
+          [
+            -0.0038831374254747492,
+            -0.0038831374254747492,
+            0.0
+          ],
+          [
+            0.0,
+            0.004198354699104627,
+            0.004198354699104627
+          ],
+          [
+            0.004198354699104627,
+            -0.0,
+            0.004198354699104627
+          ],
+          [
+            0.004198354699104627,
+            0.004198354699104627,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "fmax_norm_ev_A": 0.005937370155126578,
+        "fmax_component_ev_A": 0.004198354699104627,
+        "scf_accuracy_ry": 9.500000000000001e-11,
+        "scf_iterations": 14,
+        "input_sha256": "82e4c984f96809879c0ce7fa0db890ab40eb594e7cff4123e1ead16da5002732",
+        "output_sha256": "8ca1e92e701dc58b61dd0cad5a7987a57a5db0c411cf68fec4bee870a78d2d5c"
+      }
+    }
+  },
+  "frozen_targets": {
+    "deltaF_change_ev_target": 0.002,
+    "max_force_component_change_ev_A_target": 0.005,
+    "interpretation": "Local sensitivity target, not accuracy certification. Retain failures."
+  },
+  "max_submissions": 1,
+  "automatic_retries": 0,
+  "mpi_ranks": 16,
+  "walltime_seconds": 1800,
+  "memory_gib": 64,
+  "gpus": 0,
+  "scope": "Two fixed geometries; k4 to k5 at sigma=0.01 Ry; not paper reproduction or global MLIP validation."
+}

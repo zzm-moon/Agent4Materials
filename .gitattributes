@@ -9,3 +9,6 @@ experiments/20261203/*.json -text whitespace=blank-at-eol,blank-at-eof,space-bef
 experiments/20261203/reference_candidates/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 dft-reference/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 experiments/20261203_dft_reference/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve frozen P19 evidence bytes independently of Windows checkout defaults.
+experiments/agau_fixed_geometry_3rd_k/recovery_P19/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

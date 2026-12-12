@@ -1,0 +1,19 @@
+{
+  "status": "INCOMPLETE_REFERENCE_TEST",
+  "job_id": "4085934",
+  "deltaF_ev": null,
+  "deltaE_ev": null,
+  "delta_minus_TS_ev": null,
+  "energy_change_ev": null,
+  "force_changes": null,
+  "energy_target_pass": null,
+  "force_target_pass": null,
+  "local_sensitivity_pass": null,
+  "limitations": [
+    "Two fixed periodic configurations, not dilute-limit binding energy.",
+    "A successful local sensitivity test is not global MLIP validation.",
+    "No k4 MPI-repeat was performed; older 8-rank/16-rank comparisons remain confounded.",
+    "Historical Cu strict-array 103/104 result is not modified."
+  ],
+  "reason": "At least one SCF failed or was gated. No paired energy or target decision is available."
+}

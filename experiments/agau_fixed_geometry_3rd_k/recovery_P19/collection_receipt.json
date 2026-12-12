@@ -1,0 +1,9 @@
+{
+  "collected_utc": "2026-12-12T17:08:22.045271+00:00",
+  "job_id": "4086012",
+  "archive_sha256": "4f349e73583d2cca60dde3df6088a5103791f524ebef19256dcc07e24d99cc34",
+  "verified_files": 22,
+  "verified_bytes": 309981,
+  "scratch_downloaded": false,
+  "pseudopotentials_published": false
+}

@@ -1,0 +1,39 @@
+{
+  "status": "LOCAL_TARGETS_FAILED",
+  "job_id": "4086012",
+  "deltaF_ev": 0.015302187006454915,
+  "deltaE_ev": 0.0036346248525660485,
+  "delta_minus_TS_ev": 0.011667426080692274,
+  "energy_change_ev": {
+    "deltaF_ev": -0.03995679138461128,
+    "deltaE_ev": -0.048413954180432484,
+    "delta_minus_TS_ev": 0.008457162788321843
+  },
+  "force_changes": {
+    "near": {
+      "max_abs_component_ev_A": 0.021966221674199513,
+      "rms_component_ev_A": 0.008282645968297963,
+      "max_vector_norm_ev_A": 0.026390466265569124,
+      "atom_1based": 20,
+      "component": "y",
+      "target_pass": false
+    },
+    "far": {
+      "max_abs_component_ev_A": 0.015211161780171959,
+      "rms_component_ev_A": 0.008763177076374766,
+      "max_vector_norm_ev_A": 0.021511831288970457,
+      "atom_1based": 7,
+      "component": "x",
+      "target_pass": false
+    }
+  },
+  "energy_target_pass": false,
+  "force_target_pass": false,
+  "local_sensitivity_pass": false,
+  "limitations": [
+    "Two fixed periodic configurations, not dilute-limit binding energy.",
+    "A successful local sensitivity test is not global MLIP validation.",
+    "No k4 MPI-repeat was performed; older 8-rank/16-rank comparisons remain confounded.",
+    "Historical Cu strict-array 103/104 result is not modified."
+  ]
+}
