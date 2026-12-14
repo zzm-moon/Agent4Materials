@@ -69,8 +69,8 @@ python -B -m unittest discover -s experiments/agau_fixed_geometry_3rd_k -p "test
 
 本次实测37项离线软件测试通过，其中26项为P20新测试。测试覆盖缺失角点、改变阈值、未收敛SCF、非有限能量/力、错误原子数与身份不一致；另核对meV字段名与已知数值。它不具备自动识别任意外部数据单位的能力。测试结果不替代材料精度验证。原始八份输出本地重解析与runner数值一致；公开的是脱敏数值和核查回执，不是原始日志全量公开。软件与赝势哈希是归档记录之间的身份比对，未重新对服务器上的二进制和UPF文件做实时哈希。
 
-**下一步：**准备同一几何、16 MPI、0.02Ry下的k6配对，测试5→6变化；与k4/k5构成更长的采样序列，仍不把偶然一条边通过当成收敛证明。先估算资源并冻结新预算，未提交时明确标记为计划。现有四角不需要为了不存在的MPI差异重跑。
+**后续状态：**k6配对P21已完成而能量敏感性仍未通过；见[结果](../p21/README.md)。P22b已完成同几何模型诊断，见[结果与边界](../p22_mlip_reference_probe/README.md)。现有四角无需重跑。
 
 公开重算输入：[near](inputs/near.in)、[far](inputs/far.in)、[原版/脱敏版哈希区别](inputs/provenance.json)。自行合法准备同身份赝势并配置本地路径；不附带UPF或权重。
 
-[下一步有界k6任务卡（已提交，结果待核）](next_k6_task.md) · [固定几何敏感性SOP](../../../docs/fixed-geometry-sensitivity-sop.md)。
+[k6原冻结任务卡（已完成）](next_k6_task.md) · [固定几何敏感性SOP](../../../docs/fixed-geometry-sensitivity-sop.md)。

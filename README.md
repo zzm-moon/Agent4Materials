@@ -33,7 +33,7 @@ The “agent” in this repository currently means an evidence-aware workflow la
 
 ## Current results
 
-Published result snapshot: December 14, 2026, through the documented four-corner Ag–Au study. Pending calculations are not counted as results.
+Published result snapshot: December 14, 2026, including the four-corner Ag–Au study, the completed k=6 reference diagnostic, and a same-geometry MLIP probe. Pending calculations are not counted as results.
 
 | Study | Status | What is supported by the public evidence |
 |---|---|---|
@@ -60,6 +60,9 @@ Start with [`cu-mlip/README.md`](cu-mlip/README.md) for the scientific setup, re
 ![Cu energy-volume, vacancy, and boundary-condition results](cu-mlip/results_20261202/cu_results_overview.png)
 
 ### Ag–Au binary reference study
+
+The subsequent [k=6 diagnostic](experiments/agau_fixed_geometry_3rd_k/p21/README.md) completed, but the pair-energy change from k=5 was **9.757187 meV**, above the frozen 2 meV target. A [two-geometry MLIP probe](experiments/agau_fixed_geometry_3rd_k/p22_mlip_reference_probe/README.md) gave a pair-energy difference of **27.629172 meV**, versus the finite-smearing DFT value of **34.612747 meV**. These reused structures are not an independent holdout, and agreement with an unconverged reference does not certify model accuracy. No new model was trained.
+
 
 The Ag–Au work is intentionally smaller than a materials-discovery campaign. It keeps the 31-atom Ag₃₀Au₁ periodic geometry fixed while comparing two configurations with the Au solute near to or far from a vacancy. The four-corner study varies the k-point sampling and electronic smearing while keeping each configuration fixed. The latest four-corner comparison found that all four selected energy-sensitivity edges exceeded the local **2 meV** target. Some force changes were below **0.005 eV/Å**, but that does not compensate for the failed energy criterion.
 

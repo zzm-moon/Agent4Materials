@@ -1,0 +1,2 @@
+{"evaluation": 1, "label": "P21_near", "atoms": 31, "energy_ev": -99.1373078660877, "fmax_ev_per_angstrom": 0.050163786793542484, "seconds": 1.566904442384839}
+{"evaluation": 2, "label": "P21_far", "atoms": 31, "energy_ev": -99.1096786938055, "fmax_ev_per_angstrom": 0.05442799914531042, "seconds": 0.08663289062678814}
