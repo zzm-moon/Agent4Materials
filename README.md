@@ -6,6 +6,10 @@
 
 [47项工作图文核对HTML（公开版）](docs/work-review/README.md)：逐项列出内容、方法、预期效果、实际结果和证据边界，保留8张内嵌图。内容快照截至P19；本地未公开的原始记录不冒充公开证据。
 
+## 正在推进：P21已提交，尚无数值结果
+
+2026-12-14 20:27:25（北京时间），HPC4作业4096756已提交；20:46只读快照为`PENDING / AssocGrpCpuLimit`。同一near/far固定几何下，仅将k5改为k6，保持0.02Ry展宽；16 MPI、64GiB、0 GPU、3600秒walltime、最多1次提交、0次自动重试。P21尚无新增SCF结果，不计入已完成成果；30分钟排队观察截止20:57:25，不自动取消或跨机器重复提交。[冻结任务卡](experiments/agau_fixed_geometry_3rd_k/p20/next_k6_task.md)。
+
 ## 最新结果：P20补齐k5、展宽0.02Ry角点，参考仍未收敛
 
 [本轮结果、输入与图](experiments/agau_fixed_geometry_3rd_k/README.md) · [前一轮四角比较](experiments/agau_fixed_geometry_2x2/README.md) · [可迁移SOP](docs/scf-timeout-recovery-sop.md)

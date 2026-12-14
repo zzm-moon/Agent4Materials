@@ -12,4 +12,4 @@
 8. **按问题补下一档。**先扩同几何数值采样，暂缓超胞扩大、独立弛豫和新材料；每档新预算。禁止选择“与MLIP最接近”的DFT参数作为真值。
 9. **交付可追溯包。**公开脱敏输入、数组、分析代码、负例测试、图和结论；私有日志/权重/UPF单独保留。核验远端commit而不是把本地commit写成push成功。
 
-证据入口：[P20报告](../experiments/agau_fixed_geometry_3rd_k/p20/README.md)。后续候选：[P21任务卡](../experiments/agau_fixed_geometry_3rd_k/p20/next_k6_task.md)，尚未提交。
+证据入口：[P20报告](../experiments/agau_fixed_geometry_3rd_k/p20/README.md)。后续候选：[P21任务卡](../experiments/agau_fixed_geometry_3rd_k/p20/next_k6_task.md)，已提交、结果待核，调度快照见任务卡。

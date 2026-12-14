@@ -73,4 +73,4 @@ python -B -m unittest discover -s experiments/agau_fixed_geometry_3rd_k -p "test
 
 公开重算输入：[near](inputs/near.in)、[far](inputs/far.in)、[原版/脱敏版哈希区别](inputs/provenance.json)。自行合法准备同身份赝势并配置本地路径；不附带UPF或权重。
 
-[下一步有界k6任务卡（未提交）](next_k6_task.md) · [固定几何敏感性SOP](../../../docs/fixed-geometry-sensitivity-sop.md)。
+[下一步有界k6任务卡（已提交，结果待核）](next_k6_task.md) · [固定几何敏感性SOP](../../../docs/fixed-geometry-sensitivity-sop.md)。
