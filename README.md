@@ -2,6 +2,10 @@
 
 这个仓库用来试一条新路线：让智能体参与材料计算模拟，并且把计算规模控制在现有资源以内。先从Cu走到简单二元材料，不把增加组元或做大规模模拟本身当成目标。
 
+## 可逐项核对的工作汇总
+
+[47项工作图文核对HTML（公开版）](docs/work-review/README.md)：逐项列出内容、方法、预期效果、实际结果和证据边界，保留8张内嵌图。内容快照截至P19；本地未公开的原始记录不冒充公开证据。
+
 ## 最新结果：P19跑通，但Ag–Au参考的k点敏感性未通过
 
 [本轮结果、输入与图](experiments/agau_fixed_geometry_3rd_k/README.md) · [前一轮四角比较](experiments/agau_fixed_geometry_2x2/README.md) · [可迁移SOP](docs/scf-timeout-recovery-sop.md)

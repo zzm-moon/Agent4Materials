@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "W01",
+    "stage": "A 项目与证据基线",
+    "date": "11-30起",
+    "title": "确立材料模拟学习副线与隔离边界",
+    "status": "已形成",
+    "content": "从Cu机器学习势开始，逐步接入简单二元体系、独立DFT参考和Agent辅助流程。",
+    "method": "将案例选择、计算输入、验收与交接写成独立文档；本地使用专用目录，远程使用SmCo下面的明确副线子目录。",
+    "expected": "避免把配方推荐、数据平台或黑箱预测误作本项目主线；避免副线污染SmCo课题。",
+    "actual": "已有路线、Agent验收、记录模板与逐轮交接；2026-12-13的整合仅整理证据；2026-12-14公开此核对版本。",
+    "limits": "旧文档中的“未执行”“不提交”是当时状态，不是对以后所有工作的永久限制。",
+    "checks": "核对项目目标是否仍符合你的意图；确认副线和SmCo主线的边界。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "README.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "01_复现路线.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "02_Agent任务与验收.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "04_计算记录模板.md"
+      }
+    ]
+  },
+  {
+    "id": "W02",
+    "stage": "A 项目与证据基线",
+    "date": "11-30",
+    "title": "官方Cu案例、论文、软件和权重选型",
+    "status": "部分完成",
+    "content": "优先选择Deep Potential/DP-GEN官方Cu案例，而非从零训练大模型。",
+    "method": "分别记录论文、模型卡、下载来源、软件版本、许可证和哈希；区分“官方模型可下载”和“精确匹配论文checkpoint”。",
+    "expected": "建立可追溯的入门基线，为后续物性比较提供明确对象。",
+    "actual": "选用AIS-Square Cu-dpgen-model；关联DP-GEN CPC 253 (2020) 107206及arXiv:1910.12690；保留LGPL-3.0证据。",
+    "limits": "论文中四个模型的具体checkpoint映射尚未证实；软件许可与权重许可不能互相替代。",
+    "checks": "核对来源和许可证据；不要把“关联同一论文”勾选为“同一模型权重已确定”。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "05_首轮选型核验_20261130.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "08_远程副线与Cu初测_20261130.md"
+      }
+    ]
+  },
+  {
+    "id": "W03",
+    "stage": "A 项目与证据基线",
+    "date": "11-30起",
+    "title": "本地、HPC4、HPC6环境与连接核查",
+    "status": "已核查·时点证据",
+    "content": "查找已有合法连接和可用推理/模拟软件，确认远程专用工作位置。",
+    "method": "只读读取SSH、Python、DeepMD/TensorFlow、QE等环境信息，保存命令回执；先核查再选择运行位置。",
+    "expected": "减少盲目安装、误用环境和修改其它任务的风险。",
+    "actual": "早期环境核查和两台服务器副线目录有记录；后续主要数值计算证据来自HPC4。",
+    "limits": "不把HPC6可连接等同于在HPC6完成计算；本HTML整理没有重新测试今天此刻的SSH状态。12月12日连接失败被后续成功运行历史所更新。",
+    "checks": "查看具体核查时间与运行主机；不要将过去的连接失败解释为现在永久不可用。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "06_环境核查与缺项_20261130.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "08_远程副线与Cu初测_20261130.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "03_新对话交接.md"
+      }
+    ]
+  },
+  {
+    "id": "W04",
+    "stage": "A 项目与证据基线",
+    "date": "11-30起",
+    "title": "有界任务卡、资源预算与停止条件",
+    "status": "已形成",
+    "content": "将一次计算拆成输入准备、提交、计算、收集和验收。",
+    "method": "每次任务记录walltime、进程/内存、最大提交次数及重试上限；阶段失败触发后续门禁。",
+    "expected": "让失败成本可控，防止把历史3小时授权当永久无限算力授权。",
+    "actual": "早期最小测试方案及后续request.json、调度回执和SOP已形成；P19明确1提交、0自动重试。",
+    "limits": "排队时间、程序内部计时、外部timeout、调度walltime不同；“有运行回执”不代表科学结果被接受。",
+    "checks": "逐项核对预算和停止原因；核对是否存在未记录的重复提交。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "07_最小测试方案_待批准.md"
+      },
+      {
+        "path": "docs/scf-timeout-recovery-sop.md",
+        "availability": "public",
+        "label": "docs/scf-timeout-recovery-sop.md"
+      }
+    ]
+  },
+  {
+    "id": "W05",
+    "stage": "A 项目与证据基线",
+    "date": "11-30—12-13",
+    "title": "证据归档与公开/私有材料分离",
+    "status": "已形成",
+    "content": "保存原始输出、冻结输入、解析标签、图表、脚本及发布记录。",
+    "method": "为关键文件计算SHA-256；公开仓库保留适合公开的摘要和脚本，原始执行证据留专用目录。",
+    "expected": "可追问“这个数字来自哪一次、哪份输入、哪份输出”，也能保留失败。",
+    "actual": "已有多轮provenance、verified_snapshot和publication回执；本报告附证据索引和内嵌文本快照。",
+    "limits": "哈希证明文件一致性，不独立证明计算真伪；公开摘要不能替代所有私有原始输出。",
+    "checks": "点击证据或展开内嵌快照，重点核对原始输出与结论是否相符。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "03_新对话交接.md"
+      },
+      {
+        "path": "docs/scope.md",
+        "availability": "public",
+        "label": "docs/scope.md"
+      }
+    ]
+  },
+  {
+    "id": "W06",
+    "stage": "B Cu势与物性复现",
+    "date": "11-30—12-02",
+    "title": "旧Cu模型读取、转换及可选描述符兼容",
+    "status": "已修复并用于计算",
+    "content": "解决旧冻结图与新DeepMD接口之间的兼容问题。",
+    "method": "保留原模型、转换副本和哈希；缺失的可选描述符出口作窄范围兼容；必要能量、力、维里输出仍严格检查。",
+    "expected": "在不伪造科学输出的前提下让合法旧模型可求值。",
+    "actual": "早期三次尝试未产生有效E/F/维里；后续兼容读取后进入实际Cu计算。",
+    "limits": "没有用零数组或任意中间张量冒充描述符；未证实旧图中完整描述符出口的正确重建，也未重新训练模型。",
+    "checks": "核对兼容条件是否只放行非必需项；必要输出缺失时是否仍失败。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "08_远程副线与Cu初测_20261130.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "09_接口兼容性推进与新阻塞_20261201.md"
+      },
+      {
+        "path": "cu-mlip/reproduction/provenance/virial_root_cause.json",
+        "availability": "public",
+        "label": "cu-mlip/reproduction/provenance/virial_root_cause.json"
+      }
+    ]
+  },
+  {
+    "id": "W07",
+    "stage": "B Cu势与物性复现",
+    "date": "12-01—12-02",
+    "title": "坐标/晶胞接口与结果序列化修复",
+    "status": "已修复并用于计算",
+    "content": "解决模型可读之后仍存在的输入形状和程序输出问题。",
+    "method": "将晶胞整理为frames×9；统一NumPy布尔值到JSON布尔值；对能量、力等增加有限值与形状检查。",
+    "expected": "让结果可机器读取，避免把NaN、形状错误或序列化成功当有效物理结果。",
+    "actual": "接口问题逐步排除，后续体相、EOS、空位计算和归档实际完成。",
+    "limits": "这些是工程兼容性修复，不等于模型精度提升。",
+    "checks": "核对输入维度、原子数量、元素映射与输出单位。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "09_接口兼容性推进与新阻塞_20261201.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "10_Cu势函数复现结果与问题闭环_20261202.md"
+      }
+    ]
+  },
+  {
+    "id": "W08",
+    "stage": "B Cu势与物性复现",
+    "date": "12-02",
+    "title": "Cu体相晶格常数和能量零点",
+    "status": "已完成·限定体系",
+    "content": "求fcc Cu平衡晶格，并与文献能量指标对齐。",
+    "method": "对周期体相做能量/压力极小化；另求孤立原子能，以E_bulk/N−E_isolated定义负号形式的结合能。",
+    "expected": "得到可与文献同定义比较的晶格常数和结合能。",
+    "actual": "a=3.63467018 Å；V/atom=12.00425001 Å³；体相−3.727138243 eV/atom；孤立原子−0.017343739 eV；结合能−3.709794504 eV/atom，文献−3.7098。",
+    "limits": "不能直接把体相能−3.72714与文献结合能−3.7098相减判错；这是选定模型的0 K静态结果。",
+    "checks": "核对单位、原子归一化、孤立原子参考和正负号约定。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "10_Cu势函数复现结果与问题闭环_20261202.md"
+      },
+      {
+        "path": "cu-mlip/README.md",
+        "availability": "public",
+        "label": "cu-mlip/README.md"
+      }
+    ]
+  },
+  {
+    "id": "W09",
+    "stage": "B Cu势与物性复现",
+    "date": "12-02",
+    "title": "Cu能量—体积曲线与体模量",
+    "status": "已完成·限定范围",
+    "content": "描述均匀压缩/膨胀时能量变化，并提取抗体积压缩能力。",
+    "method": "32原子周期胞，晶格常数3.45–3.85 Å的17点；用有限差分与Birch–Murnaghan状态方程交叉提取B。",
+    "expected": "检查势能曲线是否平滑、有稳定极小值，得到局部弹性尺度。",
+    "actual": "有限差分B=137.894688 GPa；拟合B=138.482742 GPa；能量拟合RMSE=9.739×10⁻⁶ eV/atom。",
+    "limits": "拟合误差不是对实验的预测误差；小范围EOS通过不代表高压、熔化或其它晶型可信。",
+    "checks": "核对采样区间、点数、拟合残差和B的单位。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "10_Cu势函数复现结果与问题闭环_20261202.md"
+      },
+      {
+        "path": "cu-mlip/README.md",
+        "availability": "public",
+        "label": "cu-mlip/README.md"
+      }
+    ]
+  },
+  {
+    "id": "W10",
+    "stage": "B Cu势与物性复现",
+    "date": "12-02",
+    "title": "单空位形成能：固定胞与零压力定义对齐",
+    "status": "已完成·限定定义",
+    "content": "删除一个Cu原子，计算制造空位的能量代价。",
+    "method": "使用E_v=E_(N−1)−(N−1)E_N/N；分别进行固定晶胞离子弛豫和允许体积调整的零压力计算。",
+    "expected": "解释不同边界条件导致的数值差异，避免误判模型与文献不符。",
+    "actual": "27/26原子：固定胞1.013839218 eV，零压力0.989741567 eV；后者与文献DP 0.99 eV接近。",
+    "limits": "相同“空位形成能”名称可对应不同晶胞约束；小胞结果含周期缺陷相互作用。",
+    "checks": "核对完美胞/缺陷胞原子数、参考化学势和弛豫自由度。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "10_Cu势函数复现结果与问题闭环_20261202.md"
+      }
+    ]
+  },
+  {
+    "id": "W11",
+    "stage": "B Cu势与物性复现",
+    "date": "12-02",
+    "title": "Cu空位超胞尺寸敏感性",
+    "status": "已完成·局部收敛检查",
+    "content": "检查周期镜像对空位能的影响。",
+    "method": "扩大完美胞/缺陷胞，保持相同势、同类边界条件；比较相邻尺寸的能量差。",
+    "expected": "确认小胞与较大胞差异，判断当前尺寸是否足够用于这个指标。",
+    "actual": "固定胞N=500的形成能1.000076249 eV；N=256→500差0.865 meV。零压力N=27/108/500依次0.989741567/0.995946119/0.998788312 eV。",
+    "limits": "N指完美胞原子数，缺陷胞少1个；这不是对所有缺陷、温度与材料的普适收敛证明。",
+    "checks": "核对尺寸序列和边界条件是否一致；不要混合固定胞与零压力序列。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "10_Cu势函数复现结果与问题闭环_20261202.md"
+      }
+    ]
+  },
+  {
+    "id": "W12",
+    "stage": "B Cu势与物性复现",
+    "date": "12-02",
+    "title": "空位邻域局部弛豫与位移可视化",
+    "status": "已完成",
+    "content": "展示“缺一个原子”如何改变周围原子位置。",
+    "method": "用初始/最终位置和周期最小镜像匹配原子，统计径向位移，并绘制局部邻域箭头。",
+    "expected": "将单一形成能扩展为可检查的结构响应，帮助理解局部环境。",
+    "actual": "499原子缺陷体系最近12邻居平均径向位移−0.02621590 Å；展示箭头放大20倍。",
+    "limits": "放大箭头不是实际形变比例；不能仅从位移图推出完整扩散机制或有限温度行为。",
+    "checks": "核对原子匹配、周期边界、邻居选取和箭头放大标识。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "10_Cu势函数复现结果与问题闭环_20261202.md"
+      },
+      {
+        "path": "cu-mlip/results_20261202/cu_vacancy_local_relaxation.png",
+        "availability": "public",
+        "label": "cu-mlip/results_20261202/cu_vacancy_local_relaxation.png"
+      }
+    ]
+  },
+  {
+    "id": "W13",
+    "stage": "B Cu势与物性复现",
+    "date": "12-02后追查",
+    "title": "严格数组复验103/104与维里差异定位",
+    "status": "未全通过·原因已缩小",
+    "content": "保存不能逐位复现的失败格，而非只报告物性一致。",
+    "method": "区分同一几何重新求值与不同收敛终点之间的比较；检查总维里/原子维里出口并比较坐标及晶胞。",
+    "expected": "确定差异来自模型缺项、读取错误，还是终点几何微差。",
+    "actual": "5项物性复验通过，严格数组103/104；N500零压力维里差5.933214×10⁻⁶ eV超过1×10⁻⁶阈值。坐标差1.097585×10⁻⁷ Å、胞差6.544088×10⁻⁹ Å；同几何重算一致。",
+    "limits": "o_virial及o_atom_virial存在；缺失可选描述符不是维里缺失。终点差可解释该差异，但内部浮点归约机制未单独隔离；本轮未重跑。",
+    "checks": "保留失败项和原阈值；核对是否明确区分“数值接近”与“严格通过”。",
+    "evidence": [
+      {
+        "path": "cu-mlip/reproduction/provenance/virial_root_cause.json",
+        "availability": "public",
+        "label": "cu-mlip/reproduction/provenance/virial_root_cause.json"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "10_Cu势函数复现结果与问题闭环_20261202.md"
+      }
+    ]
+  },
+  {
+    "id": "W14",
+    "stage": "B Cu势与物性复现",
+    "date": "12-02—12-03",
+    "title": "空type_map工具接入失败与窄范围修复",
+    "status": "先失败后修复",
+    "content": "把既有Cu势接入有界计算worker。",
+    "method": "对ntypes=1但type_map=[]的旧图，用已知模型身份及哈希约束映射兼容；离线测试后再做真实回归。",
+    "expected": "让自动化工具可靠处理已知旧模型，同时拒绝未知元素映射。",
+    "actual": "作业4013665在113 s内于求值前失败，实际求值0；离线68/68测试后，12月3日真实Cu回归完成62次势求值，其中37个弹性采样。",
+    "limits": "68项软件测试不是68次材料模拟；修复不应推广为任意模型的默认Cu映射。",
+    "checks": "核对修复前后模型哈希、元素类型和真实求值次数。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "README.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "10_Cu势函数复现结果与问题闭环_20261202.md"
+      },
+      {
+        "path": "experiments/20261203/README.md",
+        "availability": "public",
+        "label": "experiments/20261203/README.md"
+      }
+    ]
+  },
+  {
+    "id": "W15",
+    "stage": "B Cu势与物性复现",
+    "date": "12-03",
+    "title": "Cu弹性常数与应变尺度交叉检查",
+    "status": "已完成·存在物理差异",
+    "content": "从体模量扩展到立方晶体三个独立弹性常数。",
+    "method": "施加小应变0.002/0.001/0.0005；用能量和应力两条路径提取弹性常数并比较应变尺度。",
+    "expected": "检验势在平衡邻域的二阶响应与计算实现一致性。",
+    "actual": "C11/C12/C44=172.308148/120.687568/75.223655 GPa；对文献DFT171.74/118.91/81.59相对差约+0.331%/+1.495%/−7.803%。末级应变差0.000840 GPa，双路径最大差0.001674 GPa。",
+    "limits": "小步长一致不消除C44相对DFT的差异；文献DFT不是本轮新算的独立DFT。",
+    "checks": "核对应变、应力符号、单位及比较对象；C44偏差必须保留。",
+    "evidence": [
+      {
+        "path": "experiments/20261203/README.md",
+        "availability": "public",
+        "label": "experiments/20261203/README.md"
+      },
+      {
+        "path": "experiments/20261203/QA.md",
+        "availability": "public",
+        "label": "experiments/20261203/QA.md"
+      }
+    ]
+  },
+  {
+    "id": "W16",
+    "stage": "B Cu势与物性复现",
+    "date": "12-01起",
+    "title": "图文解释、交互图与离线展示交付",
+    "status": "已交付历史材料·本版重整",
+    "content": "解释输入—描述符—神经网络—能量—导数—物性计算的关系，展示邻域及空位结果。",
+    "method": "已有图文报告、PNG/SVG和HTML；本版采用直接嵌入图片及本地脚本，不依赖远程内联可视化读取。",
+    "expected": "让初学者逐项核对概念和真实结果，避免只看到终端数字。",
+    "actual": "现有Cu流程/结果/局部弛豫图可复用；历史用户曾报告cu-local-environment.html的Invalid visualization read request。",
+    "limits": "现有图文件不证明当时那次内联展示已在用户端修好；本报告单独验收离线HTML，不能替代全部历史UI回执。",
+    "checks": "检查图片、放大标识、图注和概念说明；核对离线打开是否可读。",
+    "evidence": [
+      {
+        "path": "cu-mlip/results_20261202/cu_model_workflow.png",
+        "availability": "public",
+        "label": "cu-mlip/results_20261202/cu_model_workflow.png"
+      },
+      {
+        "path": "cu-mlip/results_20261202/cu_results_overview.png",
+        "availability": "public",
+        "label": "cu-mlip/results_20261202/cu_results_overview.png"
+      }
+    ]
+  },
+  {
+    "id": "W17",
+    "stage": "C Ag–Au二元探索",
+    "date": "12-03",
+    "title": "Ag–Au预训练势选型、转换与身份审计",
+    "status": "部分完成",
+    "content": "选择相对简单的二元金属体系开展方法迁移。",
+    "method": "冻结原始/转换模型SHA-256、元素类型和截断；转换结果和来源映射分开记录。",
+    "expected": "保证所用模型明确，避免类型标签或方法分支混淆。",
+    "actual": "元素0=Ag、1=Au，截断6 Å；该Ag–Au模型图节点1112→1113。原始哈希c836cb3d…a69ded8a，转换fd2df743…b9c63e1，完整值见证据。",
+    "limits": "精确checkpoint及训练D3分支、许可身份仍有缺口；不能把该节点数归给Cu，也不能宣称所选QE设置精确重现其训练标签。",
+    "checks": "核对模型身份、元素映射、许可及训练方法缺项。",
+    "evidence": [
+      {
+        "path": "binary-mlip/README.md",
+        "availability": "public",
+        "label": "binary-mlip/README.md"
+      },
+      {
+        "path": "experiments/20261204_dft_sop/model_identity_audit.json",
+        "availability": "public",
+        "label": "experiments/20261204_dft_sop/model_identity_audit.json"
+      }
+    ]
+  },
+  {
+    "id": "W18",
+    "stage": "C Ag–Au二元探索",
+    "date": "12-03",
+    "title": "二元势数值自洽测试及E02/E03失败修复",
+    "status": "已完成·数值自洽",
+    "content": "验证坐标变换和能量导数接口，而非先信任物性预测。",
+    "method": "平移/旋转/原子排列测试；用有限差分检查力和应变导数；将失败尝试与修复后运行分开。",
+    "expected": "排除实现错误，使后续物理差异更有解释价值。",
+    "actual": "本阶段8次短提交7完成、1失败；E02求值0，E03修复后继续；合计1166次MLIP求值。力/应变差分最大差约2.10×10⁻⁹ eV/Å及5.86×10⁻⁸ eV。",
+    "limits": "数值自洽只说明“自己与自己的导数一致”，不说明与真实材料或DFT一致。",
+    "checks": "核对失败是否保留；不要把求值次数当独立样本量。",
+    "evidence": [
+      {
+        "path": "experiments/20261203/README.md",
+        "availability": "public",
+        "label": "experiments/20261203/README.md"
+      },
+      {
+        "path": "experiments/20261203/QA.md",
+        "availability": "public",
+        "label": "experiments/20261203/QA.md"
+      }
+    ]
+  },
+  {
+    "id": "W19",
+    "stage": "C Ag–Au二元探索",
+    "date": "12-03",
+    "title": "Ag/Au端元平衡结构与二元缺陷状态构造",
+    "status": "已完成·模型预测",
+    "content": "构建完美P、单溶质S、单空位V和溶质—空位组合SV。",
+    "method": "先求纯Ag/Au平衡晶格；同一固定周期胞内替换一个元素、移除一个原子并区分近邻/远邻构型。",
+    "expected": "让缺陷比较具有相同参考，建立二元能量循环。",
+    "actual": "模型平衡晶格a_Ag=4.076226 Å、a_Au=4.108301 Å；已有局部几何和尺寸系列。",
+    "limits": "稀释近似取决于胞大小；周期胞“远邻”并非无限远，端元晶格也仍是该势预测。",
+    "checks": "核对元素数、空位位置、距离壳层与周期镜像。",
+    "evidence": [
+      {
+        "path": "experiments/20261203/README.md",
+        "availability": "public",
+        "label": "experiments/20261203/README.md"
+      },
+      {
+        "path": "experiments/20261203/figures/local_geometry.png",
+        "availability": "public",
+        "label": "experiments/20261203/figures/local_geometry.png"
+      }
+    ]
+  },
+  {
+    "id": "W20",
+    "stage": "C Ag–Au二元探索",
+    "date": "12-03",
+    "title": "溶质—空位结合能与尺寸系列",
+    "status": "已完成·限定模型",
+    "content": "探究Au在Ag中、Ag在Au中与空位相遇是否有利。",
+    "method": "同胞定义E_bind=E(S)+E(V)−E(SV)−E(P)，正值表示相对分离参考更有利；扩大超胞比较。",
+    "expected": "得到可进一步独立验证的弱相互作用候选，而非只做公开数据拟合。",
+    "actual": "近邻Au-in-Ag在N108/256/500为12.262/13.046/13.311 meV；Ag-in-Au在N108/256为−61.672/−59.957 meV，N500未完成。",
+    "limits": "这是模型预测，不是独立DFT或实验事实；meV信号对数值误差敏感，尚不能直接移植到SmCo。",
+    "checks": "核对正负号、四态能量循环、尺寸和哪些格子没有做。",
+    "evidence": [
+      {
+        "path": "experiments/20261203/README.md",
+        "availability": "public",
+        "label": "experiments/20261203/README.md"
+      },
+      {
+        "path": "experiments/20261203/figures/binding_and_size.png",
+        "availability": "public",
+        "label": "experiments/20261203/figures/binding_and_size.png"
+      }
+    ]
+  },
+  {
+    "id": "W21",
+    "stage": "C Ag–Au二元探索",
+    "date": "12-03",
+    "title": "扰动重启与更严弛豫E08",
+    "status": "已完成·局部稳健性",
+    "content": "检查弱结合能是否只是优化停止点或初始位置造成。",
+    "method": "联合施加0.01 Å位置扰动和更严格1×10⁻⁵ eV/Å力停止标准，重算12个状态。",
+    "expected": "观察局部极小值/终点稳定性，估计这一类数值扰动影响。",
+    "actual": "427次势求值、5分24秒；最大残余力2.222×10⁻⁶ eV/Å；结合能最大变化4.6371×10⁻⁹ eV。",
+    "limits": "这是联合改变两项条件，不能单独归因；扰动初始数组没有独立保存，只能依据种子和代码重建。",
+    "checks": "核对种子、停止标准、最大步数和原始初态保存缺口。",
+    "evidence": [
+      {
+        "path": "experiments/20261203/README.md",
+        "availability": "public",
+        "label": "experiments/20261203/README.md"
+      },
+      {
+        "path": "experiments/20261203/QA.md",
+        "availability": "public",
+        "label": "experiments/20261203/QA.md"
+      }
+    ]
+  },
+  {
+    "id": "W22",
+    "stage": "C Ag–Au二元探索",
+    "date": "12-03",
+    "title": "弛豫对二元结合能的贡献记账",
+    "status": "已完成·能量记账",
+    "content": "比较理想晶格与局部弛豫后的四态能量。",
+    "method": "对20个已有配对状态统一拆分弛豫前后能量差，保持同一能量定义。",
+    "expected": "说明不进行局部弛豫会改变怎样的结论。",
+    "actual": "N256中Au/Ag结合能8.254→13.046 meV；Ag/Au−81.594→−59.957 meV。",
+    "limits": "这是固定定义下的能量差记账，不是唯一的“化学能/弹性能”机制分解。",
+    "checks": "核对四态是否都采用相同弛豫协议；不要把记账表当完整物理机制证明。",
+    "evidence": [
+      {
+        "path": "experiments/20261203/README.md",
+        "availability": "public",
+        "label": "experiments/20261203/README.md"
+      },
+      {
+        "path": "experiments/20261203/figures/relaxation_effect.png",
+        "availability": "public",
+        "label": "experiments/20261203/figures/relaxation_effect.png"
+      }
+    ]
+  },
+  {
+    "id": "W23",
+    "stage": "C Ag–Au二元探索",
+    "date": "12-03",
+    "title": "16个训练帧的标签诊断",
+    "status": "已完成·非独立验证",
+    "content": "检查所用权重在一小组公开训练帧上的能量、力和应力误差。",
+    "method": "冻结16帧，统一单位/原子归一化和应力约定，计算RMSE与最大误差。",
+    "expected": "发现明显失配并了解标签尺度，为真正独立验证提供线索。",
+    "actual": "能量RMSE30.715 meV/atom；力RMSE0.079882 eV/Å、最大0.578477；应力RMSE4.474404 GPa、最大33.004459。",
+    "limits": "训练帧不是留出集；这些误差不能当10 meV结合能的置信区间，也不能声称独立泛化通过。",
+    "checks": "核对训练/验证身份、抽样范围和误差单位。",
+    "evidence": [
+      {
+        "path": "experiments/20261203/README.md",
+        "availability": "public",
+        "label": "experiments/20261203/README.md"
+      },
+      {
+        "path": "experiments/20261203/figures/diagnostics.png",
+        "availability": "public",
+        "label": "experiments/20261203/figures/diagnostics.png"
+      }
+    ]
+  },
+  {
+    "id": "W24",
+    "stage": "C Ag–Au二元探索",
+    "date": "12-03起",
+    "title": "从MLIP预测转向独立DFT比较的任务设计",
+    "status": "已执行后续阶段",
+    "content": "针对模型预测而非只复用公开标签，构建可比较的near/far独立计算。",
+    "method": "固定结构与组成，以Δ=E_far−E_near消去共同参考；先校验数值参数，再考虑模型和物理方法差异。",
+    "expected": "区分模型误差、数值未收敛及物理设置差异。",
+    "actual": "已进入QE独立单点、离子弛豫和后续k网格/展宽敏感性检查，见D–F阶段。",
+    "limits": "near/far能差不是四态绝对结合能；相同两几何反复算多个参数，不等于新增独立结构。",
+    "checks": "核对要回答的问题究竟是构型排序、结合能还是模型泛化。",
+    "evidence": [
+      {
+        "path": "experiments/20261203_dft_reference/README.md",
+        "availability": "public",
+        "label": "experiments/20261203_dft_reference/README.md"
+      },
+      {
+        "path": "docs/mlip-reference-sop.md",
+        "availability": "public",
+        "label": "docs/mlip-reference-sop.md"
+      }
+    ]
+  },
+  {
+    "id": "W25",
+    "stage": "D 独立DFT基线",
+    "date": "12-03—12-04",
+    "title": "QE参考输入、赝势与物理设置冻结",
+    "status": "已完成·输入冻结",
+    "content": "为31原子Ag30Au1周期小胞准备独立DFT单点。",
+    "method": "Quantum ESPRESSO 7.3.1、PBE、PAW、scalar-relativistic、无SOC、D3 zero 2-body、197 bands、k=3³、MV degauss 0.02 Ry；冻结赝势和输入哈希。",
+    "expected": "提供一套可重复的独立参考，而不是只在MLIP内部比较。",
+    "actual": "12月4日阶段接受30个SCF：24个原胞、6个缺陷单点；缺陷只有两种独立几何。该30不是截至12月13日的累计SCF总数，后续P07–P19另列。",
+    "limits": "初次107原子试点未形成有效参考，后缩减为31原子周期小胞；小胞不能替代大胞稀缺陷验证。QE本轮设置与MLIP训练标签方法是否完全一致仍待核。",
+    "checks": "核对代码版本、赝势文件、SOC/D3/展宽和原子组成。",
+    "evidence": [
+      {
+        "path": "experiments/20261204_dft_sop/README.md",
+        "availability": "public",
+        "label": "experiments/20261204_dft_sop/README.md"
+      },
+      {
+        "path": "experiments/20261204_dft_sop/input_manifest.json",
+        "availability": "public",
+        "label": "experiments/20261204_dft_sop/input_manifest.json"
+      }
+    ]
+  },
+  {
+    "id": "W26",
+    "stage": "D 独立DFT基线",
+    "date": "12-04",
+    "title": "首轮QE作业故障与解析器修复",
+    "status": "已完成·保留失败",
+    "content": "处理初次提交中0标签、超时、解析和未执行项目。",
+    "method": "将调度回执、原始pw.out、解析标签和拒绝原因分开；修正D02解析问题，保留D04/D13等失败身份。",
+    "expected": "避免“runner COMPLETE”被误读为科学结果通过。",
+    "actual": "首轮12次提交、0自动重试；30个SCF最终接受；失败和未执行不改写为成功。",
+    "limits": "旧D02审计记录与修正标签并存；181/181离线工具测试和后续319测试不能计作319次DFT。",
+    "checks": "核对任务总数、接受数、拒绝数、未执行数和原始归档。",
+    "evidence": [
+      {
+        "path": "experiments/20261204_dft_sop/decision_log.md",
+        "availability": "public",
+        "label": "experiments/20261204_dft_sop/decision_log.md"
+      },
+      {
+        "path": "experiments/20261204_dft_sop/completed_summary.json",
+        "availability": "public",
+        "label": "experiments/20261204_dft_sop/completed_summary.json"
+      }
+    ]
+  },
+  {
+    "id": "W27",
+    "stage": "D 独立DFT基线",
+    "date": "12-04基线；12-11补齐",
+    "title": "基线截断检查与后续配对敏感性补齐",
+    "status": "已完成·但未达全局收敛",
+    "content": "检查参考能差对数值设置的局部敏感性。",
+    "method": "同一near/far几何分别改变ecut、k网格和smearing；比较Δ而不是比较绝对能量。",
+    "expected": "判断后续模型差异是否可能被QE设置吞没。",
+    "actual": "12月4日基线Δ=52.258515 meV；80/640 Ry为52.140417 meV，变化−0.118097 meV。12月11日P07补齐缺失far点后：k4−k3=+0.474158 meV，degauss 0.01−0.02=+0.437967 meV。三项均在局部2 meV目标内，但不是全收敛证明。",
+    "limits": "局部两点敏感性不是误差条、置信区间或“完全收敛”；P19后k5变化更大，说明更高k网格成本/敏感性仍是问题。",
+    "checks": "核对同几何、同参考和差值方向；不要把局部门槛升格为全局收敛。",
+    "evidence": [
+      {
+        "path": "experiments/20261204_dft_sop/README.md",
+        "availability": "public",
+        "label": "experiments/20261204_dft_sop/README.md"
+      },
+      {
+        "path": "experiments/20261204_dft_sop/figures/sensitivity_and_scale.png",
+        "availability": "public",
+        "label": "experiments/20261204_dft_sop/figures/sensitivity_and_scale.png"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "paired_summary.csv"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "kmesh_sensitivity.json"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "smearing_sensitivity.json"
+      }
+    ]
+  },
+  {
+    "id": "W28",
+    "stage": "D 独立DFT基线",
+    "date": "12-04",
+    "title": "能量定义、压力差与原胞EOS限制",
+    "status": "已完成·边界明确",
+    "content": "解释QE输出F=E−TS、内部能和D3项，避免混算。",
+    "method": "保留smearing correction、internal E和pressure字段；用小范围五点压力数据检查趋势，不伪造完整EOS。",
+    "expected": "让后续MLIP/QE差异有一致能量口径。",
+    "actual": "基线near/far的D3直接差1.006141 meV；从总差中相减得到PBE代数部分51.252374 meV，不是另跑了一次无D3计算。五点原胞压力检查Ag/Au相关差异0.157/0.048 GPa仍保留，不宣称完整EOS。",
+    "limits": "smearing correction不是物理离子温度；F和internal E不可混用；压力五点不能称收敛EOS。",
+    "checks": "核对能量口径和图中“局部/未完成”标识。",
+    "evidence": [
+      {
+        "path": "experiments/20261204_dft_sop/figures/energy_definition_and_missing_pair.png",
+        "availability": "public",
+        "label": "experiments/20261204_dft_sop/figures/energy_definition_and_missing_pair.png"
+      },
+      {
+        "path": "experiments/20261204_dft_sop/figures/endpoint_eos.png",
+        "availability": "public",
+        "label": "experiments/20261204_dft_sop/figures/endpoint_eos.png"
+      }
+    ]
+  },
+  {
+    "id": "W29",
+    "stage": "D 独立DFT基线",
+    "date": "12-04",
+    "title": "资源成本、内外超时与科学接受门",
+    "status": "已完成·用于SOP",
+    "content": "记录DFT资源消耗和为何没有继续扩展到大胞。",
+    "method": "分别统计逻辑CPU小时、分配CPU×elapsed、内存估计和任务外限；按科学标签接受。",
+    "expected": "把计算成本作为方案设计变量，而非事后解释。",
+    "actual": "预留47.533333/48 logical CPU·h；分配CPU×elapsed约18.262222 CPU·h；两者不是利用率；107原子试点约28 GB并触及1700 s超时。",
+    "limits": "不能把launcher timer或外部walltime当真实MPI峰值；资源数字不能代替收敛性。",
+    "checks": "核对报告中资源口径和未完成原因。",
+    "evidence": [
+      {
+        "path": "experiments/20261204_dft_sop/figures/resource_accounting.png",
+        "availability": "public",
+        "label": "experiments/20261204_dft_sop/figures/resource_accounting.png"
+      },
+      {
+        "path": "experiments/20261204_dft_sop/README.md",
+        "availability": "public",
+        "label": "experiments/20261204_dft_sop/README.md"
+      }
+    ]
+  },
+  {
+    "id": "W30",
+    "stage": "E MPI/QE恢复",
+    "date": "12-11",
+    "title": "MPI启动问题的隔离诊断尝试",
+    "status": "先失败后恢复·根因未完全隔离",
+    "content": "在不直接重投昂贵配对SCF前，先判断MPI环境、工作目录和编译器/启动器问题。",
+    "method": "按P02 smoke、P03 workdir、P04 mpicc、P05 QE smoke、P06伪势路径逐步缩小范围；每次独立提交并保存回执。",
+    "expected": "区分MPI启动错误、QE二进制错误、伪势路径错误和科学收敛错误。",
+    "actual": "P02–P05分别有提交回执4074653/4074657/4074660/4074669；P06最终QE 7.3.1、8 MPI ranks初始化接受，耗时2.43 s；随后P07成功完成实际SCF。",
+    "limits": "早期某次D14 job4073025仍是0个有效DFT且Hydra signal11；MPI恢复后也不能追溯证明那次失败的唯一根因已被严格隔离。",
+    "checks": "逐项核对作业号、回执、stderr、QE banner和是否有能量标签。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "12_MPI启动失败核查与下一步_20261211.md"
+      },
+      {
+        "path": "experiments/20261211_launch_audit/README.md",
+        "availability": "public",
+        "label": "experiments/20261211_launch_audit/README.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "slurm-4074699.out"
+      }
+    ]
+  },
+  {
+    "id": "W31",
+    "stage": "E MPI/QE恢复",
+    "date": "12-11",
+    "title": "P07补齐k网格/展宽远邻配对",
+    "status": "已完成·第一轮DFT配对",
+    "content": "补算此前缺失的k4与较小展宽far单点，使既有near点可以成对比较。",
+    "method": "在修复MPI/QE启动和伪势路径后，以相同设置运行far；用配对CSV和归档哈希验收。",
+    "expected": "补齐构型排序比较的最小near/far参考。",
+    "actual": "P07两项合计runtime约653.6 s；far k4能量−155586.3218633118 eV。补齐后k4配对Δ=52.732673 meV，较小展宽配对Δ=52.696482 meV；旧k3基线Δ=52.258515 meV。",
+    "limits": "基线near/far在12月4日已经存在，P07不是第一次得到基线。这里只是在相同MLIP端点上补齐参数配对，尚不是DFT弛豫端点。",
+    "checks": "核对near/far输入哈希、能量定义、差值和最大力。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "paired_summary.csv"
+      },
+      {
+        "path": "experiments/agau_fixed_geometry_2x2/README.md",
+        "availability": "public",
+        "label": "experiments/agau_fixed_geometry_2x2/README.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "results.json"
+      }
+    ]
+  },
+  {
+    "id": "W32",
+    "stage": "F 固定胞离子弛豫",
+    "date": "12-11",
+    "title": "P08 near/far固定胞离子弛豫首次尝试",
+    "status": "一项接受、一项拒绝",
+    "content": "把MLIP结构和DFT单点推进到固定晶胞离子弛豫。",
+    "method": "限制离子步数和walltime；要求QE打印离子收敛、最终坐标标签和能量/力证据。",
+    "expected": "得到可被后续MLIP重新评价的DFT弛豫几何。",
+    "actual": "near未证明离子收敛且缺最终坐标标签，拒绝；far接受，E=−155586.2088087096 eV，残余力0.003573185 eV/Å，cell_relaxed=false。",
+    "limits": "near的部分输出不能当最终能量；far仍不是全胞/有限尺寸收敛，也不是论文复现。",
+    "checks": "核对“near拒绝/far接受”是否保持；不要把P08整体称成功。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "results.json"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "p08_pair.json"
+      }
+    ]
+  },
+  {
+    "id": "W33",
+    "stage": "F 固定胞离子弛豫",
+    "date": "12-11",
+    "title": "P09 near continuation续算",
+    "status": "局部接受·续算证据需谨慎",
+    "content": "从P08 near最后状态继续运行，验证能否获得可接受终点。",
+    "method": "只续接相同科学父签名，单独记录parent_output_sha256与续算回执。",
+    "expected": "恢复near的弛豫过程而不改变几何/物理设置。",
+    "actual": "P09单项标记ACCEPTED_RELAX，打印离子收敛，但只有1条SCF，能量与P08最后记录相同，力范数约0.007192 eV/Å、last_energy_change=null。旧结果顶层仍写RUNNING，不能只读顶层判终态；P11后来提供更强的独立多步证据。",
+    "limits": "“打印收敛/接受”与最终力达到目标不完全等价；必须查看解析记录和父输出关系。",
+    "checks": "核对续算是否提供独立、完整的离子收敛证据。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "results.json"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "pair.json"
+      }
+    ]
+  },
+  {
+    "id": "W34",
+    "stage": "F 固定胞离子弛豫",
+    "date": "12-11",
+    "title": "P10更严力阈值尝试",
+    "status": "已提交·此处缺完整终态证据",
+    "content": "尝试把near弛豫力阈值收紧到更严格标准。",
+    "method": "先运行preflight并提交受限作业，不把提交回执当结果。",
+    "expected": "确认更严格停止标准是否可在现有资源内完成。",
+    "actual": "保存了P10 preflight信息和提交号4075277。PREFLIGHT_ONLY_NO_QE_NO_MPI_NO_SCHEDULER表示提交前检查阶段，不等于后续计算被拦截。本次定位到的P10目录没有独立results.json或终态日志。",
+    "limits": "不能仅凭preflight文字断言“未启动QE”或“完成更严弛豫”；需补4075277终态/运行日志。后续P11有独立完整验收，不能反向替代P10回执。",
+    "checks": "核对是否有QE banner、SCF/ionic labels和final coordinates。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "submission_output.txt"
+      }
+    ]
+  },
+  {
+    "id": "W35",
+    "stage": "F 固定胞离子弛豫",
+    "date": "12-11",
+    "title": "P11独立near弛豫修复与验收",
+    "status": "已完成·固定胞局部参考",
+    "content": "重新修复计时/验收路径，对near进行独立多步BFGS/离子弛豫。",
+    "method": "使用独立优化历史和最终坐标；保留父输入、输出哈希、收敛标签与资源计时。",
+    "expected": "得到near的可用DFT固定胞弛豫几何，并与far组成同类端点。",
+    "actual": "最终E=−155586.25953495133 eV，力范数0.003256845 eV/Å，最后能量变化−7.89130×10⁻⁶ eV，elapsed1329.0036 s；cell_relaxed=false、finite_size_converged=false、paper_reproduction=false。",
+    "limits": "这说明固定胞局部弛豫完成，不说明数值参考全局收敛，也不等于完整论文复现。",
+    "checks": "核对P11是否有独立优化历史、最终坐标和严格状态字段。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "results.json"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "parsed_relax.json"
+      }
+    ]
+  },
+  {
+    "id": "W36",
+    "stage": "F 固定胞离子弛豫",
+    "date": "12-11",
+    "title": "MLIP与DFT弛豫几何迁移比较P12/P13b",
+    "status": "已完成·四结构证据",
+    "content": "把DFT弛豫后的near/far几何交给MLIP重新求值，同时把MLIP弛豫几何交给DFT。",
+    "method": "对四个端点保存几何、能量和模型；比较同一模型在两类几何上的Δ。",
+    "expected": "判断模型差异来自几何弛豫还是能量面本身。",
+    "actual": "P13b更新P11几何：DFT Δ=50.726241723 meV，MLIP Δ=27.629172282 meV；DFT near/far各下降2.374193/3.906467 meV；MLIP在DFT端点上升2.055210/3.421984 meV。",
+    "limits": "只有四个结构、同一小胞；绝对能量零点不同；不能做全球模型验证或误差分布。",
+    "checks": "核对四个结构是否成对、能量差方向、端点是否来自P11。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "results.json"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "results.json"
+      },
+      {
+        "path": "experiments/agau_fixed_geometry_2x2/README.md",
+        "availability": "public",
+        "label": "experiments/agau_fixed_geometry_2x2/README.md"
+      }
+    ]
+  },
+  {
+    "id": "W37",
+    "stage": "F 固定胞离子弛豫",
+    "date": "12-11",
+    "title": "P14固定弛豫几何SCF力复核",
+    "status": "已完成·局部检查",
+    "content": "在P11/P13b几何上收紧SCF阈值，检查力和能量是否受电子收敛影响。",
+    "method": "near约473.84 s/16 iter/max force0.002508538 eV/Å；far约246.57 s/15 iter/max force0.003675723 eV/Å；比较父输出匹配力分量。",
+    "expected": "判断端点上的模型差异是否只是电子SCF不够紧。",
+    "actual": "能量对比输出精度不变；匹配力分量变化约0.000529/0.000073 eV/Å。",
+    "limits": "这是固定几何电子收敛检查，不是重新离子弛豫，也不替代k/展宽敏感性。",
+    "checks": "核对P14输入几何和父输出配对，检查阈值和最大力。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "results.json"
+      },
+      {
+        "path": "docs/mlip-reference-sop.md",
+        "availability": "public",
+        "label": "docs/mlip-reference-sop.md"
+      }
+    ]
+  },
+  {
+    "id": "W38",
+    "stage": "G k网格与展宽敏感性",
+    "date": "12-12",
+    "title": "P14–P17：k3/k4 × MV 0.02/0.01 Ry的2×2检查",
+    "status": "已完成·科学敏感性失败",
+    "content": "进一步测试固定弛豫几何上的数值设置，而不是把k4结果直接当真值。",
+    "method": "固定晶胞、几何、原子顺序、60/480 Ry截断和1×10⁻¹⁰ Ry SCF阈值，仅交叉改变k网格与MV展宽；另记录k3=8 MPI、k4=16 MPI的执行配置混杂。",
+    "expected": "判断Δ是否在局部目标内稳定，决定是否值得申请更高k。",
+    "actual": "P14(k3,0.02) ΔF=50.726242；P15(k4,0.02)=51.297817；P16(k3,0.01)=50.236301；P17(k4,0.01)=55.258978 meV。联合变化4.532736 meV，四角交互4.451102 meV；四条参数边的匹配力变化均超0.005 eV/Å目标。",
+    "limits": "8个SCF但只有2个独立几何；这不是统计显著性检验。P15/P16/P17相对P14的目标为事先冻结，其余边使用同值只作描述性参照。k与MPI同时变化，不能唯一归因。",
+    "checks": "核对参数矩阵、MPI进程数、能量口径和失败门槛。",
+    "evidence": [
+      {
+        "path": "experiments/agau_fixed_geometry_2x2/README.md",
+        "availability": "public",
+        "label": "experiments/agau_fixed_geometry_2x2/README.md"
+      },
+      {
+        "path": "experiments/agau_fixed_geometry_2x2/sensitivity.png",
+        "availability": "public",
+        "label": "experiments/agau_fixed_geometry_2x2/sensitivity.png"
+      }
+    ]
+  },
+  {
+    "id": "W39",
+    "stage": "G k网格与展宽敏感性",
+    "date": "12-13",
+    "title": "P18 k5超时失败审计",
+    "status": "失败·原因已定位",
+    "content": "尝试更高k网格时判断是科学设置不行还是执行预算不够。",
+    "method": "保留P18原始作业和任务门禁；区分QE正常返回、内部max_seconds停止和科学接受。",
+    "expected": "在不接受未收敛能量的前提下定位失败原因。",
+    "actual": "P18 job4085934 FAILED、exit2:0、13m29；near打印JOB DONE但4.0×10⁻¹⁰ Ry仍未达1×10⁻¹⁰ Ry，缺最终能量/完整力块；far未执行。判定为资源cap不匹配，不是MPI失败。",
+    "limits": "P18没有有效near/far Δ；不可将最后打印能量当收敛值。",
+    "checks": "核对内部cap、QE收敛阈值、任务门禁和作业终态。",
+    "evidence": [
+      {
+        "path": "experiments/20261213_p18_timeout_diagnosis.md",
+        "availability": "public",
+        "label": "experiments/20261213_p18_timeout_diagnosis.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "verified_snapshot"
+      }
+    ]
+  },
+  {
+    "id": "W40",
+    "stage": "G k网格与展宽敏感性",
+    "date": "12-13",
+    "title": "P19同输入受控恢复",
+    "status": "执行成功·科学目标失败",
+    "content": "只调整P18的执行预算，恢复同一k5/sigma输入。",
+    "method": "near max_seconds1000/timeout1050 s，far650/700 s；16 MPI、64 GiB、1800 s walltime、1 submission、0 retry；不改科学输入。",
+    "expected": "验证P18是否只是时间上限失败，同时复核k5数值稳定性。",
+    "actual": "P19 job4086012 completed 19m04；near847.370 s/16 iter/9.4×10⁻¹¹ Ry，far296.552 s/14 iter/6.3×10⁻¹¹ Ry，2项SCF接受。ΔF(k5)=15.302187 meV，相对P17变化−39.956791 meV；匹配力变化0.021966222/0.015211162 eV/Å，局部目标失败。",
+    "limits": "执行恢复成功不等于参考收敛；k5结果显示数值敏感性仍未通过。P20 k5+MV0.02仅是建议未提交。",
+    "checks": "核对是否只改预算；不要把P19写成最终真值或MLIP验证。",
+    "evidence": [
+      {
+        "path": "experiments/20261213_p18_timeout_diagnosis.md",
+        "availability": "public",
+        "label": "experiments/20261213_p18_timeout_diagnosis.md"
+      },
+      {
+        "path": "experiments/agau_fixed_geometry_3rd_k/README.md",
+        "availability": "public",
+        "label": "experiments/agau_fixed_geometry_3rd_k/README.md"
+      },
+      {
+        "path": "experiments/agau_fixed_geometry_3rd_k/p18_p19_summary.png",
+        "availability": "public",
+        "label": "experiments/agau_fixed_geometry_3rd_k/p18_p19_summary.png"
+      }
+    ]
+  },
+  {
+    "id": "W41",
+    "stage": "H SOP与迁移",
+    "date": "12-13",
+    "title": "失败—修复—验收的可迁移SOP",
+    "status": "已形成·待用户逐项核对",
+    "content": "把Cu和Ag–Au经验提炼为以后迁移到其它材料/模型的工作流。",
+    "method": "阶段化：身份→接口→最小物性→独立参考→收敛矩阵→资源恢复→归档；每阶段都有接受/拒绝标签和停止条件。",
+    "expected": "将“能跑”与“物理可信”分开，把失败变成可复用判断规则。",
+    "actual": "已形成模型参考SOP、DFT参考SOP、SCF timeout恢复SOP、任务模板和交接文档。",
+    "limits": "SOP是方法资产，不等于其它材料已验证；不同元素的赝势、磁性、SOC、相稳定性都需重新核查。",
+    "checks": "核对每条SOP是否能在新材料上落地；标出需要材料专业判断的门。",
+    "evidence": [
+      {
+        "path": "docs/mlip-reference-sop.md",
+        "availability": "public",
+        "label": "docs/mlip-reference-sop.md"
+      },
+      {
+        "path": "docs/scf-timeout-recovery-sop.md",
+        "availability": "public",
+        "label": "docs/scf-timeout-recovery-sop.md"
+      },
+      {
+        "path": "docs/templates/mlip_reference_task.md",
+        "availability": "public",
+        "label": "docs/templates/mlip_reference_task.md"
+      }
+    ]
+  },
+  {
+    "id": "W42",
+    "stage": "H SOP与迁移",
+    "date": "12-13",
+    "title": "GitHub公开发布与版本状态",
+    "status": "已完成·需区分本轮动作",
+    "content": "整理可公开代码、报告、图示和SOP，并记录远端版本。",
+    "method": "本轮报告只引用已存在的公开入口；历史发布回执显示P19版本已推送到main。",
+    "expected": "让后续核对者能按commit和路径复查。",
+    "actual": "历史交接记录远端/本地一致，HEAD=1f0323dbb59a0292f7b8ba8a444a54ee92696948；本HTML生成本轮未再次push。",
+    "limits": "本HTML属于本地专用目录，尚未纳入GitHub；公开仓库的摘要不包含所有私有计算原始文件。",
+    "checks": "核对commit、仓库路径、公开内容和本地HTML是否需要另行提交。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "03_新对话交接.md"
+      },
+      {
+        "path": "experiments/20261213_p18_timeout_diagnosis.md",
+        "availability": "public",
+        "label": "experiments/20261213_p18_timeout_diagnosis.md"
+      }
+    ]
+  },
+  {
+    "id": "W43",
+    "stage": "I 当前边界与下一步",
+    "date": "12-13",
+    "title": "当前科学结论的最小可信表述",
+    "status": "当前结论",
+    "content": "总结可以说什么，不能说什么。",
+    "method": "把证据按模型内部自洽、独立DFT局部参考、结构弛豫、参数敏感性和全局验证分层。",
+    "expected": "避免把局部成功堆叠成“复杂材料路线已经走通”。",
+    "actual": "Cu：预训练势的体相/EOS/空位/弹性局部复现已走通；Ag–Au：二元模型构造和有限MLIP分析已走通；DFT：固定胞局部弛豫已做，但数值参考敏感性未通过。",
+    "limits": "还没有SmCo复杂磁性体系、SOC/磁矩/大胞稀缺陷、独立留出集或完整DP-GEN主动学习闭环。",
+    "checks": "核对这段是否符合你的验收尺度；如果要进入SmCo，先定义磁性/SOC/缺陷化学势等新增门槛。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "README.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "03_新对话交接.md"
+      },
+      {
+        "path": "docs/scope.md",
+        "availability": "public",
+        "label": "docs/scope.md"
+      }
+    ]
+  },
+  {
+    "id": "W44",
+    "stage": "I 当前边界与下一步",
+    "date": "12-13",
+    "title": "建议的下一步顺序",
+    "status": "建议·未执行",
+    "content": "给后续工作提供可审计的最小顺序，而不是自动启动。",
+    "method": "先补同输入k5+MV0.02并固定MPI配置，再做一个更大/第二个二元体系；之后再考虑磁性/SOC体系和Agent编排。",
+    "expected": "用最小额外成本区分数值问题、模型问题和材料问题。",
+    "actual": "当前P20拟1800 s、16 MPI、64 GiB、0 GPU、1提交、0重试，但未准备/提交。更复杂材料路线尚未执行。",
+    "limits": "本报告未执行这些建议；真正提交前必须冻结该次资源、输入和重试边界，并确认用户当前授权覆盖它，不自动沿用旧的时间窗口。",
+    "checks": "核对优先级：先收敛参考，还是先扩材料；核对是否接受新增HPC成本。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "03_新对话交接.md"
+      },
+      {
+        "path": "experiments/agau_fixed_geometry_3rd_k/README.md",
+        "availability": "public",
+        "label": "experiments/agau_fixed_geometry_3rd_k/README.md"
+      }
+    ]
+  },
+  {
+    "id": "W45",
+    "stage": "H SOP与迁移",
+    "date": "12-13",
+    "title": "P19执行证据归档与完整性核验",
+    "status": "已完成·历史回执",
+    "content": "把可接受SCF、失败诊断和调度终态带回本地，避免只有远端零散日志。",
+    "method": "以文件数量、字节数和SHA-256核对下载归档；将恢复尝试P19与失败P18分别保留。",
+    "expected": "可离线复核实际算过什么，后续修改摘要不覆盖原始证据。",
+    "actual": "P19归档22/22文件、309981字节；归档SHA-256为4f349e73583d2cca60dde3df6088a5103791f524ebef19256dcc07e24d99cc34。",
+    "limits": "归档通过不是科学收敛通过；本次只读取已有回执，不重新运行或重新收集HPC。",
+    "checks": "核对归档清单、内容哈希与P19作业号；不要误用P18档案。",
+    "evidence": [
+      {
+        "path": "experiments/agau_fixed_geometry_3rd_k/recovery_P19/collection_receipt.json",
+        "availability": "public",
+        "label": "experiments/agau_fixed_geometry_3rd_k/recovery_P19/collection_receipt.json"
+      },
+      {
+        "path": "experiments/20261213_p18_timeout_diagnosis.md",
+        "availability": "public",
+        "label": "experiments/20261213_p18_timeout_diagnosis.md"
+      }
+    ]
+  },
+  {
+    "id": "W46",
+    "stage": "H SOP与迁移",
+    "date": "截至12-13",
+    "title": "计算工具软件测试与科学验收分离",
+    "status": "已形成·历史测试结果",
+    "content": "测试解析器、输入约束、差值计算、错误拒绝和归档工具。",
+    "method": "离线测试使用已存证据/夹具，检查边界行为；另用真实SCF状态判断科学结果。",
+    "expected": "防止正常结束但缺精度/力块的输出混入参考数据。",
+    "actual": "最新软件验证记录319项：277 DFT、25 binary、6 factorial、11 pair。早期68、181、225等是各时点/不同范围的基线，不能简单相加。",
+    "limits": "319不是319个SCF、319个独立结构或319个模型精度通过项；Cu严格数组103/104仍保留。这里引用历史记录，本次未重跑全部科学工具测试。",
+    "checks": "核对测试覆盖范围、日期和真实计算回执是否分开。",
+    "evidence": [
+      {
+        "path": "experiments/agau_fixed_geometry_3rd_k/software_validation.json",
+        "availability": "public",
+        "label": "experiments/agau_fixed_geometry_3rd_k/software_validation.json"
+      }
+    ]
+  },
+  {
+    "id": "W47",
+    "stage": "I 当前边界与下一步",
+    "date": "规划阶段",
+    "title": "完整训练、主动学习与Agent对照实验",
+    "status": "未执行·保留计划",
+    "content": "入门路线原设想从固定工作流走向Agent4Science任务对照。",
+    "method": "在稳定任务定义上比较人工/脚本/Agent的操作成功率、成本、错误恢复与结果一致性；训练/主动学习需独立设计。",
+    "expected": "最终让流程迁移到其它材料时具有可测的可靠性，而不是只靠聊天叙述。",
+    "actual": "已有有界worker、任务卡、验收工具与SOP；未发现完整DP-GEN主动学习闭环训练或正式Agent对照基准的完成证据。",
+    "limits": "写出Agent任务模板不等于Agent基准完成；没有训练新大模型，也不能把自设Ag–Au实验称论文训练复现。",
+    "checks": "确认哪些是未来目标；如果开展对照，先冻结任务、成本口径、失败规则及比较组。",
+    "evidence": [
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "01_复现路线.md"
+      },
+      {
+        "path": null,
+        "availability": "local_only",
+        "label": "02_Agent任务与验收.md"
+      },
+      {
+        "path": "docs/scope.md",
+        "availability": "public",
+        "label": "docs/scope.md"
+      }
+    ]
+  }
+]
