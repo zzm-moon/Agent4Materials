@@ -12,3 +12,8 @@ experiments/20261203_dft_reference/** -text whitespace=blank-at-eol,blank-at-eof
 
 # Preserve frozen P19 evidence bytes independently of Windows checkout defaults.
 experiments/agau_fixed_geometry_3rd_k/recovery_P19/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Frozen P24b-P26 evidence must retain its archived byte identity.
+experiments/agau_fixed_geometry_3rd_k/p25/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/agau_fixed_geometry_3rd_k/p24b_mlip_derivative_audit/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+experiments/agau_fixed_geometry_3rd_k/p26_hpc6_compatibility_probe/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

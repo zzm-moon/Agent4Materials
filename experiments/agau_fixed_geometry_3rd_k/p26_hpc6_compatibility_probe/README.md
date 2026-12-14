@@ -8,8 +8,8 @@ Can the unchanged Ag–Au Deep Potential be loaded and evaluated with the stock 
 
 - One saved P23 near-perturbed 31-atom geometry.
 - Same model bytes as the HPC4 probe; public model SHA-256: `fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1`.
-- One evaluation, 2 CPU cores, 4 GiB, one submission, zero automatic retries, 600 s scheduler walltime.
-- The queue required a GPU allocation, so the corrected Slurm request reserved one GPU. **The worker explicitly set `CUDA_VISIBLE_DEVICES=-1`; the inference itself ran on CPU.** Therefore this is not a GPU validation.
+- One evaluation, 2 CPU cores, 4 GiB, one accepted corrected submission, zero automatic retries, 600 s scheduler walltime.
+- The queue required a GPU allocation, so the corrected Slurm request reserved one GPU. **The launch script explicitly set `CUDA_VISIBLE_DEVICES=-1`; the inference itself ran on CPU.** Therefore this is not a GPU validation.
 
 ## Results
 
@@ -22,3 +22,7 @@ Can the unchanged Ag–Au Deep Potential be loaded and evaluated with the stock 
 ## Submission history and limitation
 
 The first CPU-only submission was rejected by the HPC6 partition policy. A corrected request with one GPU allocation was accepted; because the worker disabled GPU visibility, the scientific inference remained CPU-only. This establishes a runtime/API compatibility point, not GPU performance or materials accuracy.
+
+## Reuse
+
+The copied worker is execution evidence, not a turnkey package. Use a dedicated server job, an existing compatible environment, and the exact model hash; do not run inference on a login node. Preserve the geometry/worker hashes and provide an external timeout. This CPU probe launched with `CUDA_VISIBLE_DEVICES=-1`.

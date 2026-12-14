@@ -29,3 +29,7 @@ The worker output and an independent offline recalculation from `samples.json` a
 ## Interpretation
 
 The model API is numerically self-consistent for this one deterministic mixed cell. That does **not** show that the model is accurate for Ag–Au, stable during relaxation, or reliable outside its training domain. DFT-labelled holdouts and broader structure/temperature coverage remain necessary.
+
+## Reuse and limits
+
+The published request replaces a private model path with `MODEL_PATH_REQUIRED`; it is not byte-identical to the frozen server request. The original request hash is in the execution receipt. For reruns, recreate a `source/` directory with the two archived Python files, use a separate nonexisting `output/` directory, supply the verified model path, and submit a bounded server job in the documented legacy environment. Only six force components and the xx strain derivative were checked at one finite-difference step: this is not a full Hessian, full strain tensor or step-size-convergence test.

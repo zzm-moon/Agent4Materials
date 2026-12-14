@@ -2,5 +2,11 @@
   "scheduler_receipt": "JobID|State|Elapsed|ExitCode|MaxRSS|AllocTRES\n2576398|COMPLETED|00:00:14|0:0||billing=2,cpu=2,gres/gpu:nvidia=1,mem=4G,node=1\n2576398.batch|COMPLETED|00:00:14|0:0|853564K|cpu=2,mem=4G,node=1\n",
   "original_request_sha256": "0588b10c519b477d0c4fc34ff312e91291a26fa966f2545f8e7fdaf121942617",
   "archive_sha256": "14311699272f4cd16a9a20fefab6b55489dc5d8f5c0b4fae35befb3c0e036b6c",
-  "automatic_retries": 0
+  "automatic_retries": 0,
+  "rejected_scheduler_submissions": 1,
+  "accepted_scheduler_submissions": 1,
+  "inference_device": "CPU",
+  "allocated_gpus": 1,
+  "gpu_visibility": "CUDA_VISIBLE_DEVICES=-1",
+  "request_limit_scope": "The max_submissions=1 in the corrected request bounds that corrected attempt, not the complete history."
 }

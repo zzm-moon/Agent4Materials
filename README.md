@@ -33,7 +33,7 @@ The “agent” in this repository currently means an evidence-aware workflow la
 
 ## Current results
 
-Published result snapshot: December 14, 2026, including the four-corner Ag–Au study, the completed k=6 reference diagnostic, and a same-geometry MLIP probe. Pending calculations are not counted as results.
+Published result snapshot: December 15, 2026 (Asia/Shanghai), including the k=7 reference diagnostic, MLIP derivative/symmetry audit, and CPU runtime compatibility check. Pending calculations are not counted as results.
 
 | Study | Status | What is supported by the public evidence |
 |---|---|---|
@@ -139,7 +139,7 @@ Each public result should make it possible to distinguish:
 
 The project keeps these categories separate because a completed job can still produce a numerically unconverged reference, and a passing software test can still say nothing about an MLIP's independent physical accuracy.
 
-For the 47-item illustrated work-review snapshot through the earlier paired-reference stage (P19), see [`docs/work-review/README.md`](docs/work-review/README.md). The later four-corner results (P20) are in the Ag–Au study linked above. Most detailed study reports are in Chinese. For the reusable reference-calculation procedure, see [`docs/mlip-reference-sop.md`](docs/mlip-reference-sop.md) and [`docs/scf-timeout-recovery-sop.md`](docs/scf-timeout-recovery-sop.md).
+For the 47-item illustrated work-review snapshot through the earlier paired-reference stage (P19), see [`docs/work-review/README.md`](docs/work-review/README.md). Later results through P26 are in the Ag–Au study linked above; the original 47-item HTML is a historical snapshot, not a complete current index. Most detailed study reports are in Chinese. For the reusable reference-calculation procedure, see [`docs/mlip-reference-sop.md`](docs/mlip-reference-sop.md) and [`docs/scf-timeout-recovery-sop.md`](docs/scf-timeout-recovery-sop.md).
 
 ## Known limitations and next steps
 
