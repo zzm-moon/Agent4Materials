@@ -1,0 +1,10 @@
+{
+  "session": "20261214_MLIP_P23_perturbation_probe",
+  "job_id": "4097723",
+  "status": "COMPLETED",
+  "exit_code": "0:0",
+  "elapsed": "00:00:03",
+  "model_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "scope": "MLIP-only finite-output probe on two new deterministic perturbations; no DFT labels, no training, no accuracy certification",
+  "local_files": 3
+}

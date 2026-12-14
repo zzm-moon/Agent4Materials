@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "records": [
+    {
+      "name": "P23_near_perturbed",
+      "source_geometry": "P21_near",
+      "perturbation_angstrom": "deterministic Au and first-four-Ag displacement",
+      "atom_count": 31,
+      "energy_ev": -99.13322095335009,
+      "fmax_ev_per_angstrom": 0.22482129385838545,
+      "pressure_gpa": -1.0549533162418319,
+      "atomic_energy_sum_error_ev": 1.4210854715202004e-14,
+      "atomic_virial_sum_error_ev": 3.552713678800501e-15
+    },
+    {
+      "name": "P23_far_perturbed",
+      "source_geometry": "P21_far",
+      "perturbation_angstrom": "deterministic Au and first-four-Ag displacement",
+      "atom_count": 31,
+      "energy_ev": -99.10756513169648,
+      "fmax_ev_per_angstrom": 0.14752114852720144,
+      "pressure_gpa": -1.0384464241556763,
+      "atomic_energy_sum_error_ev": 0.0,
+      "atomic_virial_sum_error_ev": 4.440892098500626e-15
+    }
+  ],
+  "evaluations": 2,
+  "scope": "MLIP-only finite-output probe on two new deterministic perturbations derived from P21; no DFT labels, no training, no accuracy certification",
+  "limitations": [
+    "MLIP-only probe; no DFT labels and no accuracy claim",
+    "Two new deterministic perturbations derived from P21 structures",
+    "No training, no weight modification, no independent holdout certification"
+  ],
+  "runtime_seconds": 2.835993332788348,
+  "model_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1"
+}

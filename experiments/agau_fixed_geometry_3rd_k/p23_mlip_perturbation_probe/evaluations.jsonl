@@ -1,0 +1,2 @@
+{"evaluation": 1, "label": "P23_near_perturbed", "atoms": 31, "energy_ev": -99.13322095335009, "fmax_ev_per_angstrom": 0.22482129385838545, "seconds": 0.4071120787411928}
+{"evaluation": 2, "label": "P23_far_perturbed", "atoms": 31, "energy_ev": -99.10756513169648, "fmax_ev_per_angstrom": 0.14752114852720144, "seconds": 0.08326883614063263}
