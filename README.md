@@ -143,6 +143,12 @@ For the 47-item illustrated work-review snapshot through the earlier paired-refe
 
 ## Known limitations and next steps
 
+The latest bounded results are recorded in the Ag–Au study:
+
+- [P25 k=7 reference check](experiments/agau_fixed_geometry_3rd_k/p25/README.md) reduced the fixed-geometry pair-energy change to 3.023865 meV, but did not pass the frozen 2 meV target.
+- [P24b MLIP derivative audit](experiments/agau_fixed_geometry_3rd_k/p24b_mlip_derivative_audit/README.md) passed all 11 internal numerical checks on one deterministic mixed cell; this is not an accuracy result.
+- [P26 HPC6 compatibility probe](experiments/agau_fixed_geometry_3rd_k/p26_hpc6_compatibility_probe/README.md) loaded the model with DeepMD-kit 3.2.0, but the worker ran on CPU despite a queue-required GPU allocation, so GPU validation remains open.
+
 The following are intentionally open:
 
 - reproduce a complete DP-GEN-style sampling, DFT labeling, and multi-model training loop;

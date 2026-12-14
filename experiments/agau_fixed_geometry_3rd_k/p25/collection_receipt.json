@@ -1,0 +1,120 @@
+{
+  "job_id": "4097922",
+  "verification": "all_collected_files_sha256_match",
+  "archive_sha256": "f44d741b69219cd19a0645eb78bbd7051ba9d8b89213da09084d52830d1b2bfd",
+  "file_count": 22,
+  "total_bytes": 496950,
+  "files": [
+    {
+      "path": "./closeout_sacct.txt",
+      "bytes": 380,
+      "sha256": "3e514d7153fd0441fccbfe0697ad9d1e17af8bb6f50a222b45c19c0e5724d46e"
+    },
+    {
+      "path": "./environment.sh",
+      "bytes": 255,
+      "sha256": "c4fea5f6a256625b81f647e7c7e2fdeb2eb2792e09e54f8f2f0f74543bef8347"
+    },
+    {
+      "path": "./modules.txt",
+      "bytes": 115,
+      "sha256": "6dbe8872aba46aa6b41f7f6160b9051a3c73166c26fbcbe3a70293ca6ec07068"
+    },
+    {
+      "path": "./preflight.log",
+      "bytes": 333,
+      "sha256": "1e07e9ce7dd322f822be4a8e877550497f573a2e3f47cfa35c5d2072ca6cc045"
+    },
+    {
+      "path": "./request.json",
+      "bytes": 2373,
+      "sha256": "2ac711db6c1957c9be6663c1c6b20c6801063e10c760781724d922f64b99cb27"
+    },
+    {
+      "path": "./results.json",
+      "bytes": 11505,
+      "sha256": "906cf8c528587d90c913c1ecc64d268c6a191ae1825f84c64de5cc61083c5118"
+    },
+    {
+      "path": "./run.sh",
+      "bytes": 1307,
+      "sha256": "d1d244e4163fc1801664af2cb8fe845f4be3ce52f3f212ed147e07e56b00ebc7"
+    },
+    {
+      "path": "./slurm-4097922.err",
+      "bytes": 116,
+      "sha256": "047e451392e5ac2f68f348a31f4b9c7799b8fcea4d7caa9149b0ebaaae48b4dd"
+    },
+    {
+      "path": "./slurm-4097922.out",
+      "bytes": 292,
+      "sha256": "dd3ab6d1183456b195f18f33bc09d0171f1691c84bbd51fde4bdedd39ec3886c"
+    },
+    {
+      "path": "./source/qe_reference.py",
+      "bytes": 13954,
+      "sha256": "1ba9fb7b57aa865458a787031a86aa1ac6d33c2662c50b90aa6ed7bc6d43dcc5"
+    },
+    {
+      "path": "./source/run_bounded.py",
+      "bytes": 5597,
+      "sha256": "d27d1c9a39dfe58164e8a33ae189b264ccd6212f15f9cd3658024c1e428cf208"
+    },
+    {
+      "path": "./submission_attempt.txt",
+      "bytes": 21,
+      "sha256": "e48b5c89a9d84d00d2d9e404f703ed46022831002f9d5f7c8a42904b5671fb83"
+    },
+    {
+      "path": "./submission_jobid.txt",
+      "bytes": 8,
+      "sha256": "84aa7ed72a45b33b8150118d8f77c34ad87724d36db4ec76e94606df136bacb9"
+    },
+    {
+      "path": "./submit_once.sh",
+      "bytes": 1159,
+      "sha256": "4b37073470acd6a532dde96dca82c1c3b1e1d88742fc6a910e44f3fb54659e57"
+    },
+    {
+      "path": "./tasks/Ag_far_k7_sigma002_scf_m950/pw.err",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "./tasks/Ag_far_k7_sigma002_scf_m950/pw.in",
+      "bytes": 2420,
+      "sha256": "b9380b6fb01fe6aeefa77da10d75d8bffb6c089475d429861d18d3fccfce2c15"
+    },
+    {
+      "path": "./tasks/Ag_far_k7_sigma002_scf_m950/pw.out",
+      "bytes": 148275,
+      "sha256": "08bd641e946d24c6a374f10ef7a0bb9728da17ec53d08165aafaae035a11960d"
+    },
+    {
+      "path": "./tasks/Ag_far_k7_sigma002_scf_m950/resource_usage.txt",
+      "bytes": 797,
+      "sha256": "f124acab5de001d02ad8248fbdb5fb4810277878ab9b5a8e2c11ab0c8930c52b"
+    },
+    {
+      "path": "./tasks/Ag_near_k7_sigma002_scf_m2550/pw.err",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "./tasks/Ag_near_k7_sigma002_scf_m2550/pw.in",
+      "bytes": 2424,
+      "sha256": "5f7ece9acfd64decfdd10e40bf4271f64763d17694cb45e3927e24bf5af073c3"
+    },
+    {
+      "path": "./tasks/Ag_near_k7_sigma002_scf_m2550/pw.out",
+      "bytes": 304820,
+      "sha256": "f639da6832c4a24cb0ae6d135a147199edbbf15f24f7a312720c8e1ef4ccf2e1"
+    },
+    {
+      "path": "./tasks/Ag_near_k7_sigma002_scf_m2550/resource_usage.txt",
+      "bytes": 799,
+      "sha256": "7a60fdf8010024a3097b74e865b0a2a38827de4ffaa5218c6436e444cd0851fd"
+    }
+  ],
+  "scope": "Private archive integrity receipt; raw private logs, model weights and pseudopotentials are not redistributed."
+}

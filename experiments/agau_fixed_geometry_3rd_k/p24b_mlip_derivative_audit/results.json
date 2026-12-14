@@ -1,0 +1,117 @@
+{
+  "status": "numerical_checks_pass",
+  "scope": "MLIP-only numerical derivative and invariance audit on a deterministic 32-atom Ag-Au periodic cell; not DFT validation or accuracy certification",
+  "evaluations": 18,
+  "errors": {
+    "translation_energy_ev": 0.0,
+    "translation_force_ev_per_angstrom": 1.6008028236313976e-14,
+    "translation_virial_ev": 1.7763568394002505e-14,
+    "permutation_energy_ev": 0.0,
+    "permutation_force_ev_per_angstrom": 3.3306690738754696e-16,
+    "permutation_virial_ev": 8.526512829121202e-14,
+    "rotation_energy_ev": 0.0,
+    "rotation_force_ev_per_angstrom": 1.2895934320411584e-14,
+    "rotation_virial_ev": 3.907985046680551e-14,
+    "force_finite_difference_ev_per_angstrom": 5.591760998679973e-09,
+    "virial_energy_derivative_ev": 6.165779694811135e-06
+  },
+  "limits": {
+    "translation_energy_ev": 1e-08,
+    "translation_force_ev_per_angstrom": 1e-07,
+    "translation_virial_ev": 1e-07,
+    "permutation_energy_ev": 1e-08,
+    "permutation_force_ev_per_angstrom": 1e-07,
+    "permutation_virial_ev": 1e-07,
+    "rotation_energy_ev": 1e-08,
+    "rotation_force_ev_per_angstrom": 1e-07,
+    "rotation_virial_ev": 1e-07,
+    "force_finite_difference_ev_per_angstrom": 0.0001,
+    "virial_energy_derivative_ev": 0.0001
+  },
+  "checks": {
+    "translation_energy_ev": true,
+    "translation_force_ev_per_angstrom": true,
+    "translation_virial_ev": true,
+    "permutation_energy_ev": true,
+    "permutation_force_ev_per_angstrom": true,
+    "permutation_virial_ev": true,
+    "rotation_energy_ev": true,
+    "rotation_force_ev_per_angstrom": true,
+    "rotation_virial_ev": true,
+    "force_finite_difference_ev_per_angstrom": true,
+    "virial_energy_derivative_ev": true
+  },
+  "finite_difference_samples": [
+    {
+      "atom": 0,
+      "component": 0,
+      "step_angstrom": 0.0001,
+      "finite_difference_force_ev_per_angstrom": -0.20708000327829268,
+      "model_force_ev_per_angstrom": -0.2070800019376606,
+      "plus_energy_ev": -114.25261009802776,
+      "minus_energy_ev": -114.25265151402841,
+      "absolute_error": 1.3406320775732894e-09
+    },
+    {
+      "atom": 0,
+      "component": 1,
+      "step_angstrom": 0.0001,
+      "finite_difference_force_ev_per_angstrom": 0.3934400394456361,
+      "model_force_ev_per_angstrom": 0.3934400338538751,
+      "plus_energy_ev": -114.25267014631594,
+      "minus_energy_ev": -114.25259145830805,
+      "absolute_error": 5.591760998679973e-09
+    },
+    {
+      "atom": 0,
+      "component": 2,
+      "step_angstrom": 0.0001,
+      "finite_difference_force_ev_per_angstrom": -0.019736060679065304,
+      "model_force_ev_per_angstrom": -0.01973606155200219,
+      "plus_energy_ev": -114.2526288306415,
+      "minus_energy_ev": -114.25263277785363,
+      "absolute_error": 8.729368859705655e-10
+    },
+    {
+      "atom": 1,
+      "component": 0,
+      "step_angstrom": 0.0001,
+      "finite_difference_force_ev_per_angstrom": 0.010459949422170212,
+      "model_force_ev_per_angstrom": 0.010459948758359783,
+      "plus_energy_ev": -114.25263184979852,
+      "minus_energy_ev": -114.25262975780863,
+      "absolute_error": 6.638104285000557e-10
+    },
+    {
+      "atom": 1,
+      "component": 1,
+      "step_angstrom": 0.0001,
+      "finite_difference_force_ev_per_angstrom": -0.07641170512329154,
+      "model_force_ev_per_angstrom": -0.07641170433122417,
+      "plus_energy_ev": -114.25262316327283,
+      "minus_energy_ev": -114.25263844561385,
+      "absolute_error": 7.920673700256842e-10
+    },
+    {
+      "atom": 1,
+      "component": 2,
+      "step_angstrom": 0.0001,
+      "finite_difference_force_ev_per_angstrom": -0.16513340518997666,
+      "model_force_ev_per_angstrom": -0.16513340120403636,
+      "plus_energy_ev": -114.25261429136489,
+      "minus_energy_ev": -114.25264731804593,
+      "absolute_error": 3.985940300044177e-09
+    }
+  ],
+  "strain_energies_ev": [
+    -114.25451930793754,
+    -114.25073844831482
+  ],
+  "model_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "limitations": [
+    "MLIP-only audit; no DFT labels",
+    "Deterministic 32-atom mixed Ag-Au periodic cell",
+    "Passing derivative checks does not establish transferability, relaxation validity, or accuracy against DFT"
+  ],
+  "runtime_seconds": 8.638916499912739
+}

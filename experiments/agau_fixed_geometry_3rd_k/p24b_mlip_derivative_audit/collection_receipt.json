@@ -1,0 +1,85 @@
+{
+  "job_id": "4097943",
+  "verification": "all_collected_files_sha256_match",
+  "archive_sha256": "eddb112087cc32619b82b593535ef0af0875610d2f26dccffb4abf2521539fd7",
+  "file_count": 15,
+  "total_bytes": 47107,
+  "files": [
+    {
+      "path": "./TASK.md",
+      "bytes": 619,
+      "sha256": "f01454e77256202444f75bbe4c13cf5045aca3119797768b3d7c5517d3f5a75b"
+    },
+    {
+      "path": "./closeout_sacct.txt",
+      "bytes": 242,
+      "sha256": "af8607605e67f0bb19413cea91bef8329cf3ba48019545354aec9bff9c5a68f1"
+    },
+    {
+      "path": "./modules.txt",
+      "bytes": 57,
+      "sha256": "72618ee02fda555759578f20164522703566fa9ab38c209f3a50ba9e0d321b74"
+    },
+    {
+      "path": "./output/evaluations.jsonl",
+      "bytes": 2929,
+      "sha256": "294223bbd3c5db866aa24357149f80d638f97f2d277cbebc7999b2c5b806e0bd"
+    },
+    {
+      "path": "./output/results.json",
+      "bytes": 4300,
+      "sha256": "c01d190f72c3862eb1427ef730fd8d52316b8c60c62b1b1a56453530149d72d2"
+    },
+    {
+      "path": "./output/samples.json",
+      "bytes": 21891,
+      "sha256": "7ffe34723f8ba01abea0aea10599b4be422c30361e26cfb66d1174a77ca7efb1"
+    },
+    {
+      "path": "./request.json",
+      "bytes": 1393,
+      "sha256": "7765784157220d04466e2537515fb3a4a2fb5ba40c1cb0aafe6bf4a673fb6c0e"
+    },
+    {
+      "path": "./run.sh",
+      "bytes": 838,
+      "sha256": "fa32a6d84a22d96c4e51daf353f0224a7b3114511c63c9f81fa437ef752c717d"
+    },
+    {
+      "path": "./slurm-4097943.err",
+      "bytes": 2194,
+      "sha256": "ab142627f021928410b454ee19a3c64b001a31a7ca0aab281f077d2a9d34eec5"
+    },
+    {
+      "path": "./slurm-4097943.out",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "./source/binary_core.py",
+      "bytes": 6514,
+      "sha256": "f734d69aa92d4270512ff815055bbfa0c4384b9f8361aad5bac84c471f8a186f"
+    },
+    {
+      "path": "./source/mlip_derivative_audit.py",
+      "bytes": 5121,
+      "sha256": "0e98b628003c292221d1ff778d45b2b9c89dd6432093e7927221af50702ef2dd"
+    },
+    {
+      "path": "./submission_attempt.txt",
+      "bytes": 21,
+      "sha256": "ec27ec227073ca6b16bc22bb630dec5765b9eff6a212e9c9f802faef6d675998"
+    },
+    {
+      "path": "./submission_jobid.txt",
+      "bytes": 8,
+      "sha256": "2d032ede5565ce955118e932482f6c513be9ed2c55ef8b024bf19d3ae72d2931"
+    },
+    {
+      "path": "./submit_once.sh",
+      "bytes": 980,
+      "sha256": "36e1db1ecf13e51c756d3dde9ea948221dd52a550ac601490988de0fd8eea32b"
+    }
+  ],
+  "scope": "Private archive integrity receipt; raw private logs, model weights and pseudopotentials are not redistributed."
+}

@@ -1,0 +1,30 @@
+{
+  "errors": {
+    "translation_energy_ev": 0.0,
+    "translation_force_ev_per_angstrom": 1.6008028236313976e-14,
+    "translation_virial_ev": 1.7763568394002505e-14,
+    "permutation_energy_ev": 0.0,
+    "permutation_force_ev_per_angstrom": 3.3306690738754696e-16,
+    "permutation_virial_ev": 8.526512829121202e-14,
+    "rotation_energy_ev": 0.0,
+    "rotation_force_ev_per_angstrom": 1.289246487345963e-14,
+    "rotation_virial_ev": 3.907985046680551e-14,
+    "force_finite_difference_ev_per_angstrom": 5.591760998679973e-09,
+    "virial_energy_derivative_ev": 6.165779694811135e-06
+  },
+  "matches_worker": true,
+  "checks": {
+    "translation_energy_ev": true,
+    "translation_force_ev_per_angstrom": true,
+    "translation_virial_ev": true,
+    "permutation_energy_ev": true,
+    "permutation_force_ev_per_angstrom": true,
+    "permutation_virial_ev": true,
+    "rotation_energy_ev": true,
+    "rotation_force_ev_per_angstrom": true,
+    "rotation_virial_ev": true,
+    "force_finite_difference_ev_per_angstrom": true,
+    "virial_energy_derivative_ev": true
+  },
+  "evaluation_log_lines": 18
+}

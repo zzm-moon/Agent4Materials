@@ -1,0 +1,16 @@
+{
+  "delta_F_meV": 31.58888197503984,
+  "previous_delta_F_meV": 34.612747258506715,
+  "P25_minus_P21_delta_F_meV": -3.0238652834668756,
+  "max_matched_force_component_change_ev_A": {
+    "near": 0.0037921203660416505,
+    "far": 0.0033979702188356147
+  },
+  "energy_gate_passed": false,
+  "force_gates_passed": {
+    "near": true,
+    "far": true
+  },
+  "numerically_converged_reference": false,
+  "independent_accuracy_established": false
+}

@@ -1,0 +1,10 @@
+{
+  "energy_difference_ev": 5.542233338928781e-13,
+  "new_fmax_ev_A": 0.22482129385838745,
+  "old_fmax_ev_A": 0.22482129385838545,
+  "fmax_difference_ev_A": 1.9984014443252818e-15,
+  "componentwise_force_comparison_available": false,
+  "inference_device": "CPU",
+  "GPU_validation": false,
+  "scope": "One identical saved geometry, same model hash; no accuracy claim"
+}

@@ -1,0 +1,6 @@
+{
+  "scheduler_receipt": "JobID|State|Elapsed|ExitCode|MaxRSS|AllocTRES\n4097922|COMPLETED|00:43:14|0:0||billing=16,cpu=16,energy=1256125,node=1\n4097922.batch|COMPLETED|00:43:14|0:0|42672K|cpu=16,mem=0,node=1\n4097922.extern|COMPLETED|00:43:14|0:0|1620K|billing=16,cpu=16,node=1\n4097922.0|COMPLETED|00:33:06|0:0|12742896K|cpu=16,mem=64G,node=1\n4097922.1|COMPLETED|00:10:07|0:0|8056764K|cpu=16,mem=64G,node=1\n",
+  "original_request_sha256": "2ac711db6c1957c9be6663c1c6b20c6801063e10c760781724d922f64b99cb27",
+  "archive_sha256": "f44d741b69219cd19a0645eb78bbd7051ba9d8b89213da09084d52830d1b2bfd",
+  "automatic_retries": 0
+}

@@ -1,0 +1,70 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "session": "20261215_QE_P25_k7_sigma002",
+  "cpus": 16,
+  "memory_gib": 64,
+  "gpus": 0,
+  "slurm_walltime_seconds": 3900,
+  "automatic_retries": 0,
+  "max_submissions": 1,
+  "binary_sha256": "1c84b196905ec77ff804fd83ddc83bdbd5ee5a59a9c0f47b2c1a947bb458f400",
+  "pseudopotentials": {
+    "Ag": {
+      "file": "Ag.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "sha256": "1bf3b9d1ea5c878ed41c5a948ea6da200a6ff61a56263c459cc089c702bb02cb"
+    },
+    "Au": {
+      "file": "Au.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "sha256": "66d989cca647c024b22c317231b68409c86a00568ea7c84ca96e170f6c0f0294"
+    }
+  },
+  "tasks": [
+    {
+      "name": "Ag_near_k7_sigma002_scf_m2550",
+      "atoms": 31,
+      "method": "pbe_d3zero_2body",
+      "dry_run": false,
+      "timeout_seconds": 2650,
+      "input_sha256": "5f7ece9acfd64decfdd10e40bf4271f64763d17694cb45e3927e24bf5af073c3",
+      "parent_input_sha256": "9e7158dc09ada47ae6234f8ca898600d51e4f4b7124619146ff1c83798358509",
+      "qe_max_seconds": 2550
+    },
+    {
+      "name": "Ag_far_k7_sigma002_scf_m950",
+      "atoms": 31,
+      "method": "pbe_d3zero_2body",
+      "dry_run": false,
+      "timeout_seconds": 1050,
+      "input_sha256": "b9380b6fb01fe6aeefa77da10d75d8bffb6c089475d429861d18d3fccfce2c15",
+      "parent_input_sha256": "f8f9057abf87b7b1af95fdf1b738d0936cc5b844b57b559d7d6ad05167f3d72a",
+      "qe_max_seconds": 950
+    }
+  ],
+  "scope": "P25: fixed P21 geometry and electronic method; k6 to k7 only. No relaxation or training.",
+  "predeclared_comparison": {
+    "deltaF_change_ev_target": 0.002,
+    "max_force_component_change_ev_A_target": 0.005,
+    "interpretation": "Local sensitivity target, not accuracy certification. Retain failures.",
+    "edges": [
+      "P25-P21 at sigma=0.02 Ry; k6 to k7"
+    ]
+  },
+  "kpoint_grid": [
+    7,
+    7,
+    7,
+    0,
+    0,
+    0
+  ],
+  "smearing_width_ry": 0.02,
+  "comparison_to": [
+    "P21_k6_sigma002"
+  ],
+  "authorization": "User authorized continued server calculations within this three-hour session. New bounded P25: one submission, zero automatic retries, 3900 s walltime, 16 MPI, 64 GiB.",
+  "wrapper_timeout_seconds": 3840,
+  "source_sha256": {
+    "qe_reference.py": "1ba9fb7b57aa865458a787031a86aa1ac6d33c2662c50b90aa6ed7bc6d43dcc5",
+    "run_bounded.py": "d27d1c9a39dfe58164e8a33ae189b264ccd6212f15f9cd3658024c1e428cf208"
+  }
+}

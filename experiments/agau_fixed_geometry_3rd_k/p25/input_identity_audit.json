@@ -1,0 +1,16 @@
+{
+  "near": {
+    "full_input_equal_after_mesh_and_max_seconds_normalization": true,
+    "parent_input_sha256": "9e7158dc09ada47ae6234f8ca898600d51e4f4b7124619146ff1c83798358509",
+    "new_input_sha256": "5f7ece9acfd64decfdd10e40bf4271f64763d17694cb45e3927e24bf5af073c3",
+    "raw_output_sha256": "f639da6832c4a24cb0ae6d135a147199edbbf15f24f7a312720c8e1ef4ccf2e1",
+    "archived_output_reparse_matches": true
+  },
+  "far": {
+    "full_input_equal_after_mesh_and_max_seconds_normalization": true,
+    "parent_input_sha256": "f8f9057abf87b7b1af95fdf1b738d0936cc5b844b57b559d7d6ad05167f3d72a",
+    "new_input_sha256": "b9380b6fb01fe6aeefa77da10d75d8bffb6c089475d429861d18d3fccfce2c15",
+    "raw_output_sha256": "08bd641e946d24c6a374f10ef7a0bb9728da17ec53d08165aafaae035a11960d",
+    "archived_output_reparse_matches": true
+  }
+}

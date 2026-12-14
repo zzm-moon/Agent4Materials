@@ -1,0 +1,75 @@
+{
+  "job_id": "2576398",
+  "verification": "all_collected_files_sha256_match",
+  "archive_sha256": "14311699272f4cd16a9a20fefab6b55489dc5d8f5c0b4fae35befb3c0e036b6c",
+  "file_count": 13,
+  "total_bytes": 17290,
+  "files": [
+    {
+      "path": "./closeout_sacct.txt",
+      "bytes": 191,
+      "sha256": "3fd0b8269e935bc42e0bad926936ed6d36035ac5b6466640a854c7e79de332ed"
+    },
+    {
+      "path": "./geometries.json",
+      "bytes": 6965,
+      "sha256": "15951e9c29c1e4ea88c05bafd177dc970ff85cabaed5370d80fc8f12a9ec535b"
+    },
+    {
+      "path": "./hashes.txt",
+      "bytes": 399,
+      "sha256": "a2af63cdbc9e1d63cc89f12914df23e5dd5677d059521ef6ddd06cc21cac3359"
+    },
+    {
+      "path": "./output/results.json",
+      "bytes": 3775,
+      "sha256": "ab100660995a1ce4b3fa33f888602e41afb0841a7f329f46d3469e563485c631"
+    },
+    {
+      "path": "./request.json",
+      "bytes": 647,
+      "sha256": "0588b10c519b477d0c4fc34ff312e91291a26fa966f2545f8e7fdaf121942617"
+    },
+    {
+      "path": "./run.sh",
+      "bytes": 535,
+      "sha256": "3a74884f0bfe18a7b5c615e74160414188f161f7cd425e53f8a20aec3c7ad108"
+    },
+    {
+      "path": "./slurm-2576398.err",
+      "bytes": 2365,
+      "sha256": "dd817b2b153a0d5e0542926df604c13f6bd181815ea809f0f50aa7624e802d50"
+    },
+    {
+      "path": "./slurm-2576398.out",
+      "bytes": 60,
+      "sha256": "37e87b847456a8dde3ded70a420693e8951d04a9092b6af24bea0c14e658b0da"
+    },
+    {
+      "path": "./submission_attempt.txt",
+      "bytes": 21,
+      "sha256": "100c9c8f7e190dd64a64d9db98bdc604075d3e1576de94987ecf49d07203a20f"
+    },
+    {
+      "path": "./submission_attempt_preflight_rejected.txt",
+      "bytes": 21,
+      "sha256": "8bdd6a9f0d7d0519e1bde16997bff88f6e817f096219dede4f507013221a8a1a"
+    },
+    {
+      "path": "./submission_jobid.txt",
+      "bytes": 8,
+      "sha256": "e564a1a04d30cafe44ba74d4385cd59d2f53ff7970171707804503f3d920062a"
+    },
+    {
+      "path": "./submit_once.sh",
+      "bytes": 467,
+      "sha256": "5ddee4b03b9cde30932af7d4b807b8ac462bc0bdc46e587b9fd51e75e3630b4d"
+    },
+    {
+      "path": "./worker.py",
+      "bytes": 1836,
+      "sha256": "7f5594f7b4e8c06cc006fa2e0f62c716501a3bdbbe45f3a832967b1bf016adba"
+    }
+  ],
+  "scope": "Private archive integrity receipt; raw private logs, model weights and pseudopotentials are not redistributed."
+}

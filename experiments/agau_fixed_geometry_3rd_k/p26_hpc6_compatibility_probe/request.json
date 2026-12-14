@@ -1,0 +1,15 @@
+{
+  "scope": "One existing P23 frame with unchanged model on HPC6 DeepMD 3.2.0 TF using stock API; compatibility only, no accuracy certification",
+  "model_path": "AgAu-converted-dp21.pb",
+  "model_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "geometries_sha256": "15951e9c29c1e4ea88c05bafd177dc970ff85cabaed5370d80fc8f12a9ec535b",
+  "worker_sha256": "7f5594f7b4e8c06cc006fa2e0f62c716501a3bdbbe45f3a832967b1bf016adba",
+  "max_submissions": 1,
+  "automatic_retries": 0,
+  "cpus": 2,
+  "memory_gib": 4,
+  "gpus": 1,
+  "walltime_seconds": 600,
+  "wrapper_timeout_seconds": 480,
+  "max_evaluations": 1
+}
