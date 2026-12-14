@@ -1,0 +1,14 @@
+[
+  {
+    "file": "near.in",
+    "original_input_sha256": "ebd5dcd3f8e8e9b6c46129292416e3f063bad309be5ff2af17da3b52659adcb1",
+    "public_input_sha256": "f0676a3a27a028d30870b3ac9d4863e50f084b7f8d42d5ec47f74a512de69977",
+    "change": "site path substitution only; hashes differ intentionally"
+  },
+  {
+    "file": "far.in",
+    "original_input_sha256": "4670db634fe1f2717d60af7351edb4c53c762942c18a12e829e0d3b5f3c8db44",
+    "public_input_sha256": "1dfbe51bd194f97c2802e40b10252a522b479ed504943bdbcb3080c56f48570c",
+    "change": "site path substitution only; hashes differ intentionally"
+  }
+]

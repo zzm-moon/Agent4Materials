@@ -1,0 +1,161 @@
+{
+  "status": "COMPLETE_LOCAL_SENSITIVITY_NOT_CONVERGED",
+  "units": {
+    "pair_values": "meV",
+    "edge_energy_changes": "meV",
+    "force_component_changes": "eV/angstrom"
+  },
+  "pair_values_meV": {
+    "P15": {
+      "delta_F_meV": 51.297816913574934,
+      "delta_E_internal_meV": 62.80428764875978,
+      "delta_minus_TS_meV": -11.506334674116028
+    },
+    "P17": {
+      "delta_F_meV": 55.258978391066194,
+      "delta_E_internal_meV": 52.04857903299853,
+      "delta_minus_TS_meV": 3.2102632923704313
+    },
+    "P19": {
+      "delta_F_meV": 15.302187006454915,
+      "delta_E_internal_meV": 3.6346248525660485,
+      "delta_minus_TS_meV": 11.667426080692273
+    },
+    "P20": {
+      "delta_F_meV": 24.85556047759019,
+      "delta_E_internal_meV": 12.091787619283423,
+      "delta_minus_TS_meV": 12.76390888947436
+    }
+  },
+  "edges": {
+    "k4_to_k5_sigma002": {
+      "from": "P15",
+      "to": "P20",
+      "energy_change_meV": {
+        "delta_F_meV": -26.442256435984746,
+        "delta_E_internal_meV": -50.71250002947636,
+        "delta_minus_TS_meV": 24.270243563590387
+      },
+      "forces": {
+        "near": {
+          "max_abs_component_ev_A": 0.007977105327602435,
+          "rms_component_ev_A": 0.0036523300818107067,
+          "atom_1based": 20,
+          "component": "y",
+          "target_pass": false
+        },
+        "far": {
+          "max_abs_component_ev_A": 0.006744518370194903,
+          "rms_component_ev_A": 0.00387487905266292,
+          "atom_1based": 7,
+          "component": "x",
+          "target_pass": false
+        }
+      },
+      "energy_target_pass": false,
+      "force_target_pass": false,
+      "joint_target_pass": false
+    },
+    "k4_to_k5_sigma001": {
+      "from": "P17",
+      "to": "P19",
+      "energy_change_meV": {
+        "delta_F_meV": -39.95679138461128,
+        "delta_E_internal_meV": -48.413954180432484,
+        "delta_minus_TS_meV": 8.457162788321842
+      },
+      "forces": {
+        "near": {
+          "max_abs_component_ev_A": 0.021966221674199513,
+          "rms_component_ev_A": 0.008282645968297963,
+          "atom_1based": 20,
+          "component": "y",
+          "target_pass": false
+        },
+        "far": {
+          "max_abs_component_ev_A": 0.015211161780171959,
+          "rms_component_ev_A": 0.008763177076374766,
+          "atom_1based": 7,
+          "component": "x",
+          "target_pass": false
+        }
+      },
+      "energy_target_pass": false,
+      "force_target_pass": false,
+      "joint_target_pass": false
+    },
+    "sigma001_to_sigma002_k4": {
+      "from": "P17",
+      "to": "P15",
+      "energy_change_meV": {
+        "delta_F_meV": -3.9611614774912596,
+        "delta_E_internal_meV": 10.75570861576125,
+        "delta_minus_TS_meV": -14.716597966486459
+      },
+      "forces": {
+        "near": {
+          "max_abs_component_ev_A": 0.009216891374456653,
+          "rms_component_ev_A": 0.0033555796639327595,
+          "atom_1based": 20,
+          "component": "y",
+          "target_pass": false
+        },
+        "far": {
+          "max_abs_component_ev_A": 0.008105146275618487,
+          "rms_component_ev_A": 0.004314005941007805,
+          "atom_1based": 7,
+          "component": "x",
+          "target_pass": false
+        }
+      },
+      "energy_target_pass": false,
+      "force_target_pass": false,
+      "joint_target_pass": false
+    },
+    "sigma001_to_sigma002_k5": {
+      "from": "P19",
+      "to": "P20",
+      "energy_change_meV": {
+        "delta_F_meV": 9.553373471135274,
+        "delta_E_internal_meV": 8.457162766717374,
+        "delta_minus_TS_meV": 1.0964828087820866
+      },
+      "forces": {
+        "near": {
+          "max_abs_component_ev_A": 0.004793822240480479,
+          "rms_component_ev_A": 0.0021844998951265127,
+          "atom_1based": 20,
+          "component": "z",
+          "target_pass": true
+        },
+        "far": {
+          "max_abs_component_ev_A": 0.002038884975436322,
+          "rms_component_ev_A": 0.0010519085108272584,
+          "atom_1based": 1,
+          "component": "y",
+          "target_pass": true
+        }
+      },
+      "energy_target_pass": false,
+      "force_target_pass": true,
+      "joint_target_pass": false
+    }
+  },
+  "interaction_meV": {
+    "delta_F_meV": 13.514534948626533,
+    "delta_E_internal_meV": -2.298545849043876,
+    "delta_minus_TS_meV": 15.813080775268546
+  },
+  "interaction_convention": "(P20-P15)-(P19-P17); each P denotes far-minus-near pair value",
+  "all_edges_joint_target_pass": false,
+  "targets": {
+    "absolute_edge_delta_F_meV": 2,
+    "max_matched_force_component_ev_A": 0.005
+  },
+  "limitations": [
+    "Two ordered periodic geometries; P20 adds no independent geometry.",
+    "All four corners use 16 MPI ranks. Older k3/k4 rank differences do not apply here.",
+    "Targets are local sensitivity criteria, not measured errors or MLIP acceptance criteria.",
+    "Interaction is an algebraic contrast, not statistical proof or a physical-mechanism identification."
+  ]
+}

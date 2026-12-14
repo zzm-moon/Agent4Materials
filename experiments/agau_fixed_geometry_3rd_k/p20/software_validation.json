@@ -1,0 +1,21 @@
+{
+  "date_beijing": "2026-12-14",
+  "command": [
+    "python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "experiments/agau_fixed_geometry_3rd_k",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "returncode": 0,
+  "tests_run": 37,
+  "new_p20_tests": 26,
+  "existing_pair_tests": 11,
+  "full_historical_319_suite_rerun": false,
+  "scientific_convergence_pass": false
+}

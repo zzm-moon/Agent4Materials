@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "checks": {
+    "P15": {
+      "local_remote_request_hash_match": true,
+      "manifest_files_rechecked": 21,
+      "rows": {
+        "near": {
+          "input_request_runner_hash_match": true,
+          "output_runner_hash_match": true,
+          "raw_reparse_runner_energy_forces_match": true,
+          "strict_scf_pass": true
+        },
+        "far": {
+          "input_request_runner_hash_match": true,
+          "output_runner_hash_match": true,
+          "raw_reparse_runner_energy_forces_match": true,
+          "strict_scf_pass": true
+        }
+      }
+    },
+    "P17": {
+      "local_remote_request_hash_match": true,
+      "manifest_files_rechecked": 21,
+      "rows": {
+        "near": {
+          "input_request_runner_hash_match": true,
+          "output_runner_hash_match": true,
+          "raw_reparse_runner_energy_forces_match": true,
+          "strict_scf_pass": true
+        },
+        "far": {
+          "input_request_runner_hash_match": true,
+          "output_runner_hash_match": true,
+          "raw_reparse_runner_energy_forces_match": true,
+          "strict_scf_pass": true
+        }
+      }
+    },
+    "P19": {
+      "local_remote_request_hash_match": true,
+      "manifest_files_rechecked": 22,
+      "rows": {
+        "near": {
+          "input_request_runner_hash_match": true,
+          "output_runner_hash_match": true,
+          "raw_reparse_runner_energy_forces_match": true,
+          "strict_scf_pass": true
+        },
+        "far": {
+          "input_request_runner_hash_match": true,
+          "output_runner_hash_match": true,
+          "raw_reparse_runner_energy_forces_match": true,
+          "strict_scf_pass": true
+        }
+      }
+    },
+    "P20": {
+      "local_remote_request_hash_match": true,
+      "manifest_files_rechecked": 22,
+      "rows": {
+        "near": {
+          "input_request_runner_hash_match": true,
+          "output_runner_hash_match": true,
+          "raw_reparse_runner_energy_forces_match": true,
+          "strict_scf_pass": true
+        },
+        "far": {
+          "input_request_runner_hash_match": true,
+          "output_runner_hash_match": true,
+          "raw_reparse_runner_energy_forces_match": true,
+          "strict_scf_pass": true
+        }
+      }
+    }
+  },
+  "matrix_verification": {
+    "same_ordered_geometries": true,
+    "same_scientific_inputs_except_k_sigma": true,
+    "same_recorded_binary_pseudo_hashes": true,
+    "all_mpi_ranks_16": true
+  },
+  "p19_to_p20_exact_input_change": "degauss=0.01 -> degauss=0.02 only, for both geometries",
+  "P20_archive": {
+    "collected_utc": "2026-12-14T11:33:08.157431+00:00",
+    "job_id": "4096471",
+    "archive_sha256": "9e8acec489f5d3b2bfef05947127620641c43372f1a4c3527fb77c9a6a32215b",
+    "verified_files": 22,
+    "verified_bytes": 310625,
+    "scratch_downloaded": false,
+    "pseudopotentials_published": false
+  },
+  "reparse_parser_sha256": "1ba9fb7b57aa865458a787031a86aa1ac6d33c2662c50b90aa6ed7bc6d43dcc5"
+}

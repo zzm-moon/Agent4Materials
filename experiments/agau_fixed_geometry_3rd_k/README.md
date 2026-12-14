@@ -1,10 +1,10 @@
-# Ag–Au第三档k网格：恢复执行成功，数值敏感性未通过
+# Ag–Au第三档k网格：恢复执行成功，四角敏感性仍未通过
 
-更新：2026-12-13，北京时间。**新增2个严格接受的SCF、0个新独立几何。** 本轮是固定几何数值敏感性实验，不是论文训练全复现。
+更新：2026-12-14，北京时间。P20已补齐k5、展宽0.02Ry角点；P19/P20共新增4个严格接受的SCF、0个新独立几何。本组是固定几何数值敏感性实验，不是论文训练全复现。
 
 ## 一句话结论
 
-P18的800s时间上限问题已由独立恢复尝试P19解决；但k网格4³→5³后，near/far能差改变约39.96meV，逐原子力变化也超过冻结目标。**计算能跑完，不等于参考已经算准。**
+P18的800s时间上限问题已由独立恢复尝试P19解决；P20随后补齐k5、0.02Ry角点。四个16 MPI角点的四条能量边都超过2meV局部目标，只有k5展宽边的匹配力变化低于0.005eV/Å。**计算能跑完，不等于参考已经算准。**
 
 ![电子收敛轨迹、成对能差与逐原子力敏感性](p18_p19_summary.png)
 
@@ -50,11 +50,17 @@ P18/P19均各限1次提交、0次自动重试；16 MPI、64GiB、0GPU、1800s调
 - **未排除：** k点采样与展宽耦合等数值因素；它们是待检验解释，不是已确定的唯一根因。
 - **未改变：** Cu历史严格数组检查103/104仍保留，本轮未重跑Cu；31原子结果不替代107原子或稀缺陷极限。
 
+## P20四角结果（已执行）
+
+P20保持P19的near/far几何、原子顺序、PBE/PAW、D3零阻尼两体项、60/480Ry截断、197能带、5³ k网格和16 MPI不变，仅把MV展宽从0.01Ry改为0.02Ry。near为16次SCF迭代、897.249s；far为15次、324.556s；均严格接受。P20归档为22个文件、310625字节，归档SHA-256为`9e8acec489f5d3b2bfef05947127620641c43372f1a4c3527fb77c9a6a32215b`。
+
+P15/P17/P19/P20全部16 MPI，四角离线比较已完成；见[p20四角报告](p20/README.md)。P19→P20展宽边的ΔF变化为+9.553373meV，能量目标未通过，但near/far匹配力变化分别为0.004793822/0.002038885eV/Å，均低于力参考。旧k3结果使用8 MPI，仅作为历史背景，不与新四角混成同一收敛序列。
+
 ## 下一项最小实验（计划，未提交）
 
-优先补同一5³网格、16 MPI、MV展宽0.02Ry的near/far配对，形成k4/k5 × 0.01/0.02Ry的新四角比较。这样可把已观察到的大幅k点变化与展宽交互分开检查，而不是直接扩大材料或超胞。
+不建议重复提交P20或重跑已经完成的四角。下一步应先根据四角结果决定是做更高k点/更小展宽的单边诊断，还是转向更清晰的材料任务；在任何新作业前必须另存冻结任务卡，明确walltime、1次提交、0自动重试和结果门槛。不要把下一步计划写成已执行结果。
 
-拟预算仍为1次提交、0自动重试、16 MPI、64GiB、0GPU、1800s walltime；near/far外部上限1050/700s。真正执行前须另存新尝试的输入/哈希/任务卡并验证总预算。任何一项失败就停止该配对；两项完成后同时计算两条k边与四角交互，不选择性只报通过的边。即便某条边通过，也不自动宣布整体参考收敛。
+新k6尝试须单独估计时长，不能把P20的1800s预算直接沿用；本轮没有提交P21。P18/P19/P20各自预算均已消耗，不重复提交。
 
 ## 证据和重算入口
 
@@ -67,11 +73,15 @@ P18/P19均各限1次提交、0次自动重试；16 MPI、64GiB、0GPU、1800s调
 从仓库根目录执行（仅离线分析，不提交作业）：
 
 ```powershell
-python -B experiments/agau_fixed_geometry_3rd_k/analyze_pair.py experiments/agau_fixed_geometry_3rd_k/recovery_P19/observations.json experiments/agau_fixed_geometry_3rd_k/recovery_P19/pair_analysis.json
-python -B -m unittest discover -s experiments/agau_fixed_geometry_3rd_k -p test_pair.py -v
+python -B experiments/agau_fixed_geometry_3rd_k/analyze_p20.py experiments/agau_fixed_geometry_3rd_k/p20/four_corner_observations.json experiments/agau_fixed_geometry_3rd_k/p20 --plot
+python -B -m unittest discover -s experiments/agau_fixed_geometry_3rd_k -p "test_*.py" -v
 python -B experiments/agau_fixed_geometry_3rd_k/render_results.py experiments/agau_fixed_geometry_3rd_k
 ```
 
 离线软件测试不是新增材料计算，不能用测试通过数替代上述未通过的科学指标。
 
 本轮公开代码四组离线测试均通过：DFT工具277、二元工具25、四角分析6、第三档配对分析11，共319项。见[软件测试回执](software_validation.json)。这不改变局部能量/力目标未通过的结论，Cu历史数组回归本轮未重跑。
+
+## 2026-12-14离线验证更新
+
+本次实际重跑第三档目录测试37项（新增P20测试26项、原配对测试11项），全部通过。前述319项是历史回执，不表示本次重新执行全部测试。
