@@ -7,6 +7,10 @@ from analyze import INPUTS, ROOT, analyse, decompose
 
 
 class AnalysisTests(unittest.TestCase):
+    def test_archived_analysis_matches_recomputed_receipts(self):
+        saved = json.loads((ROOT / "experiments/agau_literature_decision/analysis.json").read_text(encoding="utf-8"))
+        self.assertEqual(analyse(), saved)
+
     def test_roundtrip(self):
         for minus, plus in ((44.3, 240.3), (-2, 2), (3, 3)):
             result = decompose(minus, plus)
