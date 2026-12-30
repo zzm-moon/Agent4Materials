@@ -1,0 +1,90 @@
+{
+  "input_receipts": {
+    "comparison": {
+      "path": "experiments/agau_strain_transfer/results_20261228/comparison.json",
+      "sha256": "9e1cfbf6f91cafb1fa736639c2905b985b9a4fbfc2bd91db1fa777d1df8192a6"
+    },
+    "predictions": {
+      "path": "experiments/agau_strain_transfer/results_20261228/verified_predictions.json",
+      "sha256": "99bb0e1405246f1e114c8641968d541b76ff21f6302bdd93c140f594b4208da3"
+    },
+    "protocol": {
+      "path": "experiments/agau_strain_transfer/frozen_protocol.json",
+      "sha256": "52605ba679e485e48848883c22581bc0c23913380b52e040e565f0367e012ed7"
+    },
+    "geometries": {
+      "path": "experiments/agau_strain_transfer/frozen_geometries.json",
+      "sha256": "94c1ec6fed6046587ef9670a103c10bb140acc32c04448ad18c572af225ebc67"
+    },
+    "endpoints": {
+      "path": "experiments/20261203/runs/20261203_E03_agau_probe_repair/output/result.json",
+      "sha256": "b70647b70c0a9898b0128576b511dd71e477b06ed151b54d61c880a4758144c5"
+    },
+    "sources": {
+      "path": "experiments/20261203/sources.json",
+      "sha256": "5156a799314af69f0bb55d7994bcfa1b065b14dd3b4b3f77a570999419816055"
+    }
+  },
+  "energy_unit": "meV/cell",
+  "responses": {
+    "MLIP": {
+      "minus": 44.28790572059427,
+      "plus": 240.26455915372935,
+      "odd": 97.98832671656754,
+      "even": 142.2762324371618
+    },
+    "F_ev": {
+      "minus": 98.56807652977295,
+      "plus": 207.46477891225368,
+      "odd": 54.44835119124036,
+      "even": 153.01642772101332
+    },
+    "internal_E_ev": {
+      "minus": 96.11252104514278,
+      "plus": 210.3562608244829,
+      "odd": 57.12186988967005,
+      "even": 153.23439093481284
+    }
+  },
+  "MLIP_minus_QE_F": {
+    "minus": -54.280170809178685,
+    "plus": 32.79978024147567,
+    "odd": 43.53997552532718,
+    "even": -10.740195283851506
+  },
+  "local_pilot": {
+    "dft_label_present_in_archived_round": false,
+    "displacement_angstrom": 0.03,
+    "energy_change_meV_cell": 2.4613007239793205,
+    "baseline_au_force_ev_A": [
+      3.081725459924495e-10,
+      3.081725026149082e-10,
+      3.0817312705373276e-10
+    ],
+    "shifted_au_force_ev_A": [
+      -0.1642701136041548,
+      3.0934098181832606e-10,
+      3.093410631299766e-10
+    ]
+  },
+  "endpoint_fingerprint": {
+    "Ag": {
+      "observed_lattice_angstrom": 4.076225760125016,
+      "paper_DP_PBE_angstrom": 4.15,
+      "paper_DP_PBE_D3_angstrom": 4.07
+    },
+    "Au": {
+      "observed_lattice_angstrom": 4.108300753846021,
+      "paper_DP_PBE_angstrom": 4.16,
+      "paper_DP_PBE_D3_angstrom": 4.1
+    }
+  },
+  "new_simulations": 0,
+  "model_identity_proven": false,
+  "limitations": [
+    "Post-hoc finite-step decomposition, not a mechanism proof",
+    "Odd/even parts include higher-order terms",
+    "Historical digest checked, model bytes not reopened",
+    "QE reference differs from original VASP labels"
+  ]
+}

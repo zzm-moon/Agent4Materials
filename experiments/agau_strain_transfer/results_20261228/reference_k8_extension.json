@@ -1,0 +1,29 @@
+{
+  "pair_values_meV": {
+    "P28": {
+      "F_ev": 32.15623938012868,
+      "internal_E_ev": 30.104500823654234,
+      "minus_TS_ev": 2.0517385229474963
+    },
+    "P29": {
+      "F_ev": 30.68219855776988,
+      "internal_E_ev": 27.58853603154421,
+      "minus_TS_ev": 3.0935264453751468
+    }
+  },
+  "pair_changes_meV": {
+    "F_ev": -1.474040822358802,
+    "internal_E_ev": -2.515964792110026,
+    "minus_TS_ev": 1.0417879224276505
+  },
+  "max_force_component_change_ev_A": {
+    "near": 0.0017792035346808753,
+    "far": 0.0006769715183258303
+  },
+  "energy_target_meV": 2.0,
+  "force_target_ev_A": 0.005,
+  "local_pass": true,
+  "global_reference_converged": false,
+  "applies_to_new_strain_structures": false,
+  "note": "Historical P29 job collected this round. Local near/far sensitivity is not a convergence bound for newly strained structures."
+}

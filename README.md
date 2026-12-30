@@ -33,12 +33,33 @@ The “agent” in this repository currently means an evidence-aware workflow la
 
 ## Current results
 
-Published result snapshot: December 15, 2026 (Asia/Shanghai), including the k=7 reference diagnostic, MLIP derivative/symmetry audit, and CPU runtime compatibility check. Pending calculations are not counted as results.
+Latest calculation snapshot: **December 28, 2026** (Asia/Shanghai).
+The [Ag–Au deformation pilot](experiments/agau_strain_transfer/results_20261228/README.md)
+moves beyond changing numerical settings on unchanged atoms: it evaluates
+six new candidate geometries with a pretrained potential and obtains two new
+DFT references for ±1% uniform linear strain. Both methods predict higher
+energies at these two endpoints, but the MLIP − QE energy-change differences
+are **−54.280 / +32.800 meV per 31-atom cell**, and force-component RMSEs are
+**0.024806 / 0.019051 eV/Å**. These are comparisons to the specified QE method,
+not an accuracy certification against identical training physics.
+
+See the [illustrated explanation](experiments/agau_strain_transfer/results_20261228/report.html),
+[method and source check](experiments/agau_strain_transfer/reference_method_check.md),
+and [beginner-oriented validation SOP](docs/reference-validation-learning-sop.md).
+The earlier [joint diagnostic](experiments/agau_reference_joint_grid/README.md)
+retains its failed edges. A subsequently collected k8 reference passes one
+local check; full convergence remains open.
+
+The [December 30 literature and archived-result review](experiments/agau_literature_decision/README.md)
+checks what prior Ag–Au research already establishes and reanalyzes the strain
+response without new simulations. It retains unresolved checkpoint identity
+and reference-method differences, and distinguishes the proposed next test
+from completed calculations. Full papers and model weights are not redistributed.
 
 | Study | Status | What is supported by the public evidence |
 |---|---|---|
 | **fcc Cu MLIP** | Partial reproduction and finite-property validation | Inference with one public pretrained Cu potential; fcc relaxation, energy–volume behavior, vacancy calculations, local relaxation, and finite-strain elastic calculations are documented. |
-| **Ag–Au binary reference study** | Local numerical-sensitivity study | A small fixed-geometry Ag₃₀Au₁ near/far comparison was evaluated with independent reference calculations. The calculation workflow completed, but the selected energy-convergence target was not met. |
+| **Ag–Au binary pilot** | Reference diagnostics plus two new strained-geometry labels | Local reference checks and same-geometry MLIP/QE energy-and-force comparisons are documented; absolute-force differences persist, and global convergence and independent accuracy are not established. |
 | **Agent comparison benchmark** | Not completed | No frozen benchmark has yet established an advantage over a conventional script or manual workflow. |
 | **Full DP-GEN/DFT training reproduction** | Not completed | The repository does not reproduce the complete sampling, labeling, multi-model training, and active-learning pipeline. |
 
@@ -64,9 +85,21 @@ Start with [`cu-mlip/README.md`](cu-mlip/README.md) for the scientific setup, re
 The subsequent [k=6 diagnostic](experiments/agau_fixed_geometry_3rd_k/p21/README.md) completed, but the pair-energy change from k=5 was **9.757187 meV**, above the frozen 2 meV target. A [two-geometry MLIP probe](experiments/agau_fixed_geometry_3rd_k/p22_mlip_reference_probe/README.md) gave a pair-energy difference of **27.629172 meV**, versus the finite-smearing DFT value of **34.612747 meV**. These reused structures are not an independent holdout, and agreement with an unconverged reference does not certify model accuracy. No new model was trained.
 
 
-The Ag–Au work is intentionally smaller than a materials-discovery campaign. It keeps the 31-atom Ag₃₀Au₁ periodic geometry fixed while comparing two configurations with the Au solute near to or far from a vacancy. The four-corner study varies the k-point sampling and electronic smearing while keeping each configuration fixed. The latest four-corner comparison found that all four selected energy-sensitivity edges exceeded the local **2 meV** target. Some force changes were below **0.005 eV/Å**, but that does not compensate for the failed energy criterion.
+The Ag–Au work is intentionally smaller than a materials-discovery campaign. The four-corner reference study keeps each 31-atom Ag₃₀Au₁ near/far geometry fixed while varying k-point sampling and electronic smearing. Grid refinement at 0.02 Ry changes the pair energy by **−3.023865 meV**, exceeding the local **2 meV** target. At 0.01 Ry the energy change passes, but the near-geometry maximum force-component change is **0.005679567 eV/Å**, above **0.005 eV/Å**. Both smearing edges pass locally. These are separate numerical-sensitivity tests: passing force changes do not compensate for failed energy changes, or vice versa.
 
-This result should therefore be read as a useful diagnostic of reference sensitivity, **not** as a binary-material accuracy certification, a convergence proof, or a complete alloy validation. See [`experiments/agau_fixed_geometry_3rd_k/README.md`](experiments/agau_fixed_geometry_3rd_k/README.md).
+The subsequent k7→k8 edge at 0.01 Ry changes the pair F by −1.474041 meV and
+the largest near/far force components by 0.001779/0.000677 eV/Å. It passes the
+same local criteria without erasing the failed coarser-grid edges. The new
+strain study then compares actual geometric responses under this provisional
+reference protocol. Its force-change RMSEs (0.003235/0.003158 eV/Å) are smaller
+than its absolute-force errors; both remain visible rather than reporting
+only the better-looking metric.
+
+These results are **not** a binary-material accuracy certification, a global
+convergence proof, or complete alloy validation. The new cases are related
+perturbations; training-data exclusion is unresolved. Start with the
+[deformation pilot](experiments/agau_strain_transfer/README.md); earlier stages
+remain in [`experiments/agau_fixed_geometry_3rd_k/README.md`](experiments/agau_fixed_geometry_3rd_k/README.md).
 
 ## Reproduce the public checks
 
@@ -105,7 +138,7 @@ To run the public validation suite for the latest Ag–Au study:
 
 ```powershell
 python -B -m unittest discover `
-  -s experiments/agau_fixed_geometry_3rd_k `
+  -s experiments/agau_strain_transfer `
   -p "test_*.py" `
   -v
 ```
@@ -139,12 +172,13 @@ Each public result should make it possible to distinguish:
 
 The project keeps these categories separate because a completed job can still produce a numerically unconverged reference, and a passing software test can still say nothing about an MLIP's independent physical accuracy.
 
-For the 47-item illustrated work-review snapshot through the earlier paired-reference stage (P19), see [`docs/work-review/README.md`](docs/work-review/README.md). Later results through P26 are in the Ag–Au study linked above; the original 47-item HTML is a historical snapshot, not a complete current index. Most detailed study reports are in Chinese. For the reusable reference-calculation procedure, see [`docs/mlip-reference-sop.md`](docs/mlip-reference-sop.md) and [`docs/scf-timeout-recovery-sop.md`](docs/scf-timeout-recovery-sop.md).
+For the 47-item illustrated work-review snapshot through the earlier paired-reference stage (P19), see [`docs/work-review/README.md`](docs/work-review/README.md). Later studies, including the December 28 deformation pilot, are linked above; the original 47-item HTML is a historical snapshot, not a complete current index. Most detailed study reports are in Chinese. For reusable procedures, see [`docs/reference-validation-learning-sop.md`](docs/reference-validation-learning-sop.md), [`docs/mlip-reference-sop.md`](docs/mlip-reference-sop.md), and [`docs/scf-timeout-recovery-sop.md`](docs/scf-timeout-recovery-sop.md).
 
 ## Known limitations and next steps
 
 The latest bounded results are recorded in the Ag–Au study:
 
+- [December 28 deformation pilot](experiments/agau_strain_transfer/results_20261228/README.md): two new strict DFT labels, eight model evaluations and retained absolute/response-force differences. Next proposed label: a fixed-cell Au displacement to distinguish local response from uniform volume response. It is not yet a DFT result.
 - [P25 k=7 reference check](experiments/agau_fixed_geometry_3rd_k/p25/README.md) reduced the fixed-geometry pair-energy change to 3.023865 meV, but did not pass the frozen 2 meV target.
 - [P24b MLIP derivative audit](experiments/agau_fixed_geometry_3rd_k/p24b_mlip_derivative_audit/README.md) passed all 11 internal numerical checks on one deterministic mixed cell; this is not an accuracy result.
 - [P26 HPC6 compatibility probe](experiments/agau_fixed_geometry_3rd_k/p26_hpc6_compatibility_probe/README.md) loaded the model with DeepMD-kit 3.2.0, but the worker ran on CPU despite a queue-required GPU allocation, so GPU validation remains open.

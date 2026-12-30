@@ -1,0 +1,72 @@
+{
+  "recorded_at_utc": "2026-12-28T08:30:34.909316+00:00",
+  "jobs": [
+    {
+      "stage": "P29",
+      "job_id": "4101603",
+      "historical_job_collected_this_round": true,
+      "scheduler_state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 4217,
+      "allocated_cpus": 16,
+      "allocated_cpu_hours": 18.74222222222222,
+      "archive_sha256": "32a1fbe529510794ddf05f71182bed106b5a61178c9f6832f76832a3cdb368e8",
+      "files_verified": 23,
+      "bytes_verified": 717908,
+      "source_receipt_sha256": "9d26a1ddfa5ce45958ab778ae8e08c636ee2e926d25eec3bdc443bd2c4a2a66f",
+      "scheduler_snapshot_sha256": "b75ac57c6aca0203da121c261fd874957433885cde5d49bea94388d5ede400e7"
+    },
+    {
+      "stage": "P30",
+      "job_id": "4166327",
+      "historical_job_collected_this_round": false,
+      "scheduler_state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 2226,
+      "allocated_cpus": 16,
+      "allocated_cpu_hours": 9.893333333333333,
+      "archive_sha256": "98e37b789d49f0332007a98760182ba7d60e3fe0eaab689419983fbaaac226d9",
+      "files_verified": 23,
+      "bytes_verified": 458616,
+      "source_receipt_sha256": "2f28d3778e8dab4c43480470d60706956cd8826ab1d6f36d3f36b39905367892",
+      "scheduler_snapshot_sha256": "b3b0bdc6d0c659030635298f308468d06f96fe0e7cbedc7ec6ef15a1fddba952"
+    },
+    {
+      "stage": "P31",
+      "job_id": "4166330",
+      "historical_job_collected_this_round": false,
+      "scheduler_state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 215,
+      "allocated_cpus": 2,
+      "allocated_cpu_hours": 0.11944444444444445,
+      "archive_sha256": "245f94b13134e46a26d086cad7e03c3b503f49c4f27dfe0f2176ae720faea030",
+      "files_verified": 14,
+      "bytes_verified": 73672,
+      "source_receipt_sha256": "efe6ae5aef862828f05b8df192d5667e88933e02187f554ae23adb733665298e",
+      "scheduler_snapshot_sha256": "22679906dd898fef39ad7ab6e1f9cc7141653b30ba2db3b69210f3e521c1baac"
+    }
+  ],
+  "new_submissions": 2,
+  "calculation_retries": 0,
+  "new_allocated_cpu_hours": 10.012777777777776,
+  "maximum_allocated_cpu_hours": 24.5,
+  "cost_definition": "Elapsed allocation multiplied by CPUs, not measured CPU utilization, billing, or model inference speedup.",
+  "new_dft_labels": 2,
+  "mlip_frames": 8,
+  "training_jobs": 0,
+  "execution_location": "Existing isolated server-side project; local work is collection, analysis and reporting only.",
+  "original_path_failure": {
+    "phase": "preflight before first submission",
+    "submitted_before_correction": false,
+    "fault": "Duplicate bin/bin segment in copied executable path",
+    "remedy": "Use verified bin/pw.x with unchanged executable SHA-256",
+    "executable_sha256": "1c84b196905ec77ff804fd83ddc83bdbd5ee5a59a9c0f47b2c1a947bb458f400",
+    "corrected_environment_sha256": "ee2c867af5e177bfad6e9ead1628e71142662630e920b29e0c54d25f500e2171",
+    "original_failure_log_sha256": "d2905bcc4c1f2193ad417ac37edf058971e73a5c8da314c5f44f841217a18518",
+    "original_upload_retained": true
+  },
+  "local_analysis_source_note": "Reporting metrics were added after worker-source freezing; archived worker sources are validated against their original request hashes.",
+  "archive_availability": "Original cluster archives remain in the local project; this public snapshot includes parsed numerical data and archive identities, not model weights or pseudopotentials.",
+  "git_publication": "No commit or push performed in this round."
+}

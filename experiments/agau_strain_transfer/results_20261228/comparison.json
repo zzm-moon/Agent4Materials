@@ -1,0 +1,118 @@
+{
+  "comparisons": {
+    "Ag_far_compress": {
+      "mlip_shift_meV_cell": 44.28790572059427,
+      "mlip_shift_meV_atom": 1.42864212001917,
+      "force_errors": {
+        "component_rmse_ev_A": 0.02480601603706204,
+        "max_component_error_ev_A": 0.04868631023319851,
+        "max_error_atom_1based": 3,
+        "reference_component_rms_ev_A": 0.01118090083404051,
+        "max_vector_error_ev_A": 0.06885284016780285,
+        "au_vector_error_ev_A": 6.506533962663001e-10
+      },
+      "force_change_errors": {
+        "component_rmse_ev_A": 0.0032346778372155465,
+        "max_component_error_ev_A": 0.005864251291847082,
+        "max_error_atom_1based": 3,
+        "reference_component_rms_ev_A": 0.00974515216845926,
+        "max_vector_error_ev_A": 0.008293303700801072,
+        "au_vector_error_ev_A": 1.168825786789296e-10
+      },
+      "F_ev": {
+        "dft_shift_meV_cell": 98.56807652977295,
+        "dft_shift_meV_atom": 3.17961537192816,
+        "mlip_minus_dft_meV_cell": -54.280170809178685,
+        "mlip_minus_dft_meV_atom": -1.7509732519089898
+      },
+      "internal_E_ev": {
+        "dft_shift_meV_cell": 96.11252104514278,
+        "dft_shift_meV_atom": 3.1004039046820253,
+        "mlip_minus_dft_meV_cell": -51.82461532454852,
+        "mlip_minus_dft_meV_atom": -1.6717617846628554
+      }
+    },
+    "Ag_far_expand": {
+      "mlip_shift_meV_cell": 240.26455915372935,
+      "mlip_shift_meV_atom": 7.750469650120301,
+      "force_errors": {
+        "component_rmse_ev_A": 0.01905109807122841,
+        "max_component_error_ev_A": 0.037455603972651734,
+        "max_error_atom_1based": 3,
+        "reference_component_rms_ev_A": 0.008080145901072899,
+        "max_vector_error_ev_A": 0.052970223076558944,
+        "au_vector_error_ev_A": 4.360772660513321e-10
+      },
+      "force_change_errors": {
+        "component_rmse_ev_A": 0.003158198948882789,
+        "max_component_error_ev_A": 0.005366454968700519,
+        "max_error_atom_1based": 1,
+        "reference_component_rms_ev_A": 0.008262876480253712,
+        "max_vector_error_ev_A": 0.007589313390443072,
+        "au_vector_error_ev_A": 9.7693551538591e-11
+      },
+      "F_ev": {
+        "dft_shift_meV_cell": 207.46477891225368,
+        "dft_shift_meV_atom": 6.692412222975925,
+        "mlip_minus_dft_meV_cell": 32.79978024147567,
+        "mlip_minus_dft_meV_atom": 1.0580574271443766
+      },
+      "internal_E_ev": {
+        "dft_shift_meV_cell": 210.3562608244829,
+        "dft_shift_meV_atom": 6.785685833047835,
+        "mlip_minus_dft_meV_cell": 29.908298329246463,
+        "mlip_minus_dft_meV_atom": 0.9647838170724665
+      }
+    }
+  },
+  "baseline_force_errors": {
+    "near": {
+      "component_rmse_ev_A": 0.01879573999033967,
+      "max_component_error_ev_A": 0.05004713108742572,
+      "max_error_atom_1based": 4,
+      "reference_component_rms_ev_A": 0.007400879392760315,
+      "max_vector_error_ev_A": 0.05942693021104943,
+      "au_vector_error_ev_A": 0.038284643740263524
+    },
+    "far": {
+      "component_rmse_ev_A": 0.021763212254724894,
+      "max_component_error_ev_A": 0.042822058941351465,
+      "max_error_atom_1based": 1,
+      "reference_component_rms_ev_A": 0.0035533729334919105,
+      "max_vector_error_ev_A": 0.06055953646700186,
+      "au_vector_error_ev_A": 5.337708175888601e-10
+    }
+  },
+  "mlip_response_meV_cell": {
+    "far": {
+      "Ag_far_compress": 44.28790572059427,
+      "Ag_far_expand": 240.26455915372935,
+      "Ag_far_au_shift": 2.4613007239793205
+    },
+    "near": {
+      "Ag_near_compress": 43.53895863475543,
+      "Ag_near_expand": 243.11040053427746,
+      "Ag_near_au_shift": 2.9954510751792895
+    }
+  },
+  "new_dft_labels": 2,
+  "candidate_geometries": 6,
+  "statistically_independent_structures_claimed": 0,
+  "original_training_exclusion_verified": false,
+  "trained": false,
+  "model_accuracy_certified": false,
+  "global_reference_converged": false,
+  "accuracy_threshold": null,
+  "unlabelled_candidates": [
+    "Ag_far_au_shift",
+    "Ag_near_compress",
+    "Ag_near_expand",
+    "Ag_near_au_shift"
+  ],
+  "energy_convention": "Within-method differences only. F and internal E remain separate diagnostics; neither is certified as the legacy model training label.",
+  "test_scope": "Related local perturbations of an existing 31-atom Ag30Au1 vacancy/solute cell, not an independent benchmark.",
+  "rejected_dft": {},
+  "mlip_runtime_seconds": 139.68785303644836,
+  "model_sha256": "fd2df743fbde3d0d9c66c88cbcb7f3fce203224650eaf38534e3f8c3cb9c63e1",
+  "status": "TWO_LABEL_PILOT_COMPLETE"
+}

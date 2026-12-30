@@ -1,0 +1,141 @@
+{
+  "note": "Metadata only; document contents remain private. HTTP status does not prove full-text access.",
+  "receipts": [
+    {
+      "id": "agau_arxiv",
+      "url": "https://arxiv.org/html/2108.06232v1",
+      "final_url": "https://arxiv.org/html/2108.06232v1",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 243390,
+      "sha256": "abd0479ed5e8801f6c2824ffa5d57cbf441f6ec73b396ecb59dec83fd3d25e65",
+      "file": "agau_arxiv.txt",
+      "retrieved_at": "2026-12-29T16:00:43.752Z"
+    },
+    {
+      "id": "diffusion_publisher",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0927025621001397",
+      "final_url": "https://www.sciencedirect.com/science/article/abs/pii/S0927025621001397",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 832982,
+      "sha256": "2f62fe96c5b39eca77350b2433dd6339d3790122faafcee38bf12c665fe99a29",
+      "file": "diffusion_publisher.txt",
+      "retrieved_at": "2026-12-29T16:00:37.909Z"
+    },
+    {
+      "id": "diffusion_crossref",
+      "url": "https://api.crossref.org/works/10.1016/j.commatsci.2021.110414",
+      "final_url": "https://api.crossref.org/works/10.1016/j.commatsci.2021.110414",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 22664,
+      "sha256": "0e5e0e590f3aa102ee6c52191d452eed28605ac1a1fa8155b67243208ae54ec5",
+      "file": "diffusion_crossref.json",
+      "retrieved_at": "2026-12-29T16:00:34.280Z"
+    },
+    {
+      "id": "model_card",
+      "url": "https://raw.githubusercontent.com/deepmodeling/AIS-Square/7ceb258d3c8dc40ae8eb3b342541b468703caf15/models/AgAu-nanoalloy-model/readme.md",
+      "final_url": "https://raw.githubusercontent.com/deepmodeling/AIS-Square/7ceb258d3c8dc40ae8eb3b342541b468703caf15/models/AgAu-nanoalloy-model/readme.md",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 2747,
+      "sha256": "b8b6251336e2f71232af268236d6ae49d6a63a918a94af622149415b04bda2b9",
+      "file": "model_card.txt",
+      "retrieved_at": "2026-12-29T16:00:35.824Z"
+    },
+    {
+      "id": "dataset_card",
+      "url": "https://raw.githubusercontent.com/deepmodeling/AIS-Square/7ceb258d3c8dc40ae8eb3b342541b468703caf15/datasets/AgAu-nanoalloy/readme.md",
+      "final_url": "https://raw.githubusercontent.com/deepmodeling/AIS-Square/7ceb258d3c8dc40ae8eb3b342541b468703caf15/datasets/AgAu-nanoalloy/readme.md",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 6959,
+      "sha256": "a60f30bf2f7f1f1fac3e541e9ce7be6201aa7e8c83df7f74208c435d5914b0cf",
+      "file": "dataset_card.txt",
+      "retrieved_at": "2026-12-29T16:00:34.792Z"
+    },
+    {
+      "id": "softening",
+      "url": "https://www.nature.com/articles/s41524-024-01500-6",
+      "final_url": "https://www.nature.com/articles/s41524-024-01500-6",
+      "status": 404,
+      "content_type": "text/html",
+      "bytes": 8511,
+      "sha256": "7b7f4751059e183bddcb37f7b4d50a16b3bd6b962947d40064bd1b79b1d4738b",
+      "file": "softening.txt",
+      "retrieved_at": "2026-12-29T16:00:34.294Z"
+    },
+    {
+      "id": "softening_crossref_search",
+      "url": "https://api.crossref.org/works?query.title=Systematic%20softening%20in%20universal%20machine%20learning%20interatomic%20potentials&rows=3",
+      "error": "TypeError: fetch failed"
+    },
+    {
+      "id": "diffusion_elsevier",
+      "url": "https://api.elsevier.com/content/article/PII:S0927025621001397?httpAccept=text%2Fxml",
+      "final_url": "https://api.elsevier.com/content/article/PII:S0927025621001397?httpAccept=text%2Fxml",
+      "status": 200,
+      "bytes": 1850,
+      "sha256": "c0c1448ec323a78d655cbecba4d0550cfbed9a09a8cfef7003197c28192b6843",
+      "file": "diffusion_elsevier.txt",
+      "retrieved_at": "2026-12-29T16:02:38.314Z"
+    },
+    {
+      "id": "diffusion_openalex",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.commatsci.2021.110414",
+      "final_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.commatsci.2021.110414",
+      "status": 200,
+      "bytes": 15219,
+      "sha256": "d2cd07ccc05eb45b40a942f72ea0d7ff01f7b8d45f664b5a0e3430678d1841b5",
+      "file": "diffusion_openalex.txt",
+      "retrieved_at": "2026-12-29T16:02:35.451Z"
+    },
+    {
+      "id": "agau_crossref",
+      "url": "https://api.crossref.org/works/10.1088/1361-651X/ac4002",
+      "final_url": "https://api.crossref.org/works/10.1088/1361-651X/ac4002",
+      "status": 200,
+      "bytes": 27123,
+      "sha256": "7999fab6a844dc00e9f3fca0c0e72a3abcf468a82a0f3a1db24f91bc563413a6",
+      "file": "agau_crossref.txt",
+      "retrieved_at": "2026-12-29T16:02:34.279Z"
+    },
+    {
+      "id": "official_model_folder",
+      "url": "https://api.github.com/repos/deepmodeling/AIS-Square/contents/models/AgAu-nanoalloy-model?ref=7ceb258d3c8dc40ae8eb3b342541b468703caf15",
+      "final_url": "https://api.github.com/repos/deepmodeling/AIS-Square/contents/models/AgAu-nanoalloy-model?ref=7ceb258d3c8dc40ae8eb3b342541b468703caf15",
+      "status": 200,
+      "bytes": 2245,
+      "sha256": "e1d2b86cfa5e6585e688b807f1cb1b298966791270a2e3ccfd431574be6fa45d",
+      "file": "official_model_folder.txt",
+      "retrieved_at": "2026-12-29T16:02:35.444Z"
+    },
+    {
+      "id": "model_index",
+      "url": "https://raw.githubusercontent.com/deepmodeling/AIS-Square/7ceb258d3c8dc40ae8eb3b342541b468703caf15/models/AgAu-nanoalloy-model/index.meta",
+      "error": "TimeoutError: The operation was aborted due to timeout"
+    },
+    {
+      "id": "softening_crossref_retry",
+      "url": "https://api.crossref.org/works?query.title=Systematic+softening+in+universal+machine+learning+interatomic+potentials&rows=3",
+      "final_url": "https://api.crossref.org/works?query.title=Systematic+softening+in+universal+machine+learning+interatomic+potentials&rows=3",
+      "status": 200,
+      "bytes": 51141,
+      "sha256": "4b5cfb467882177d50b6c91ffa49f58ea302fb898432963b62f4b9a9cc30a219",
+      "file": "softening_crossref_retry.txt",
+      "retrieved_at": "2026-12-29T16:03:45.430Z"
+    },
+    {
+      "id": "agau_publisher",
+      "url": "https://iopscience.iop.org/article/10.1088/1361-651X/ac4002",
+      "final_url": "https://iopscience.iop.org/article/10.1088/1361-651X/ac4002",
+      "status": 200,
+      "bytes": 198596,
+      "sha256": "2f362663954f3c78abeb024ff6c47278caee04c65279345fd5981d3fc6c58160",
+      "file": "agau_publisher.txt",
+      "retrieved_at": "2026-12-29T16:03:39.031Z"
+    }
+  ]
+}

@@ -1,0 +1,770 @@
+{
+  "status": "LOCAL_SENSITIVITY_FAILED",
+  "pair_values_meV": {
+    "P21": {
+      "F_ev": 34.612747258506715,
+      "internal_E_ev": 31.200711528072134,
+      "minus_TS_ev": 3.4118996644532054
+    },
+    "P25": {
+      "F_ev": 31.58888197503984,
+      "internal_E_ev": 30.036880518309772,
+      "minus_TS_ev": 1.5520014145399275
+    },
+    "P27": {
+      "F_ev": 33.40211266186088,
+      "internal_E_ev": 34.309340291656554,
+      "minus_TS_ev": -0.9073636743724698
+    },
+    "P28": {
+      "F_ev": 32.15623938012868,
+      "internal_E_ev": 30.104500823654234,
+      "minus_TS_ev": 2.0517385229474963
+    }
+  },
+  "edges": {
+    "grid_at_sigma002": {
+      "first": "P21",
+      "last": "P25",
+      "delta_F_change_meV": -3.0238652834668756,
+      "max_force_component_change_ev_A": {
+        "near": 0.0037921203660416505,
+        "far": 0.0033979702188356147
+      },
+      "energy_pass": false,
+      "force_pass": true,
+      "joint_pass": false,
+      "worst_components": {
+        "near": [
+          {
+            "atom_1based": 4,
+            "axis": "z",
+            "first_ev_A": 0.008395938067197108,
+            "last_ev_A": 0.004603817701155457
+          },
+          {
+            "atom_1based": 8,
+            "axis": "y",
+            "first_ev_A": 0.008395938067197108,
+            "last_ev_A": 0.004603817701155457
+          }
+        ],
+        "far": [
+          {
+            "atom_1based": 1,
+            "axis": "y",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 1,
+            "axis": "z",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 2,
+            "axis": "x",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 2,
+            "axis": "z",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 3,
+            "axis": "x",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 3,
+            "axis": "y",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 5,
+            "axis": "y",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 5,
+            "axis": "z",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          },
+          {
+            "atom_1based": 6,
+            "axis": "x",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 6,
+            "axis": "z",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          },
+          {
+            "atom_1based": 9,
+            "axis": "y",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          },
+          {
+            "atom_1based": 9,
+            "axis": "z",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 11,
+            "axis": "x",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 11,
+            "axis": "y",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          },
+          {
+            "atom_1based": 13,
+            "axis": "y",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          },
+          {
+            "atom_1based": 13,
+            "axis": "z",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          },
+          {
+            "atom_1based": 18,
+            "axis": "x",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          },
+          {
+            "atom_1based": 18,
+            "axis": "z",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 19,
+            "axis": "x",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          },
+          {
+            "atom_1based": 19,
+            "axis": "y",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.001936297950821051
+          },
+          {
+            "atom_1based": 22,
+            "axis": "x",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          },
+          {
+            "atom_1based": 22,
+            "axis": "z",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          },
+          {
+            "atom_1based": 27,
+            "axis": "x",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          },
+          {
+            "atom_1based": 27,
+            "axis": "y",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.001936297950821051
+          }
+        ]
+      },
+      "internal_E_change_meV": -1.1638310097623616,
+      "minus_TS_change_meV": -1.859898249913278
+    },
+    "grid_at_sigma001": {
+      "first": "P27",
+      "last": "P28",
+      "delta_F_change_meV": -1.2458732817322016,
+      "max_force_component_change_ev_A": {
+        "near": 0.005679567352760194,
+        "far": 0.003710102168416914
+      },
+      "energy_pass": true,
+      "force_pass": false,
+      "joint_pass": false,
+      "worst_components": {
+        "near": [
+          {
+            "atom_1based": 31,
+            "axis": "y",
+            "first_ev_A": -0.0023967825650715495,
+            "last_ev_A": 0.0032827847876886443
+          },
+          {
+            "atom_1based": 31,
+            "axis": "z",
+            "first_ev_A": -0.0023967825650715495,
+            "last_ev_A": 0.0032827847876886443
+          }
+        ],
+        "far": [
+          {
+            "atom_1based": 1,
+            "axis": "y",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 1,
+            "axis": "z",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 2,
+            "axis": "x",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 2,
+            "axis": "z",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 3,
+            "axis": "x",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 3,
+            "axis": "y",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 5,
+            "axis": "y",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 5,
+            "axis": "z",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 6,
+            "axis": "x",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 6,
+            "axis": "z",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 9,
+            "axis": "y",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 9,
+            "axis": "z",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 11,
+            "axis": "x",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 11,
+            "axis": "y",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 13,
+            "axis": "y",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 13,
+            "axis": "z",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 18,
+            "axis": "x",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 18,
+            "axis": "z",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 19,
+            "axis": "x",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 19,
+            "axis": "y",
+            "first_ev_A": -0.007746220244633732,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 22,
+            "axis": "x",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 22,
+            "axis": "z",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 27,
+            "axis": "x",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 27,
+            "axis": "y",
+            "first_ev_A": 0.007746220244633732,
+            "last_ev_A": 0.0040361180762168184
+          }
+        ]
+      },
+      "internal_E_change_meV": -4.204839468002319,
+      "minus_TS_change_meV": 2.9591021973199663
+    },
+    "smearing_at_k6": {
+      "first": "P21",
+      "last": "P27",
+      "delta_F_change_meV": -1.210634596645832,
+      "max_force_component_change_ev_A": {
+        "near": 0.004388873459104417,
+        "far": 0.0024119520749770664
+      },
+      "energy_pass": true,
+      "force_pass": true,
+      "joint_pass": true,
+      "worst_components": {
+        "near": [
+          {
+            "atom_1based": 5,
+            "axis": "z",
+            "first_ev_A": 0.01434469994319587,
+            "last_ev_A": 0.018733573402300287
+          },
+          {
+            "atom_1based": 10,
+            "axis": "y",
+            "first_ev_A": 0.01434469994319587,
+            "last_ev_A": 0.018733573402300287
+          },
+          {
+            "atom_1based": 21,
+            "axis": "z",
+            "first_ev_A": 0.01434469994319587,
+            "last_ev_A": 0.018733573402300287
+          },
+          {
+            "atom_1based": 26,
+            "axis": "y",
+            "first_ev_A": 0.01434469994319587,
+            "last_ev_A": 0.018733573402300287
+          }
+        ],
+        "far": [
+          {
+            "atom_1based": 1,
+            "axis": "y",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 1,
+            "axis": "z",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 2,
+            "axis": "x",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 2,
+            "axis": "z",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 3,
+            "axis": "x",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 3,
+            "axis": "y",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 5,
+            "axis": "y",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 5,
+            "axis": "z",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          },
+          {
+            "atom_1based": 6,
+            "axis": "x",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 6,
+            "axis": "z",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          },
+          {
+            "atom_1based": 9,
+            "axis": "y",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          },
+          {
+            "atom_1based": 9,
+            "axis": "z",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 11,
+            "axis": "x",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 11,
+            "axis": "y",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          },
+          {
+            "atom_1based": 13,
+            "axis": "y",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          },
+          {
+            "atom_1based": 13,
+            "axis": "z",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          },
+          {
+            "atom_1based": 18,
+            "axis": "x",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          },
+          {
+            "atom_1based": 18,
+            "axis": "z",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 19,
+            "axis": "x",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          },
+          {
+            "atom_1based": 19,
+            "axis": "y",
+            "first_ev_A": -0.005334268169656666,
+            "last_ev_A": -0.007746220244633732
+          },
+          {
+            "atom_1based": 22,
+            "axis": "x",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          },
+          {
+            "atom_1based": 22,
+            "axis": "z",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          },
+          {
+            "atom_1based": 27,
+            "axis": "x",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          },
+          {
+            "atom_1based": 27,
+            "axis": "y",
+            "first_ev_A": 0.005334268169656666,
+            "last_ev_A": 0.007746220244633732
+          }
+        ]
+      },
+      "internal_E_change_meV": 3.10862876358442,
+      "minus_TS_change_meV": -4.319263338825675
+    },
+    "smearing_at_k7": {
+      "first": "P25",
+      "last": "P28",
+      "delta_F_change_meV": 0.5673574050888419,
+      "max_force_component_change_ev_A": {
+        "near": 0.00422740816722875,
+        "far": 0.002099820125395767
+      },
+      "energy_pass": true,
+      "force_pass": true,
+      "joint_pass": true,
+      "worst_components": {
+        "near": [
+          {
+            "atom_1based": 5,
+            "axis": "z",
+            "first_ev_A": 0.011735544239447095,
+            "last_ev_A": 0.015962952406675845
+          },
+          {
+            "atom_1based": 10,
+            "axis": "y",
+            "first_ev_A": 0.011735544239447095,
+            "last_ev_A": 0.015962952406675845
+          },
+          {
+            "atom_1based": 21,
+            "axis": "z",
+            "first_ev_A": 0.011735544239447095,
+            "last_ev_A": 0.015962952406675845
+          },
+          {
+            "atom_1based": 26,
+            "axis": "y",
+            "first_ev_A": 0.011735544239447095,
+            "last_ev_A": 0.015962952406675845
+          }
+        ],
+        "far": [
+          {
+            "atom_1based": 1,
+            "axis": "y",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 1,
+            "axis": "z",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 2,
+            "axis": "x",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 2,
+            "axis": "z",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 3,
+            "axis": "x",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 3,
+            "axis": "y",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 5,
+            "axis": "y",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 5,
+            "axis": "z",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 6,
+            "axis": "x",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 6,
+            "axis": "z",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 9,
+            "axis": "y",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 9,
+            "axis": "z",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 11,
+            "axis": "x",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 11,
+            "axis": "y",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 13,
+            "axis": "y",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 13,
+            "axis": "z",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 18,
+            "axis": "x",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 18,
+            "axis": "z",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 19,
+            "axis": "x",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 19,
+            "axis": "y",
+            "first_ev_A": -0.001936297950821051,
+            "last_ev_A": -0.0040361180762168184
+          },
+          {
+            "atom_1based": 22,
+            "axis": "x",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 22,
+            "axis": "z",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 27,
+            "axis": "x",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          },
+          {
+            "atom_1based": 27,
+            "axis": "y",
+            "first_ev_A": 0.001936297950821051,
+            "last_ev_A": 0.0040361180762168184
+          }
+        ]
+      },
+      "internal_E_change_meV": 0.0676203053444624,
+      "minus_TS_change_meV": 0.4997371084075688
+    }
+  },
+  "all_local_targets_passed": false,
+  "interaction_meV": 1.777992001734674,
+  "targets": {
+    "energy_change_meV": 2.0,
+    "force_component_change_ev_A": 0.005
+  },
+  "independent_geometries_added": 0,
+  "numerically_converged_reference": false,
+  "model_accuracy_certified": false,
+  "limitations": [
+    "Two reused geometries, not independent holdout structures.",
+    "F is finite-smearing electronic energy, not certified zero-temperature formation energy.",
+    "Even all four edges passing would not establish cell-size/cutoff/smearing-limit convergence.",
+    "No training or new material discovery; failed edges are retained."
+  ]
+}

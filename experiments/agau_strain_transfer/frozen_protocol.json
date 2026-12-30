@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-12-28T07:42:36.385848+00:00",
+  "geometries_sha256": "94c1ec6fed6046587ef9670a103c10bb140acc32c04448ad18c572af225ebc67",
+  "total_frames": 8,
+  "new_candidate_geometries": 6,
+  "reused_baselines": 2,
+  "selected_dft": [
+    "Ag_far_compress",
+    "Ag_far_expand"
+  ],
+  "selection_reason": "Predetermined symmetric far-cell strain pilot; historical far k8 cost 17m08s. Not selected from new model/DFT results.",
+  "reference": "QE7.3.1 PBE D3 zero-damping two-body, 60/480 Ry, k8, MV .01 Ry, 197 bands, strict 1e-10 Ry SCF; provisional local protocol",
+  "evaluation": "Report within-method deformation energy differences relative to P29 far baseline; keep F and internal E separate. Report 31x3 force RMSE, maxima, and Au error. No accuracy pass/fail threshold tuned to these results.",
+  "limitations": [
+    "Related perturbations of existing cells, not statistically independent structures or proven exclusion from original training data.",
+    "No defect binding energy, phase stability, dilute limit, or model training claim.",
+    "The previous 2meV/0.005eV-A targets describe reference-setting sensitivity, not model accuracy thresholds."
+  ],
+  "round_budget": {
+    "max_new_submissions": 2,
+    "automatic_retries": 0,
+    "qe_walltime_seconds": 5400,
+    "mlip_walltime_seconds": 900,
+    "total_allocated_core_hours_upper_bound": 24.5,
+    "work_deadline_local": "2026-12-28T17:35:00+08:00",
+    "stop": "No additional geometry labels or training this round; preserve any timeout and do not resubmit."
+  }
+}

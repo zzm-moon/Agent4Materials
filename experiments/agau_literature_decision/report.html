@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ag–Au 第一轮：为什么做、已有证据、下一步做什么</title>
+<style>
+:root{color-scheme:light;--ink:#183044;--muted:#516575;--line:#d5e0e7;--blue:#175b96;--gold:#a7610b}
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:var(--ink);font:17px/1.85 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1120px;margin:auto;padding:40px 26px 90px}header{padding:36px;background:#163b58;color:white;border-radius:18px}h1{font-size:32px;line-height:1.4;margin:12px 0}h2{font-size:25px;margin-top:0}h3{font-size:20px}section{background:white;border:1px solid var(--line);border-radius:14px;padding:28px;margin-top:24px}a{color:var(--blue)}header a{color:#b9dfff}nav{margin:22px 0}nav a{margin-right:18px;white-space:nowrap}.sub{color:#d3e5f1}.muted,small{color:var(--muted)}.note{border-left:5px solid var(--blue);background:#edf5fb;padding:16px 20px}.warn{border-left:5px solid var(--gold);background:#fff6e8;padding:16px 20px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:#f2f6f9;padding:18px;border-radius:10px}.tag{font-size:14px;font-weight:bold;color:var(--blue)}table{width:100%;border-collapse:collapse;font-size:16px}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#edf3f7}.scroll{overflow:auto}svg{max-width:100%;height:auto;display:block;margin:20px auto}code{background:#edf3f7;padding:2px 5px;overflow-wrap:anywhere}li{margin:7px 0}.metric{font-size:27px;font-weight:750;color:var(--blue)}footer{margin-top:26px}details{margin:18px 0}summary{cursor:pointer;font-weight:700}@media(max-width:760px){main{padding:16px 12px}header,section{padding:20px}.grid{grid-template-columns:1fr}h1{font-size:26px}}@media print{body{background:white}section{break-inside:avoid}main{padding:0}header{background:white;color:var(--ink)}.sub{color:var(--muted)}}
+</style></head>
+<body><main>
+<header><div>研究决策报告 · 2026-12-30 · 第一轮</div>
+<h1>不是再做一遍“空位计算”，<br>而是先问：这个模型能否算对金原子被轻轻推开后的反作用力？</h1>
+<p class="sub">对象：含一个金原子、一个空位的银晶胞。目的：把有依据的研究方向与未经证明的设想分开。</p>
+<p class="sub">本轮完成：核对来源、重新分析已有数据、形成可执行小实验。新增服务器计算 / 训练 / Git 推送：均为 0。</p></header>
+<nav><a href="#answer">先看结论</a><a href="#literature">论文依据</a><a href="#identity">模型身份</a><a href="#result">实际结果</a><a href="#next">下一步</a><a href="#value">工作价值</a><a href="#sources">证据入口</a></nav>
+<section id="answer"><h2>1. 这一轮真正推进了什么？</h2>
+<div class="grid"><div class="card"><div class="tag">已核对 · 不是新发现</div><h3>原论文已经做过空位</h3><p>不能把“把现成势用于 Ag–Au 空位”本身当作创新点。我们的差别必须具体到结构、物理量和误差来源。</p></div>
+<div class="card"><div class="tag">新增分析 · 不是新增模拟</div><h3>偏差不只是“偏软”</h3><p>把旧的压缩/拉伸结果拆开后，主要差异出现在两侧不对称的部分，值得先检查能量曲线的斜率和参考方法差异。</p></div>
+<div class="card"><div class="tag">明确缺项 · 下一步可计算</div><h3>局部位移缺 DFT 对照</h3><p>模型已预测把 Au 推动 0.03 Å 后的能量和力；还没有对应的 DFT 结果。补上这个小测试，比马上大规模训练更能说明问题。</p></div></div>
+<p class="note"><strong>直白回答：</strong>这条路线有论文基础，不是凭空想象；但“我们已经找到一个新的、有发表价值的问题”仍未成立。此次的产出是排除错误定位，并找到一个能用小成本验证的具体问题。</p>
+<p>报告中的数字来自仓库内的历史结果文件；本轮没有重新登录服务器核验当前队列，也没有重新加载模型权重。以下“已算”均指归档结果，不表示今天新算。</p></section>
+<section id="literature"><h2>2. 哪些工作已经有人做过？我们还差什么？</h2>
+<div class="scroll"><table><thead><tr><th>来源与核验深度</th><th>它已经做了什么</th><th>对我们的直接影响</th></tr></thead><tbody>
+<tr><td><a href="#s1">S1：Ag–Au 原始势论文</a><br>已读 arXiv v1 全文</td><td>包含点缺陷验证；Figure 2 有 16 个弛豫空位形成能，合金测试不是只看完整晶体。</td><td>“模型从没遇到过缺陷问题，所以我们首次验证”这个说法不成立。文中点缺陷误差小于 0.32 eV，并不保证能分辨约几十 meV 的细小能差。</td></tr>
+<tr><td><a href="#s2">S2：Au 在 FCC Ag 中的稀溶质扩散</a><br>只核实题录，未获得全文</td><td>已有第一性原理研究直接讨论这个材料组合的扩散。</td><td>这个主题并非空白。但其结合能定义、正负号、数值、超胞和计算方法待核，不能直接当作我们的数值标尺。</td></tr>
+<tr><td><a href="#s3">S3：通用势系统性软化</a><br>核实 DOI 和登记摘要</td><td>讨论若干通用 MLIP 的系统性低估问题。</td><td>支持“不能只看总体误差，要做针对性验证”。不能据此认定我们这个专用 Ag–Au 势有相同机制。</td></tr>
+<tr><td><a href="#s4">S4 / S5：官方模型和数据卡</a><br>已核对固定版本文本</td><td>提供模型出处；训练流程已有原子扰动和晶胞变化。</td><td>不能把我们生成的小扰动自动称为“模型完全没见过的分布外数据”。</td></tr>
+</tbody></table></div>
+<p class="warn"><strong>纠正前面的表述：</strong>原论文承认的部分扩散优选错误，指的是<strong>表面扩散机制</strong>，不是对我们这个体相 Au–空位近/远排序的直接证据。另外，先前提到 S2 使用 PBEsol、准谐 Debye 等具体细节，本轮没有全文证实，暂时撤回为“待核”，不用于立论。</p>
+<p>空位形成能回答“挖走原子要付出多少能量”；近/远构型能差回答“在指定晶胞、指定位置中哪一种更低”。后者若没有统一参考态、尺寸检查和距离收敛，不能直接升级成严格的稀释极限溶质–空位结合能。</p></section>
+<section id="identity"><h2>3. 我们手里的权重，究竟对应论文的哪一个模型？</h2>
+<p>这是会改变结论的前提，不是文件整理细节。原论文有 <strong>DP-PBE</strong> 和加入色散修正后的 <strong>DP-PBE-D3</strong>。如果对错了分支，所谓“模型预测误差”可能混入参考方法本身的差异。</p>
+<table><thead><tr><th>FCC 平衡晶格常数 / Å</th><th>我们历史实测</th><th>论文 DP-PBE</th><th>论文 DP-PBE-D3</th></tr></thead><tbody>
+<tr><td>Ag</td><td>4.07623</td><td>4.15</td><td>4.07</td></tr><tr><td>Au</td><td>4.10830</td><td>4.16</td><td>4.10</td></tr></tbody></table>
+<p>数值更接近 D3 分支，但这只是<strong>数值特征相似</strong>，不是身份证明。论文表格只给到 0.01 Å；还可能存在实现和拟合差异。不能因为两个晶格常数接近就宣称“原论文复现成功”。</p>
+<p>本轮脚本检查了归档原始/转换模型哈希的一致性，以及几何文件是否匹配冻结协议。官方卡片和下载来源已经有关联，但精确权重到论文训练检查点的映射仍未证实，权重再分发许可也未解决。</p>
+<p class="note">因此目前最准确的名称是：<strong>“对固定来源 Ag–Au 势，在指定 QE 参考下做任务级对比验证”</strong>，而不是“已严格复现原论文精度”。原文使用 VASP，我们使用 QE；即使都写 PBE-D3，赝势、实现和数值设置也需要进一步对齐。</p></section>
+<section id="result"><h2>4. 用已有数据，我们现在能看出什么？</h2>
+<p><strong>怎么做的：</strong>从同一个 32 格点母胞去掉一个原子、放入一个 Au，留下 Ag₃₀Au₁，共 31 个原子。选既有的“far”构型，把三条晶胞边长同时变成 0.99 倍或 1.01 倍，保持原子的分数坐标不变。MLIP 和 DFT 分别计算，再各自减去未变形基准的能量。</p>
+<p><strong>注意：</strong>这是边长 ±1%，不是体积 ±1%；体积实际变化约 −2.97% / +3.03%。也没有在每个形变点重新弛豫原子。因此它是固定结构的应变响应，不是最终平衡结构、扩散过程或稀释极限。</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" role="img" aria-labelledby="strain-title strain-desc">
+<title id="strain-title">压缩和拉伸引起的能量变化</title><desc id="strain-desc">单位为每晶胞毫电子伏。压缩时模型44.29、QE98.57；拉伸时模型240.26、QE207.46。均相对各自未变形基准。</desc>
+<rect width="920" height="400" rx="12" fill="#f5f8fb"/>
+<g stroke="#d2dce5"><path d="M75 40H595 M75 130H595 M75 220H595 M75 310H595"/></g>
+<path d="M75 35V310H600" fill="none" stroke="#425a6b"/>
+<g font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#183044">
+<text x="12" y="45">300</text><text x="12" y="135">200</text><text x="12" y="225">100</text><text x="34" y="315">0</text><text x="85" y="26">Δ能量 / meV·cell⁻¹</text>
+<rect x="125" y="270.141" width="55" height="39.859" fill="#175b96"/><rect x="200" y="221.289" width="55" height="88.711" fill="#b37312"/>
+<rect x="405" y="93.762" width="55" height="216.238" fill="#175b96"/><rect x="480" y="123.282" width="55" height="186.718" fill="#b37312"/>
+<text x="125" y="260">44.29</text><text x="200" y="211">98.57</text><text x="400" y="83">240.26</text><text x="475" y="113">207.46</text>
+<text x="125" y="345">边长压缩 1%</text><text x="405" y="345">边长拉伸 1%</text>
+<rect x="640" y="70" width="20" height="20" fill="#175b96"/><text x="672" y="87">现有 MLIP</text>
+<rect x="640" y="112" width="20" height="20" fill="#b37312"/><text x="672" y="129">QE 参考 F</text>
+<text x="640" y="192">压缩：模型比参考低</text><text x="640" y="225">拉伸：模型比参考高</text>
+<text x="640" y="277">不能简单概括为：</text><text x="640" y="310">“能量全部被低估”</text>
+</g></svg><figcaption class="muted">图为归档数据重绘，不是新增模拟。F 是原 QE 工作流保留的有限展宽自由能量；internal E 分支单独报告，不混用。</figcaption></figure>
+<h3>一个简单但有用的拆分</h3>
+<p>把两侧能量变化的<strong>平均</strong>称为“偶对称部分”，把两侧能量变化之差的一半称为“奇对称部分”。前者描述两侧共同抬升的量，后者描述一边比另一边多抬升多少。它们只是精确的加减法，不额外拟合模型。</p>
+<p><code>偶 = (ΔE拉伸 + ΔE压缩) / 2</code><br><code>奇 = (ΔE拉伸 − ΔE压缩) / 2</code></p>
+<table><thead><tr><th>meV / 晶胞</th><th>奇：两侧不对称</th><th>偶：两侧共同抬升</th></tr></thead><tbody>
+<tr><td>MLIP</td><td>97.988</td><td>142.276</td></tr><tr><td>QE F</td><td>54.448</td><td>153.016</td></tr><tr><td>QE internal E</td><td>57.122</td><td>153.234</td></tr><tr><td>MLIP − QE F</td><td><strong>+43.540</strong></td><td><strong>−10.740</strong></td></tr></tbody></table>
+<p class="note"><strong>新增判断：</strong>在这个步长、这个构型中，模型与 QE 的差异更多体现在“两侧不对称”，而非“两侧共同抬升”。所以先调查能量曲线斜率、平衡位置和参考方法差异，比直接认定“模型变软了、需要重训”更合理。</p>
+<p class="warn"><strong>这还不能证明机制。</strong>奇部分包含一阶、三阶及更高奇数阶响应；偶部分包含二阶、四阶及更高偶数阶响应。三个点不能分离所有阶数，不能据此宣布体模量、残余压力或系统性软化已经测准。此分析也是看过数据后的探索，不是新的独立验证集。</p>
+<h3>为什么下一步不再只扩大、缩小整个晶胞？</h3>
+<p>原子坐标中还可以做更具体的一件事：晶胞和其它原子不动，只把 Au 向 x 方向推开 <strong>0.03 Å</strong>。已有 MLIP 输出是能量增加 <strong>2.4613 meV / 晶胞</strong>，Au 的 x 向力约 <strong>−0.16427 eV/Å</strong>，即指向推开方向的反面。未推开时 Au 的力约为数值零。</p>
+<p>这说明模型预测了“把它拉回来”的趋势，<strong>不说明趋势或大小是对的</strong>。对应 DFT 标签还没有，正好是一个很小、很清楚的缺口。</p>
+<p>也不能只盯着 Au：旧 far 基准的全部 93 个力分量中，MLIP 对 QE 的 RMSE 约为 <strong>0.02176 eV/Å</strong>，而参考力分量 RMS 仅约 <strong>0.00355 eV/Å</strong>。Au 自身接近零不等于整个晶胞处于平衡，更不等于所有受力都准确。后续要保留每个原子的结果。</p>
+<p><a href="analysis.json">精确数字和输入哈希</a> · <a href="../agau_strain_transfer/results_20261228/comparison.json">原始比较表</a> · <a href="../agau_strain_transfer/results_20261228/verified_predictions.json">逐原子模型输出</a></p></section>
+<section id="next"><h2>5. 下一轮只回答一个问题</h2>
+<p class="note"><strong>收缩后的问题：</strong>在固定 Ag₃₀Au₁ 空位周期晶胞中，把 Au 沿 x 推开 0.03 Å 后，这个现成势给出的<strong>局部恢复力和相对能量变化</strong>，与指定 QE 参考相差多少？这些差异能否大到超过参考计算自身的设置敏感性？</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 180" role="img" aria-labelledby="flow-title"><title id="flow-title">下一轮小实验流程</title>
+<g font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#183044">
+<rect x="10" y="20" width="215" height="125" rx="10" fill="#eaf2f9"/><text x="30" y="57">同一个冻结结构</text><text x="30" y="90">Au 位移 0.03 Å</text><text x="30" y="121">其余条件不变</text>
+<text x="238" y="89">→</text><rect x="275" y="20" width="210" height="125" rx="10" fill="#eaf2f9"/><text x="295" y="57">补一个 DFT 标签</text><text x="295" y="90">保留全部原子力</text><text x="295" y="121">与旧模型逐项比较</text>
+<text x="498" y="89">→</text><rect x="535" y="20" width="210" height="125" rx="10" fill="#fff3df"/><text x="555" y="57">检查参考分辨率</text><text x="555" y="90">更严设置成对复算</text><text x="555" y="121">不是只复算位移点</text>
+<text x="758" y="89">→</text><rect x="795" y="20" width="195" height="125" rx="10" fill="#e8f4ed"/><text x="815" y="57">决定是否扩大</text><text x="815" y="90">有效差异才深入</text><text x="815" y="121">不自动启动训练</text>
+</g></svg>
+<table><thead><tr><th>步骤</th><th>具体方法</th><th>预期得到什么，而非预设好结果</th></tr></thead><tbody>
+<tr><td>① 固定比较口径</td><td>沿用冻结几何、原子顺序、模型摘要；重查服务器环境。主报告比较 F，同时保留 internal E 和展宽项。QE 设置沿用上一轮，明确它不是原文 VASP 标签的逐字节重现。</td><td>别人可以重做同一比较，避免单位、能量口径或坐标变化制造假误差。</td></tr>
+<tr><td>② 补局部位移标签</td><td>只新增 Au+x 0.03 Å 单点；用归档未位移参考计算能量差。输出 Au 力向量、全部 31×3 力分量误差、最大偏差位置和基准力偏差。</td><td>判明方向、幅度和误差集中在哪些原子，而不是只给一个总体 RMSE。</td></tr>
+<tr><td>③ 成对做一次参考敏感性检查</td><td>预先写明更严设置；例如 80/640 Ry、k10 是候选而非已验证参数。对“未位移+位移”一起重算，再比较两套能量差及力。</td><td>分辨模型与参考的差异，是否只是参考设置尚未稳定。单次更严设置仍不是完整收敛证明。</td></tr>
+<tr><td>④ 根据结果决定</td><td>若差异可分辨且稳定，再预先冻结 −x 或其它位移幅度的独立检查；若参考变化与信号同量级，先停下解释物理意义。</td><td>得到下一阶段的方向，或一个诚实的“不足以判断”。不为了出现成功结果而换阈值。</td></tr>
+</tbody></table>
+<h3>要防止的误判：数值噪声比要研究的信号还大</h3>
+<p>模型这次只预测约 2.46 meV 的能量变化。此前用过的“参考设置变化小于 2 meV”标准，几乎与整个信号一样大，不能直接照搬。可暂定<strong>成对能量差的设置敏感性不超过 0.5 meV</strong>作为下一轮诊断目标；它是事先选择的分辨率要求，不是普适精度定律，也不是模型合格线。</p>
+<p>力的设置敏感性同时报告，暂保留 0.005 eV/Å 的诊断目标并单列 Au 分量和全体系最大变化。不能用一次参考设置检查宣称 DFT 是“真值”。能量与力也不是两份完全独立证据：对于同一能量势，力应来自能量对坐标的负梯度；必要时再做中心差分检查，而不是只用一个正向位移就宣称导数已验证。</p>
+<h3>预算和停止条件：这是提案，还未提交</h3>
+<ul><li>计算仍在 HPC4/HPC6 的 SmCo 下独立副线目录，不动论文环境和其它作业；运行前重新检查连接、可用资源和输出路径。</li>
+<li>最多 <strong>2 个新调度作业</strong>；每个最多 <strong>16 CPU、64 GiB、walltime 90 分钟</strong>。共最多 3 个新 DFT 单点（1 个原设置位移点，2 个更严设置的成对点）；无 GPU、无训练、无付费 API。</li>
+<li>资源上界 <strong>48 分配核时</strong>；不是“必然需要 48 小时”。排队时间另算，完成时长不能保证。</li>
+<li>自动重提和失败重试均为 <strong>0</strong>。超时、SCF 失败、内存不足或依赖不匹配就保留失败记录，不临时放松收敛条件来凑结果。</li>
+<li>新结果只能成为开发证据。以后若拿它训练，必须另外冻结验收结构，不能再用同一点报告独立泛化效果。</li></ul>
+<p>模型分支没有完全查明，并不禁止这种透明命名的独立比较；但它限制我们把所有差异归因于“机器学习拟合错误”。在这个缺口解决前，不建议直接用新参考标签微调旧势。</p></section>
+<section id="value"><h2>6. 做完以后，什么价值可以诚实地说？</h2>
+<div class="grid"><div class="card"><h3>学习价值：已有实物</h3><p>把结构、描述符、能量、力、数值设置和误差解释串起来；不只是调用一个势得到一个数。</p></div><div class="card"><h3>求职作品：有条件成立</h3><p>可展示可重复的对比脚本、逐原子误差、失败记录和受限预算下的实验设计。这是能力证据，不保证企业认可，更不能包装成自研基础模型。</p></div><div class="card"><h3>论文或工业成果：尚未成立</h3><p>一个 31 原子小晶胞、几个相关扰动、未完全对齐的参考，不能支持产业预测能力或普适新机制。</p></div></div>
+<p><strong>公开数据不是原罪。</strong>价值可以来自更清楚的问题、可靠的新计算、排除混杂因素和可迁移方法；但“别人也能下载数据”不意味着必须避开公开数据，“我们自己算了数据”也不自动意味着创新。</p>
+<p>如果进一步检查后发现该问题早已被充分回答，或者差异主要来自参考实现、没有新的可分辨现象，就把它收束为一份诚实的学习与验证作品，不无限扩展算例、也不硬凑论文。若存在稳定的任务级失效，再考虑小样本修正与真正独立的测试，才有更强的研究问题。</p></section>
+<section id="sources"><h2>7. 你可以从这里逐项核对</h2>
+<p>论文内容、我们历史结果、这轮解释分别列出。全文访问失败的条目不装作读过；没有获得全文不等于文章不存在。</p>
+<ol><li id="s1"><strong>S1 · 原始 Ag–Au 势：</strong><a href="https://arxiv.org/html/2108.06232v1">arXiv v1 全文</a>；<a href="https://doi.org/10.1088/1361-651X/ac4002">期刊 DOI</a>。重点查 II.1–II.2 的参考与迁移学习、III.1 / Figure 2 的缺陷测试、Table 1 的晶格常数、III.4 的表面扩散。此处全文内容依据 arXiv v1，不假定与期刊最终版逐字一致。</li>
+<li id="s2"><strong>S2 · Au 在 FCC Ag 中扩散：</strong><a href="https://doi.org/10.1016/j.commatsci.2021.110414">Mackowski 与 Hargather，Computational Materials Science 193, 110414 (2021)</a>。本轮仅获得题录；出版页面返回 403，官方 API 返回元数据，未获得可核查全文。需要合法全文后再判断具体结果是否覆盖我们的问题。</li>
+<li id="s3"><strong>S3 · 通用势软化：</strong><a href="https://doi.org/10.1038/s41524-024-01500-6">Systematic softening in universal machine learning interatomic potentials</a>。Crossref 登记发表日期为 2025-01-10，DOI 中的 2024 不应当作发表日期。只核查元数据和登记摘要；Nature 页面在本环境返回 404，不能据此否认 DOI，也不能宣称读过全文。</li>
+<li id="s4"><strong>S4 / S5 · 官方固定版本：</strong><a href="https://github.com/deepmodeling/AIS-Square/blob/7ceb258d3c8dc40ae8eb3b342541b468703caf15/models/AgAu-nanoalloy-model/readme.md">模型卡</a> / <a href="https://github.com/deepmodeling/AIS-Square/blob/7ceb258d3c8dc40ae8eb3b342541b468703caf15/datasets/AgAu-nanoalloy/readme.md">数据卡</a>。两者不能单独证明下载权重属于哪个论文检查点。</li></ol>
+<h3>我们自己的数据与代码</h3><ul>
+<li><a href="analysis.json">analysis.json</a>：这轮重新计算的奇偶分解、模型数值特征、局部位移信号，以及六个输入文件的 SHA256。</li>
+<li><a href="analyze.py">analyze.py</a> / <a href="test_analyze.py">test_analyze.py</a>：只做归档数据分析；不联网、不调用势函数、不提交任务。新输出禁止覆盖已有文件。</li>
+<li><a href="../agau_strain_transfer/frozen_protocol.json">上一轮冻结方案</a> / <a href="../agau_strain_transfer/frozen_geometries.json">冻结结构</a> / <a href="../agau_strain_transfer/results_20261228/report.html">上一轮计算报告</a>：这是本轮分析的历史来源，不是本轮新工作量。</li>
+<li><a href="../20261203/runs/20261203_E03_agau_probe_repair/output/result.json">历史端点实测及图转换核查</a> / <a href="../20261203/sources.json">模型下载来源</a>。</li>
+<li><a href="sources.json">文献证据账本</a> / <a href="validation.json">本轮验证记录</a> / <a href="README.md">重跑说明</a>。</li></ul>
+<details><summary>本轮做过哪些尝试，哪些没有成功？</summary><ul>
+<li>原始 Ag–Au 论文：取得 arXiv HTML 并核对相关段落；出版页面可访问，但不据此宣称取得期刊全文。</li>
+<li>Au 扩散论文：出版页被拒绝，转用 Crossref、官方 API、开放索引，仍只有题录。保留“方法和数值待核”。</li>
+<li>通用势软化论文：Nature 页面未成功打开；通过 Crossref 核实身份和摘要。没有用摘要扩写成全文结论。</li>
+<li>官方模型来源：固定版本卡片可读，但仍无法确认精确分支和检查点；用历史晶格常数做辅助对照，不把相似当身份。</li>
+<li>已有应变结果：完成精确奇偶分解并测试恒等式；它提供新解释线索，不产生新的 DFT 证据。</li>
+<li>文件生成：Windows 补丁包装器先后遇到 UTF-8 参数、命令长度和换行传递问题；改为分段调用同一个补丁引擎后写入成功。失败发生在报告生成，不是材料计算失败。</li>
+<li>页面只做结构、链接与 SVG 检查；未完成浏览器视觉渲染验收，不把静态检查称为“显示效果已验证”。</li></ul></details>
+<p class="muted">公开目录仅保存说明、原创图表、数值分析与来源索引，不复制论文全文或模型权重。下载回执与原始文献抓取保存在副线私人目录 work/20261230_literature_decision。</p></section>
+<footer><p><strong>可迁移的流程：</strong>先核对前人是否做过 → 核对模型与参考是否可比 → 选一个小到能解释的扰动 → 先检查参考分辨率 → 报告能量、力和失败 → 再决定扩大、修正或停止。</p><p class="muted">本报告是一轮有证据边界的研究决策，不是新模型发布，也不是新物理机制的证明。</p></footer>
+</main></body></html>

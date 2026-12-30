@@ -1,0 +1,45 @@
+{
+  "checked_at_utc": "2026-12-29T16:24:07.777848+00:00",
+  "tests": {
+    "count": 5,
+    "returncode": 0,
+    "output": "test_archived_results (test_analyze.AnalysisTests.test_archived_results) ... ok\ntest_digest_mismatch_rejected (test_analyze.AnalysisTests.test_digest_mismatch_rejected) ... ok\ntest_nonfinite_rejected (test_analyze.AnalysisTests.test_nonfinite_rejected) ... ok\ntest_parity (test_analyze.AnalysisTests.test_parity) ... ok\ntest_roundtrip (test_analyze.AnalysisTests.test_roundtrip) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.161s\n\nOK\n"
+  },
+  "analysis_matches_fresh_reanalysis": true,
+  "local_links_checked": [
+    "experiments\\agau_literature_decision\\analysis.json",
+    "experiments\\agau_strain_transfer\\results_20261228\\comparison.json",
+    "experiments\\agau_strain_transfer\\results_20261228\\verified_predictions.json",
+    "experiments\\agau_literature_decision\\analysis.json",
+    "experiments\\agau_literature_decision\\analyze.py",
+    "experiments\\agau_literature_decision\\test_analyze.py",
+    "experiments\\agau_strain_transfer\\frozen_protocol.json",
+    "experiments\\agau_strain_transfer\\frozen_geometries.json",
+    "experiments\\agau_strain_transfer\\results_20261228\\report.html",
+    "experiments\\20261203\\runs\\20261203_E03_agau_probe_repair\\output\\result.json",
+    "experiments\\20261203\\sources.json",
+    "experiments\\agau_literature_decision\\sources.json",
+    "experiments\\agau_literature_decision\\validation.json",
+    "experiments\\agau_literature_decision\\README.md"
+  ],
+  "svg_count": 2,
+  "svg_xml_parse_passed": true,
+  "static_report_numbers_match_analysis": true,
+  "source_receipts_checked": 14,
+  "source_capture_hashes_checked": 12,
+  "no_remote_embeds_or_javascript": true,
+  "browser_visual_qa": "not_performed",
+  "validation_attempt_note": "Initial ad-hoc checker incorrectly treated aria-labelledby IDREFS as one ID; corrected to split whitespace. Both SVG ID reference lists are valid.",
+  "new_server_jobs": 0,
+  "new_training_jobs": 0,
+  "git_commit_or_push": false,
+  "artifacts_sha256": {
+    "analysis.json": "24847f70fe4c03dce800d2f9bc0e50115bde2ab55b03882a0da079c0c974267d",
+    "analyze.py": "7768bba50500d3fa11ff740f73371739397b7be9eaa3afa44808993dad7bea2a",
+    "README.md": "362810c75fee7ba222f79510fde185b8822c3707db235c512db4603b61a84fb5",
+    "report.html": "8660b56b259d63801070c2e7d23300d193517c9a7c3c87ad5e2972a7bdcc5830",
+    "retrieval_receipts.json": "fdba18014b41ca551b5c2f1ad592043a41d5bad72059b1e72b5f2ea99a62dfcc",
+    "sources.json": "7beeebba2662756fff18d50ba8d3bb04f9797ffe8aabb003ceb02a2d794d3c77",
+    "test_analyze.py": "fc2160a76365dadf80031444d971a2570dfed32ecccfaef431747a71b7116a67"
+  }
+}

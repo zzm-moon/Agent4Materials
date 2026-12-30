@@ -1,0 +1,34 @@
+{
+  "new_scf_count": 4,
+  "independent_geometry_count_added": 0,
+  "trained_models": 0,
+  "automatic_retries": 0,
+  "scheduler_wall_seconds": [
+    2148,
+    2589
+  ],
+  "allocated_core_hours": 21.053333333333335,
+  "archives": [
+    {
+      "stage": "P27",
+      "job_id": "4100441",
+      "scheduler_state": "COMPLETED",
+      "archive_sha256": "515dca8a76660b6c9fbae10bffcc160a301309bebf63f2a093f0b997856c0830",
+      "files_verified": 23,
+      "bytes_verified": 449445,
+      "timestamp_utc": "2026-12-15T08:23:31.720073+00:00",
+      "scientific_acceptance": "separate raw reparse required"
+    },
+    {
+      "stage": "P28",
+      "job_id": "4100443",
+      "scheduler_state": "COMPLETED",
+      "archive_sha256": "6e0a06c4f5d7d2fe099db7b722d8afb7078c7c017f9b4c3e0a07002ee6e25d61",
+      "files_verified": 23,
+      "bytes_verified": 497327,
+      "timestamp_utc": "2026-12-15T08:58:34.383376+00:00",
+      "scientific_acceptance": "separate raw reparse required"
+    }
+  ],
+  "published_this_turn": false
+}

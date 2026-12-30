@@ -1,0 +1,63 @@
+{
+  "checked_local_date": "2026-12-30",
+  "private_evidence_directory": "work/20261230_literature_decision",
+  "private_receipts": ["retrieval_manifest.json", "additional_retrieval_manifest.json", "final_retrieval_manifest.json"],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "A Generalizable Machine-learning Potential of Ag-Au Nanoalloys and its Application on Surface Reconstruction, Segregation and Diffusion",
+      "doi": "10.1088/1361-651X/ac4002",
+      "url": "https://arxiv.org/html/2108.06232v1",
+      "access": "Full arXiv v1 HTML inspected; publisher final full text not established",
+      "local_capture": "agau_arxiv.txt",
+      "sha256": "abd0479ed5e8801f6c2824ffa5d57cbf441f6ec73b396ecb59dec83fd3d25e65",
+      "locations": ["II.1 DFT setup", "II.2 DP-PBE and DP-PBE-D3", "III.1 and Figure 2 point defects", "Table 1 FCC lattice constants", "III.4 surface diffusion"],
+      "supports": "Prior point-defect testing; two potential branches; task-dependent limitations",
+      "does_not_support": "Exact identity of downloaded checkpoint; validity of our dilute Au-vacancy energy ranking",
+      "publication_date_crossref": "2021-12-20"
+    },
+    {
+      "id": "S2",
+      "title": "A first-principles study of self-diffusion and dilute solute diffusion of Au in FCC Ag",
+      "doi": "10.1016/j.commatsci.2021.110414",
+      "url": "https://doi.org/10.1016/j.commatsci.2021.110414",
+      "access": "Crossref and publisher API bibliographic metadata only; publisher page HTTP 403",
+      "local_capture": "diffusion_crossref.json",
+      "supports": "Directly related prior research exists",
+      "does_not_support": "Unverified binding sign/value, supercell, functional, or claimed PBEsol/Debye methods"
+    },
+    {
+      "id": "S3",
+      "title": "Systematic softening in universal machine learning interatomic potentials",
+      "doi": "10.1038/s41524-024-01500-6",
+      "url": "https://doi.org/10.1038/s41524-024-01500-6",
+      "access": "Crossref metadata and registered abstract; Nature landing URL returned 404 in this environment",
+      "local_capture": "softening_crossref_retry.txt",
+      "publication_date_crossref": "2025-01-10",
+      "supports": "Motivation for task-specific validation of MLIPs; abstract names M3GNet, CHGNet and MACE-MP-0",
+      "does_not_support": "A softening mechanism for this specialized Ag-Au potential"
+    },
+    {
+      "id": "S4",
+      "title": "AIS-Square AgAu-nanoalloy-model card",
+      "url": "https://github.com/deepmodeling/AIS-Square/blob/7ceb258d3c8dc40ae8eb3b342541b468703caf15/models/AgAu-nanoalloy-model/readme.md",
+      "access": "Frozen official source text inspected",
+      "local_capture": "model_card.txt",
+      "does_not_support": "A unique binary hash to DP-PBE/DP-PBE-D3 checkpoint mapping; redistribution rights"
+    },
+    {
+      "id": "S5",
+      "title": "AIS-Square AgAu-nanoalloy dataset card",
+      "url": "https://github.com/deepmodeling/AIS-Square/blob/7ceb258d3c8dc40ae8eb3b342541b468703caf15/datasets/AgAu-nanoalloy/readme.md",
+      "access": "Frozen official source text inspected",
+      "local_capture": "dataset_card.txt",
+      "supports": "Training workflow already uses displacement and cell perturbations",
+      "does_not_support": "Proof that our local perturbations are outside the training distribution"
+    }
+  ],
+  "corrections": [
+    "Original-paper diffusion preference failures concern surface mechanisms, not our bulk Au-vacancy ordering.",
+    "S2 method details previously mentioned are unverified, not established evidence.",
+    "HTTP 200 alone does not establish full-text access; HTTP 404 here does not invalidate a Crossref-verified DOI."
+  ]
+}
